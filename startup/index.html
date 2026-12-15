@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tierwell | Container stacking that leaves the next box on top (Sample Site)</title>
+<meta name="description" content="Sample website for a fictional B2B software company, built by EvWorks to show what motion-led product storytelling can look like.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#e6e7e2">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@70..125,700..800&family=Martian+Mono:wdth,wght@75..100,400..600&family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23121618'/%3E%3Crect x='5' y='17' width='10' height='10' fill='none' stroke='%23e6e7e2' stroke-width='2'/%3E%3Crect x='17' y='17' width='10' height='10' fill='none' stroke='%23e6e7e2' stroke-width='2'/%3E%3Crect x='17' y='5' width='10' height='10' fill='%234a6bff'/%3E%3C/svg%3E">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample-bar" role="note">
+  <div class="wrap sb-in">
+    <p><span class="sb-long">Sample site · fictional company · built by EvWorks. Names, numbers, prices and quotes are placeholders.</span><span class="sb-short">Sample site · fictional company</span></p>
+    <button class="notes-toggle" type="button" aria-pressed="false">Show design notes</button>
+  </div>
+</div>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Tierwell home">
+      <svg class="logo-mark" viewBox="0 0 26 26" aria-hidden="true"><rect class="lm-a" x="1" y="14" width="11" height="11"/><rect class="lm-b" x="14" y="14" width="11" height="11"/><rect class="lm-c" x="14" y="1" width="11" height="11"/></svg>
+      <span class="logo-word">Tierwell</span>
+    </a>
+    <nav class="links" id="menu" aria-label="Main">
+      <a href="#how">How it works</a>
+      <a href="#product">Product</a>
+      <a href="#stack">Integrations</a>
+      <a href="#pilot">Pilot</a>
+      <a href="#faq">FAQ</a>
+      <a class="menu-book" href="#pilot">Book a yard walk-through</a>
+    </nav>
+    <a class="btn btn-ink btn-sm nav-cta" href="#pilot"><span>Book a walk-through</span></a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap">
+    <div class="hero-top">
+      <p class="label hero-label">Stacking engine for container terminals <span>Import yards</span></p>
+      <h1 id="hero-h">One lift per&nbsp;box<span class="h1-dot" aria-hidden="true"></span><span class="sr-only">.</span></h1>
+      <div class="hero-side">
+        <p class="lead">Tierwell predicts when each import container will leave your yard, then stacks it above anything leaving later. When the truck shows up, its box is on top.</p>
+        <div class="hero-act">
+          <a class="btn btn-blue" href="#pilot"><span>Book a yard walk-through</span></a>
+          <a class="text-link" href="#how">See how it decides</a>
+        </div>
+      </div>
+      <aside class="note">The headline is the promise in four words. The simulation underneath proves it before anyone reads a paragraph: same boxes, same trucks, two ways of stacking.</aside>
+    </div>
+
+    <div class="sim" id="sim">
+      <div class="sim-bays">
+        <figure class="bay" data-mode="naive">
+          <figcaption class="bay-head">
+            <span class="bay-name"><i>A</i>Stacked as it lands</span>
+            <dl class="bay-stats">
+              <div><dt>Trucks</dt><dd data-k="served">48</dd></div>
+              <div><dt>Digs</dt><dd data-k="digs">15</dd></div>
+              <div><dt>All lifts</dt><dd data-k="all">2.63</dd></div>
+              <div class="key"><dt>Lifts per truck</dt><dd data-k="ratio">1.63</dd></div>
+            </dl>
+          </figcaption>
+          <div class="bay-canvas"><canvas aria-hidden="true"></canvas></div>
+        </figure>
+        <figure class="bay" data-mode="smart">
+          <figcaption class="bay-head">
+            <span class="bay-name"><i>B</i>Stacked by Tierwell</span>
+            <dl class="bay-stats">
+              <div><dt>Trucks</dt><dd data-k="served">48</dd></div>
+              <div><dt>Digs</dt><dd data-k="digs">2</dd></div>
+              <div><dt>All lifts</dt><dd data-k="all">2.29</dd></div>
+              <div class="key"><dt>Lifts per truck</dt><dd data-k="ratio">1.08</dd></div>
+            </dl>
+          </figcaption>
+          <div class="bay-canvas"><canvas aria-hidden="true"></canvas></div>
+        </figure>
+      </div>
+      <div class="sim-foot">
+        <ul class="legend" aria-label="Box colour shows the day it leaves">
+          <li class="lg-t">Leaves</li>
+          <li><i class="b0"></i>Wed</li>
+          <li><i class="b1"></i>Thu</li>
+          <li><i class="b2"></i>Fri</li>
+          <li><i class="b3"></i>Sat+</li>
+        </ul>
+        <p class="sim-cap">Live simulation with made-up data. Both bays get the same boxes, trucks and crane speed. Bay A keeps its stacks level; bay B also uses idle crane time between trucks to tidy one box (marked “tidy”). A “dig” is a lift that only moves a box out of the way. “Lifts per truck” counts lifts while a truck waits; “all lifts” counts every crane lift per truck, including putting the new box down and the tidy moves. Figures cover the last 24 trucks.</p>
+        <button class="sim-toggle" type="button" aria-label="Pause simulation" hidden><span class="st-ico" aria-hidden="true"></span><span class="st-txt">Pause</span></button>
+      </div>
+      <aside class="note">Drawn on a canvas, one requestAnimationFrame loop for both bays. It stops when it scrolls out of view or the tab is hidden, and with reduced motion it shows a finished state with a play button.</aside>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="sec problem" id="problem" aria-labelledby="prob-h">
+  <div class="wrap prob-grid">
+    <div class="prob-copy">
+      <p class="coord"><b>Bay 01</b>The dig</p>
+      <h2 id="prob-h">The box the truck wants is never on&nbsp;top.</h2>
+      <p>Import boxes get stacked in the order they come off the ship. They leave in a completely different order. So the crane digs: it lifts two or three boxes out of the way, hands over the one the driver came for, and the queue at the gate gets longer.</p>
+      <aside class="note">One number, made physical. Each square is a crane move; the rust ones are digs. The grid fills as you scroll, so the ratio builds up instead of being announced.</aside>
+    </div>
+    <figure class="moves" aria-labelledby="moves-cap">
+      <div class="moves-num"><span class="big">41</span><span class="of">of every 100<br>crane moves</span></div>
+      <div class="moves-grid" aria-hidden="true"></div>
+      <figcaption id="moves-cap"><b>41 of 100 crane moves are digs</b> in a typical import block. <span class="tag">Illustrative figure</span></figcaption>
+    </figure>
+    <ol class="sum" aria-label="What that adds up to, illustrative">
+      <li><span class="sum-n">1,800</span><span class="sum-t">truck visits a day at a mid-size terminal</span></li>
+      <li><span class="sum-op" aria-hidden="true">×</span><span class="sum-n">0.7</span><span class="sum-t">extra lifts per visit</span></li>
+      <li><span class="sum-op" aria-hidden="true">=</span><span class="sum-n">1,250</span><span class="sum-t">lifts a day that move nothing anywhere</span></li>
+      <li><span class="sum-op" aria-hidden="true">≈</span><span class="sum-n">52 h</span><span class="sum-t">of crane time, every day, at 2½ minutes a lift</span></li>
+    </ol>
+    <p class="sum-foot">All figures on this page are illustrative placeholders.</p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how" aria-labelledby="how-h">
+  <div class="wrap how-head">
+    <p class="coord"><b>Bay 02</b>How it decides</p>
+    <h2 id="how-h">Four decisions, from the quay to the gate.</h2>
+    <aside class="note">The stage stays pinned while the steps scroll past it, and every frame is a pure function of scroll position, so scrolling back plays it backwards. With reduced motion, each step gets its own still frame instead.</aside>
+  </div>
+  <div class="wrap how-body">
+    <div class="how-stage" aria-hidden="true">
+      <div class="stage-frame">
+        <div class="stage-head"><ol class="stage-steps"><li>01</li><li>02</li><li>03</li><li>04</li></ol><p class="stage-cap"><b></b><span></span></p></div>
+        <svg class="stage" viewBox="0 40 600 520" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+    </div>
+    <ol class="how-steps">
+      <li class="step" data-step="0">
+        <span class="step-n">01</span>
+        <h3>Read the box.</h3>
+        <p>When a box comes off the vessel, Tierwell reads what your systems already know about it: customs status, how fast this consignee usually collects, any truck appointment, when free time runs out.</p>
+        <p>It turns that into a pickup window with a confidence. This one says Thursday morning, 71&nbsp;percent sure.</p>
+      </li>
+      <li class="step" data-step="1">
+        <span class="step-n">02</span>
+        <h3>Score every slot.</h3>
+        <p>Every legal slot in the block gets a score. The main question: would this box bury anything that leaves before it?</p>
+        <p>Weight limits, reefer plugs and dangerous-goods segregation are hard rules and are checked first. The box goes to the best slot that passes them.</p>
+      </li>
+      <li class="step" data-step="2">
+        <span class="step-n">03</span>
+        <h3>Tidy up overnight.</h3>
+        <p>Predictions sharpen as appointments get booked. Between 02:00 and 05:00, when the cranes would sit idle, Tierwell sends short housekeeping moves so the morning boxes end up on top.</p>
+        <p>Two moves here. A busy block might get forty.</p>
+      </li>
+      <li class="step" data-step="3">
+        <span class="step-n">04</span>
+        <h3>Serve the gate.</h3>
+        <p>The morning trucks arrive and each box comes off in one lift.</p>
+        <p>Lifts per truck is the number a pilot measures, before and after.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- PRODUCT -->
+<section class="sec product" id="product" aria-labelledby="prod-h">
+  <div class="wrap prod-head">
+    <h2 id="prod-h">Every suggestion shows its reasons</h2>
+    <p>Yard planners won't trust a black box. Each suggestion comes with the signals behind it and a score for every slot it turned down.</p>
+    <aside class="note">The interface is built in HTML and CSS, not a screenshot, so it can act out a real decision: a box arrives, its prediction fills in, the slots get scored, the planner accepts. Numbered callouts track the script.</aside>
+  </div>
+  <div class="wrap prod-body">
+    <figure class="console-wrap">
+      <div class="console" aria-hidden="true">
+        <div class="c-top">
+          <span class="c-brand"><svg viewBox="0 0 26 26"><rect x="1" y="14" width="11" height="11"/><rect x="14" y="14" width="11" height="11"/><rect class="f" x="14" y="1" width="11" height="11"/></svg>Yard planner</span>
+          <span class="c-crumb">Block C4 <i>/</i> Bay 17</span>
+          <span class="c-mode"><b class="c-sw"></b>Suggest mode</span>
+          <span class="c-clock">Wed 23:41</span>
+        </div>
+        <div class="c-main">
+          <div class="c-rail">
+            <p class="c-h">Blocks</p>
+            <ul class="c-blocks">
+              <li><span>C1</span><i style="--u:.62"></i><b>0.18</b></li>
+              <li><span>C2</span><i style="--u:.81"></i><b>0.22</b></li>
+              <li><span>C3</span><i style="--u:.47"></i><b>0.09</b></li>
+              <li class="on"><span>C4</span><i style="--u:.74"></i><b class="c-risk">0.31</b></li>
+              <li><span>C5</span><i style="--u:.58"></i><b>0.14</b></li>
+              <li><span>C6</span><i style="--u:.33"></i><b>0.06</b></li>
+            </ul>
+            <p class="c-rail-k">Bar: how full. Number: dig risk.</p>
+          </div>
+          <div class="c-bay">
+            <div class="c-bay-h"><span>Bay 17 · cross-section</span><span class="c-tiers">Rows 1–6 · Tiers 1–5</span></div>
+            <div class="c-grid"></div>
+            <div class="c-ground"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span></div>
+          </div>
+          <div class="c-panel">
+            <p class="c-h">Incoming from quay</p>
+            <div class="c-card">
+              <p class="c-id"><span class="c-box"></span><b class="c-code">QQZU 481207 3</b></p>
+              <p class="c-meta"><span class="c-size">40′ HC</span><span class="c-wt">26.4 t</span><span>MV Northern Ember</span></p>
+              <div class="c-pred">
+                <span class="c-k">Predicted pickup</span>
+                <span class="c-v"><b class="c-when">Thu 07:40</b><i class="c-pm">±3 h</i></span>
+                <span class="c-conf"><i class="c-conf-bar"></i><em class="c-conf-n">71%</em></span>
+              </div>
+              <ul class="c-why">
+                <li><span>Customs release expected</span><i style="--w:.8"></i></li>
+                <li><span>Consignee collects in 1–2 days</span><i style="--w:.62"></i></li>
+                <li><span>No appointment yet</span><i style="--w:.28"></i></li>
+              </ul>
+              <div class="c-acts"><span class="c-accept">Accept slot <b class="c-slot">17·03·03</b></span><span class="c-other">Other slot</span></div>
+            </div>
+            <div class="c-night">
+              <p class="c-h">Tonight's housekeeping</p>
+              <div class="c-tl"><span style="--a:.08;--b:.22"></span><span style="--a:.27;--b:.36"></span><span style="--a:.41;--b:.6"></span><span style="--a:.66;--b:.74"></span><span style="--a:.8;--b:.93"></span></div>
+              <p class="c-tl-k"><span>02:00</span><span class="c-moves">46 moves</span><span>05:00</span></p>
+            </div>
+          </div>
+        </div>
+        <div class="c-toast"><span class="c-toast-t">Sent to RTG 14 · queue position 2</span></div>
+        <svg class="c-cursor" viewBox="0 0 20 24"><path d="M2 2 L2 19 L6.6 14.8 L9.6 21.6 L12.6 20.3 L9.7 13.6 L16 13.4 Z"/></svg>
+      </div>
+      <figcaption class="console-cap">
+        <ol class="callouts">
+          <li data-c="1"><b>1</b><span><strong>A prediction with its reasons.</strong> Pickup window, confidence and the three signals that moved it most.</span></li>
+          <li data-c="2"><b>2</b><span><strong>Every slot scored.</strong> Blue is the best legal slot. Scores in rust would bury a box that leaves earlier.</span></li>
+          <li data-c="3"><b>3</b><span><strong>The planner decides.</strong> Accept, pick another slot, or set the block to automatic.</span></li>
+          <li data-c="4"><b>4</b><span><strong>Tonight's plan.</strong> Housekeeping moves, scheduled into the hours the cranes would sit idle.</span></li>
+        </ol>
+        <p class="console-note">Interface mock-up with made-up data. <button class="c-toggle" type="button" aria-label="Pause console demo" hidden>Pause demo</button></p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- INTEGRATIONS -->
+<section class="sec stack" id="stack" aria-labelledby="stack-h">
+  <div class="wrap stack-body">
+    <div class="stack-head">
+      <p class="coord"><b>Bay 04</b>Integrations</p>
+      <h2 id="stack-h">It reads what your terminal already sends</h2>
+      <p>No new sensors and no rip-and-replace. Tierwell listens to the messages your terminal operating system, gate and cranes already produce, and writes its moves back into the work queues your drivers use.</p>
+    </div>
+    <div class="wiring">
+      <ul class="sr-only wire-list">
+        <li>Reads: terminal operating system (BAPLIE, COARRI)</li>
+        <li>Reads: gate OCR and kiosks (CODECO)</li>
+        <li>Reads: customs release feed (holds and releases)</li>
+        <li>Reads: truck appointment system (slots and no-shows)</li>
+        <li>Reads: berth schedule (vessel arrival times)</li>
+        <li>Reads: crane telemetry (OPC UA)</li>
+        <li>Writes: crane work queues (move orders)</li>
+        <li>Writes: planner console (suggestions and their reasons)</li>
+        <li>Writes: gate and appointments (box-ready times)</li>
+      </ul>
+      <div class="wire-svgs" aria-hidden="true"><svg class="wire wire-wide" viewBox="0 0 1200 640"></svg><svg class="wire wire-tall" viewBox="0 0 360 700"></svg></div>
+      <p class="wire-foot"><span>Blue squares are data coming in; rust squares are moves going out.</span><button class="sim-toggle w-toggle" type="button" hidden><span class="st-ico" aria-hidden="true"></span><span class="st-txt">Pause data flow</span></button></p>
+    </div>
+    <aside class="note">No vendor logos, on purpose: terminals buy on message standards, not on badges. The headline sits in the empty corner of the diagram it describes, and the moving squares show which way data flows. They run two passes when the diagram scrolls into view, then stop.</aside>
+    <div class="spec">
+      <h3>Runs</h3>
+      <dl>
+        <div><dt>Where</dt><dd>In your cloud account or on a server in your building</dd></div>
+        <div><dt>Decision time</dt><dd>Under 200 ms per box <small>(placeholder)</small></dd></div>
+        <div><dt>Your data</dt><dd>Stays in your environment</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote" aria-labelledby="quote-k">
+  <div class="wrap quote-in">
+    <p class="ex-label" id="quote-k">Example quote — placeholder text</p>
+    <figure>
+      <blockquote><p>We used to open the morning gate with half a shift of digging. Now the first trucks get their box in one lift, and my RTG drivers have stopped asking who stacked block&nbsp;C.</p></blockquote>
+      <figcaption><b>Yard operations manager</b><span>River terminal, about 900,000 TEU a year</span><span class="fict">Fictional person and terminal</span></figcaption>
+    </figure>
+    <aside class="note">On a real site this would be a named customer with permission. Until then it is labelled as an example and written in the voice of someone who runs a yard, not a marketing team.</aside>
+  </div>
+</section>
+
+<!-- PILOT + FORM -->
+<section class="sec pilot" id="pilot" aria-labelledby="pilot-h">
+  <div class="wrap pilot-grid">
+    <div class="pilot-copy">
+      <h2 id="pilot-h">Prove it on one block first</h2>
+      <p>An eight-week pilot on a single import block. For most of it Tierwell only makes suggestions, so you can count the digs both ways before anything touches a crane.</p>
+      <ol class="weeks" aria-label="Pilot timeline">
+        <li style="--s:0;--e:2"><span class="wk">Weeks 1–2</span><b>Connect</b><span>Read-only. We wire up your message feeds and replay last quarter.</span></li>
+        <li style="--s:2;--e:6"><span class="wk">Weeks 3–6</span><b>Shadow</b><span>Tierwell suggests, your planners decide. We log the digs both ways.</span></li>
+        <li style="--s:6;--e:8"><span class="wk">Weeks 7–8</span><b>Live on one block</b><span>Suggestions go to the crane queue for one block.</span></li>
+      </ol>
+      <dl class="price">
+        <div><dt>Pilot</dt><dd><b>$24,000</b> flat, credited if you continue</dd></div>
+        <div><dt>After that</dt><dd><b>$3,500</b> per yard block, per month</dd></div>
+      </dl>
+      <p class="price-note">Placeholder prices for this sample site.</p>
+      <aside class="note">B2B buyers want to see the shape of the commitment before they talk to sales: how long, what's at risk, roughly what it costs. No pricing toggle, no three-tier table.</aside>
+    </div>
+
+    <form class="demo" id="demo" novalidate>
+      <div class="demo-head"><span>Yard walk-through</span><span>45 min · video</span></div>
+      <h3>Book a walk-through of your own yard.</h3>
+      <p class="demo-sub">Send us one week of gate data and we'll show you where the digs are.</p>
+      <div class="f">
+        <label for="f-name">Your name</label>
+        <input id="f-name" name="name" autocomplete="name" required>
+      </div>
+      <div class="f">
+        <label for="f-email">Work email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="f-two">
+        <div class="f">
+          <label for="f-term">Terminal</label>
+          <input id="f-term" name="terminal" autocomplete="organization" required>
+        </div>
+        <div class="f">
+          <label for="f-cranes">Yard cranes</label>
+          <input id="f-cranes" name="cranes" inputmode="numeric" placeholder="e.g. 24" required>
+        </div>
+      </div>
+      <fieldset class="f-role">
+        <legend>Your role</legend>
+        <label><input type="radio" name="role" value="planning" checked><span>Yard planning</span></label>
+        <label><input type="radio" name="role" value="ops"><span>Operations</span></label>
+        <label><input type="radio" name="role" value="it"><span>IT / systems</span></label>
+      </fieldset>
+      <p class="form-err" id="formErr" role="alert" hidden>Check the marked fields: your name, a work email, your terminal's name and a number of cranes.</p>
+      <button class="btn btn-blue btn-block" type="submit"><span>Request a walk-through</span></button>
+      <p class="demo-foot">We reply within one working day. Or call <a href="tel:+13125550142">(312) 555-0142</a>.</p>
+      <div class="demo-done" role="status" tabindex="-1" hidden>
+        <div class="dd-stack" aria-hidden="true"><i></i><i></i><i></i></div>
+        <h3>Booked into the queue.</h3>
+        <p>This is a sample site, so nothing was sent. On a real site, this request would reach the sales team straight away, with your crane count attached.</p>
+      </div>
+      <aside class="note">Five fields. The crane count tells sales how big the terminal is without a “company size” dropdown. Fields show corner-casting marks on focus, a nod to the corners a crane's spreader locks onto.</aside>
+    </form>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div class="faq-head">
+      <h2 id="faq-h">Questions yard people ask</h2>
+      <p>Something else? Call <a href="tel:+13125550142">(312) 555-0142</a> and you'll get someone who has worked a yard.</p>
+    </div>
+    <div class="qa">
+      <details open><summary>Does it replace our terminal operating system?</summary><div class="qa-a"><p>No. Your terminal operating system stays the system of record. Tierwell sits next to it, reads the same messages and sends stacking and housekeeping moves back into the queues it already manages.</p></div></details>
+      <details><summary>What happens when a prediction is wrong?</summary><div class="qa-a"><p>The box gets dug, the same as today. Tierwell logs every dig it caused, so the pilot report shows its misses as well as its wins. Most misses come from appointments that change late. Housekeeping can correct some of those overnight, but not all.</p></div></details>
+      <details><summary>Who has the final say on a move?</summary><div class="qa-a"><p>Your planners. In suggest mode every move needs a click, and you can switch single blocks to automatic once you trust them.</p></div></details>
+      <details><summary>How long until it's running?</summary><div class="qa-a"><p>About two weeks to connect the feeds in read-only mode, then a six-week pilot on one block. Most of the work on your side is giving us access to the message feeds.</p></div></details>
+      <details><summary>Where does our data go?</summary><div class="qa-a"><p>Nowhere outside your environment. Tierwell runs in your own cloud account or on a server on site, and your data is only used to train the models for your terminal.</p></div></details>
+      <details><summary>Does it handle export boxes and empties?</summary><div class="qa-a"><p>Import blocks come first, because that's where most digs happen. Export stacking follows the vessel's stowage plan, and we can score those slots too, but it isn't in the pilot.</p></div></details>
+    </div>
+    <aside class="note">Answers the objections a terminal would raise in the first meeting: control, failure, time and data. The answers open smoothly where the browser supports animating to auto height, and simply open everywhere else.</aside>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <span class="logo foot-logo"><svg class="logo-mark" viewBox="0 0 26 26" aria-hidden="true"><rect class="lm-a" x="1" y="14" width="11" height="11"/><rect class="lm-b" x="14" y="14" width="11" height="11"/><rect class="lm-c" x="14" y="1" width="11" height="11"/></svg><span class="logo-word">Tierwell</span></span>
+      <p>Stacking software for container terminals. One lift per box.</p>
+    </div>
+    <div><h2 class="foot-h">Product</h2><p><a href="#how">How it works</a><br><a href="#product">Planner console</a><br><a href="#stack">Integrations</a></p></div>
+    <div><h2 class="foot-h">Contact</h2><p><a href="tel:+13125550142">(312) 555-0142</a><br><a href="mailto:hello@tierwell.example">hello@tierwell.example</a><br><a href="#pilot">Book a walk-through</a></p></div>
+  </div>
+  <div class="wrap foot-base"><p>Tierwell is a fictional company. This is a sample website built by EvWorks. There are no photos: every picture on the page is drawn in code.</p></div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
