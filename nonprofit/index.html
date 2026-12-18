@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Almond House | Mentorship &amp; Community for Women in Nashville (Sample Site)</title>
+<meta name="description" content="Sample website for a fictional faith-based women's mentorship and community nonprofit in Nashville, built by EvWorks.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#e8c6b3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Display:ital,wdth,wght@0,75..100,300..400;1,75..100,300..400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%233a1730'/%3E%3Cg fill='%23f3dccf' transform='translate(16 16)'%3E%3Cpath id='p' d='M0 0C-4-3-4-9 0-10 4-9 4-3 0 0Z'/%3E%3Cuse href='%23p' transform='rotate(72)'/%3E%3Cuse href='%23p' transform='rotate(144)'/%3E%3Cuse href='%23p' transform='rotate(216)'/%3E%3Cuse href='%23p' transform='rotate(288)'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='2' fill='%23d9a441'/%3E%3C/svg%3E">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- one shared grade: lifted plum blacks, warmer mids, softer saturation -->
+    <filter id="grade" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values=".80 .17 .03 0 .015  .10 .82 .06 0 0  .08 .16 .70 0 .01  0 0 0 1 0"/>
+      <feComponentTransfer><feFuncR type="linear" slope=".9" intercept=".085"/><feFuncG type="linear" slope=".9" intercept=".045"/><feFuncB type="linear" slope=".88" intercept=".075"/></feComponentTransfer>
+    </filter>
+    <symbol id="blossom" viewBox="-12 -12 24 24" overflow="visible">
+      <g class="petals"><path d="M0 0C-5-3.5-5.5-10 0-11.2 5.5-10 5-3.5 0 0Z"/><path transform="rotate(72)" d="M0 0C-5-3.5-5.5-10 0-11.2 5.5-10 5-3.5 0 0Z"/><path transform="rotate(144)" d="M0 0C-5-3.5-5.5-10 0-11.2 5.5-10 5-3.5 0 0Z"/><path transform="rotate(216)" d="M0 0C-5-3.5-5.5-10 0-11.2 5.5-10 5-3.5 0 0Z"/><path transform="rotate(288)" d="M0 0C-5-3.5-5.5-10 0-11.2 5.5-10 5-3.5 0 0Z"/></g>
+      <g class="stamen"><path d="M0 0 1.5-4.6M0 0 4.2-1.8M0 0 3.2 3.6M0 0-2 4.4M0 0-4.4-1"/><circle cx="1.5" cy="-4.6" r=".9"/><circle cx="4.2" cy="-1.8" r=".9"/><circle cx="3.2" cy="3.6" r=".9"/><circle cx="-2" cy="4.4" r=".9"/><circle cx="-4.4" cy="-1" r=".9"/></g>
+    </symbol>
+    <symbol id="leaf" viewBox="0 -8 40 16" overflow="visible">
+      <path class="lf" d="M0 0C9-8.5 25-9.5 40 0 25 6.5 9 7 0 0Z"/><path class="rib" d="M1.5 0C14-1.2 26-1.4 37-.4"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="sample-bar" role="note">
+  <div class="wrap sb-in">
+    <p>Sample site — fictional organization — built by EvWorks. Names, numbers, prices and reviews are placeholders.</p>
+    <button class="notes-toggle" type="button" aria-pressed="false">Show design notes</button>
+  </div>
+</div>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Almond House home">
+      <svg class="logo-mark" viewBox="-12 -12 24 24" aria-hidden="true"><use href="#blossom" x="-12" y="-12" width="24" height="24"/></svg>
+      <span class="logo-word">Almond <i>House</i></span>
+    </a>
+    <nav class="links" id="menu" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#join">Membership</a>
+      <a href="#programs">Programs</a>
+      <a href="#events">Events</a>
+      <a href="#mentorship">Mentorship</a>
+      <a href="#serve">Serve</a>
+      <a href="#contact">Contact</a>
+      <a class="menu-give" href="#give">Give to the House</a>
+    </nav>
+    <a class="btn btn-sm nav-give" href="#give">Give</a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero-grid">
+    <h1 id="hero-h">For women who are still becoming</h1>
+    <div class="hero-side">
+      <p class="lead">Almond House is a mentorship and community house for Christian women in East Nashville. We have kept a long table set every Tuesday night since 2017, apart from one spring on Zoom, and since 2018 we have paired women with mentors for nine months at a time.</p>
+      <p class="next"><span>The next Tuesday Table is <b>January 5 at 7 pm</b>, at 1400 Example Ave.</span><a class="btn" href="#events">Save me a seat<svg class="arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a></p>
+    </div>
+    <figure class="hero-fig">
+      <div class="hero-photo"><img src="img/hero.webp" srcset="img/hero-800.webp 800w, img/hero.webp 1600w" sizes="(max-width: 1340px) 94vw, 1244px" alt="Two women laughing together on a white sofa" width="1600" height="1067" fetchpriority="high"></div>
+      <svg class="sprig" viewBox="0 0 300 300" aria-hidden="true">
+        <path class="branch halo" pathLength="1" d="M4 296C40 270 70 236 92 196S130 120 170 92 236 52 262 30"/>
+        <path class="branch twig halo" pathLength="1" d="M92 196C110 196 128 206 140 222"/>
+        <path class="branch twig halo" pathLength="1" d="M150 104C146 86 150 70 160 58"/>
+        <path class="branch twig halo" pathLength="1" d="M210 66C226 70 238 80 244 94"/>
+        <path class="branch" pathLength="1" d="M4 296C40 270 70 236 92 196S130 120 170 92 236 52 262 30"/>
+        <path class="branch twig" pathLength="1" d="M92 196C110 196 128 206 140 222"/>
+        <path class="branch twig" pathLength="1" d="M150 104C146 86 150 70 160 58"/>
+        <path class="branch twig" pathLength="1" d="M210 66C226 70 238 80 244 94"/>
+        <g transform="translate(40 268) rotate(-70) scale(1.5)"><use class="bud lf1" href="#leaf" x="0" y="-8" width="40" height="16"/></g>
+        <g transform="translate(70 236) rotate(18) scale(1.3)"><use class="bud lf2" href="#leaf" x="0" y="-8" width="40" height="16"/></g>
+        <g transform="translate(104 176) rotate(-125) scale(1.4)"><use class="bud lf3" href="#leaf" x="0" y="-8" width="40" height="16"/></g>
+        <g transform="translate(128 140) rotate(8) scale(1.2)"><use class="bud lf4" href="#leaf" x="0" y="-8" width="40" height="16"/></g>
+        <g transform="translate(190 80) rotate(-105) scale(1.2)"><use class="bud lf5" href="#leaf" x="0" y="-8" width="40" height="16"/></g>
+        <g transform="translate(232 50) rotate(28) scale(1.1)"><use class="bud lf6" href="#leaf" x="0" y="-8" width="40" height="16"/></g>
+        <g transform="translate(140 224) scale(1.9)"><use class="bud bl1" href="#blossom" x="-12" y="-12" width="24" height="24"/></g>
+        <g transform="translate(160 56) scale(1.55)"><use class="bud bl2" href="#blossom" x="-12" y="-12" width="24" height="24"/></g>
+        <g transform="translate(262 28) scale(2.1)"><use class="bud bl3" href="#blossom" x="-12" y="-12" width="24" height="24"/></g>
+        <g transform="translate(244 96) scale(1.05)"><use class="bud bl4" href="#blossom" x="-12" y="-12" width="24" height="24"/></g>
+        </svg>
+      <figcaption>Two circle leaders in the front room on a Tuesday before supper. Stock photo.</figcaption>
+    </figure>
+    <aside class="note">The headline names the reader, not the ministry. "Still becoming" lets a woman in without asking her to have it together, which is the real hesitation at the door. On load the words settle in once and the almond sprig draws itself; after that, nothing moves until the reader scrolls.</aside>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about" aria-labelledby="about-h">
+  <div class="wrap about-grid">
+    <h2 id="about-h" class="sr-only">About Almond House</h2>
+    <p class="statement">It started in 2017 with six women in a borrowed kitchen, asking a question none of us could answer alone: “Who is walking a little ahead of me?”</p>
+    <dl class="mv">
+      <div><dt>Our mission</dt><dd>To pair women with mentors who will stay with them through a whole season of life, and to keep a table where they can read Scripture together.</dd></div>
+      <div><dt>Our vision</dt><dd>A Nashville where no woman has to go looking for someone who has been where she is, and where every woman, in time, becomes that person for another.</dd></div>
+      <div><dt>What we're not</dt><dd>A church, or a replacement for yours. Women from more than sixty Nashville congregations come through our door, and a few from none yet.</dd></div>
+    </dl>
+    <blockquote class="verse">
+      <p>“I see a rod of an almond tree.”</p>
+      <footer>Jeremiah 1:11, <abbr title="King James Version">KJV</abbr></footer>
+      <p class="verse-why">In Israel the almond is the first tree to flower, often in late January while everything around it still looks like winter. We named the House after it, because many women first come to us in a hard season.</p>
+    </blockquote>
+    <aside class="note">Mission and vision are set as a definition list, not three icon cards. The "what we're not" line answers the first thing a pastor or a skeptical friend will ask.</aside>
+  </div>
+</section>
+
+<!-- STORY + GROWING LINE -->
+<section class="story" id="story" aria-labelledby="story-h">
+  <div class="wrap">
+    <header class="story-head">
+      <h2 id="story-h">From one kitchen table to a house with the porch light on</h2>
+      <aside class="note">The almond branch grows as you read, and a leaf opens at each year. It is tied to scroll position, so it moves only when the reader does. With reduced motion it is simply drawn in full.</aside>
+    </header>
+    <div class="vine-wrap">
+      <svg class="vine" aria-hidden="true" focusable="false"></svg>
+      <ol class="ms-list">
+        <li class="ms">
+          <p class="yr">2017</p>
+          <h3>Six women and a borrowed kitchen</h3>
+          <p>Marisol Avery invites five women from three different churches over for soup. Nobody leaves until eleven. All six come back the following Tuesday.</p>
+        </li>
+        <li class="ms">
+          <p class="yr">2018</p>
+          <h3>Eleven pairs, matched on index cards</h3>
+          <p>The first mentorship cohort is matched by hand at Marisol's dining table. Nine of those eleven pairs still meet for coffee.</p>
+          <figure class="ms-fig"><img src="img/journal.webp" alt="A hand writing in a notebook beside an open Bible" width="900" height="600" loading="lazy"><figcaption>The notebook every pair still gets. Stock photo.</figcaption></figure>
+        </li>
+        <li class="ms">
+          <p class="yr">2020</p>
+          <h3>The Porch goes online</h3>
+          <p>When the doors close, circles move to video and a 6 a.m. Psalms read-along begins. Three hundred women join that spring, some from as far as Knoxville.</p>
+        </li>
+        <li class="ms">
+          <p class="yr">2022</p>
+          <h3>A house of our own</h3>
+          <p>A 1920s bungalow on the east side: rented first, then bought, thanks to one anonymous family and a great many bake sales.</p>
+        </li>
+        <li class="ms">
+          <p class="yr">2024</p>
+          <h3>The first retreat</h3>
+          <p>Thirty-two women spent a weekend at a farm outside Leiper's Fork with no phones after dinner. Nine of them came back the next year as volunteers.</p>
+          <figure class="ms-fig"><img src="img/field.webp" alt="Two women in long dresses walking hand in hand across a grassy field" width="900" height="675" loading="lazy"><figcaption>Saturday afternoon of the first retreat. Stock photo.</figcaption></figure>
+        </li>
+        <li class="ms">
+          <p class="yr">2026</p>
+          <h3>Where we are now</h3>
+          <p>There are 120 mentorship pairs and 14 circles now. The first kitchen table sits in the House's front room.</p>
+        </li>
+        <li class="ms ms-next">
+          <p class="yr">Next</p>
+          <h3>Your chapter</h3>
+          <p>Tuesday Tables start again on January 5. Newcomers sit wherever there is a chair.</p>
+          <a class="tlink" href="#events">See the winter dates</a>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- PEOPLE -->
+<section class="people" id="people" aria-labelledby="people-h">
+  <div class="wrap people-grid">
+    <figure class="founder-fig"><img src="img/letter.webp" alt="A hand resting beside an open envelope and a blank card on a wooden table" width="720" height="900" loading="lazy"><figcaption>Marisol still answers the House mail by hand. Stock photo.</figcaption></figure>
+    <article class="letter">
+      <p class="ex-label">Example founder's letter, placeholder text</p>
+      <h2 id="people-h">“I didn't need another program so much as someone who would call me on Thursdays.”</h2>
+      <p class="dropcap">When I moved to Nashville I knew exactly two people and one of them was my landlord. I went to church every week and nobody did anything wrong, but I'd slip out during the last song and eat dinner standing up in my kitchen.</p>
+      <p>What changed things wasn't a sermon. It was an older woman named Bea who asked for my number and then actually used it, every week for a year. She remembered what I had told her the week before and asked how it had gone.</p>
+      <p>Almond House is my attempt to make Bea happen on purpose, for as many women as will come through the door. I'm so glad you found us.</p>
+      <p class="sign">Marisol</p>
+      <p class="fine">Marisol Avery is a fictional founder.</p>
+      <aside class="note">A founder's letter does the work an "About our team" grid can't: it gives the reason in her voice, and it gives donors a person to trust.</aside>
+    </article>
+    <div class="team">
+      <h3 class="team-h">Who runs the House</h3>
+      <ul class="team-list">
+        <li><span class="ini" aria-hidden="true">HT</span><div><b>Hanh Tran</b><span>Director of Mentorship</span><p>Matches every pair herself and keeps the prayer list.</p></div></li>
+        <li><span class="ini" aria-hidden="true">RP</span><div><b>Ruth Ellen Pruitt</b><span>Board chair</span><p>A mentor since 2018. Has mentored seven women and still sends each of them a birthday card.</p></div></li>
+        <li><span class="ini" aria-hidden="true">CB</span><div><b>Callie Brooks</b><span>Circles &amp; The Porch</span><p>Runs the 6 a.m. read-along. Hasn't missed one since 2020.</p></div></li>
+      </ul>
+      <p class="fine">Fictional people.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBERSHIP + ONLINE COMMUNITY -->
+<section class="join" id="join" aria-labelledby="join-h">
+  <div class="wrap join-grid">
+    <header class="join-head">
+      <h2 id="join-h">Two ways to belong to the House</h2>
+      <aside class="note">Two options instead of a three-tier pricing table. The line "no one is turned away for money" sits next to the price, where the worry starts.</aside>
+    </header>
+    <div class="tiers">
+      <div class="tier">
+        <h3>Friend of the House</h3>
+        <p class="price">Free</p>
+        <ul class="dash">
+          <li>Any Tuesday Table, any week</li>
+          <li>The Almond Letter, first Monday of the month</li>
+          <li>A login for The Porch, our online community</li>
+        </ul>
+        <a class="tlink" href="#letter">Start with the letter</a>
+      </div>
+      <div class="tier tier-member">
+        <h3>Member</h3>
+        <p class="price">$15 a month, <em>or what you can</em></p>
+        <ul class="dash">
+          <li>A circle of six to eight women, every other week for a year</li>
+          <li>First pick of retreat places and scholarships</li>
+          <li>A vote at the annual supper in October</li>
+        </ul>
+        <p class="promise">No one is turned away for money.</p>
+        <a class="tlink" href="#contact" data-topic="circle">Ask about joining a circle</a>
+      </div>
+      <p class="fine">Sample prices for this demo site.</p>
+    </div>
+    <aside class="porch" aria-labelledby="porch-h">
+      <div class="porch-top"><h3 id="porch-h">This week on The Porch</h3><span>Online, members &amp; friends</span></div>
+      <ol class="porch-list">
+        <li><time>Daily, 6:00 am</time><b>Psalms at six</b><span>One psalm, read aloud. Cameras optional.</span></li>
+        <li><time>Monday</time><b>The prayer wall</b><span>Every request gets a reply from the prayer team within a day.</span></li>
+        <li><time>Wed, 8:30 pm</time><b>New moms' corner</b><span>Babies on laps welcome.</span></li>
+        <li><time>Friday</time><b>Wins &amp; worries</b><span>A weekly thread for good news and prayer requests.</span></li>
+      </ol>
+      <aside class="note">On a real site this would come from the community platform's calendar. Showing a real week makes "online community" mean something.</aside>
+    </aside>
+  </div>
+</section>
+
+<!-- PROGRAMS -->
+<section class="programs" id="programs" aria-labelledby="prog-h">
+  <div class="wrap">
+    <header class="prog-head">
+      <h2 id="prog-h">Four ways in</h2>
+      <aside class="note">Each program states how often it meets and where, which are the first two questions. "See the dates" filters the calendar below to that program.</aside>
+    </header>
+    <ol class="prog-list">
+      <li class="prog p1">
+        <figure><img src="img/soup.webp" alt="One pair of hands passing a bowl of soup to another across a supper table" width="700" height="525" loading="lazy"></figure>
+        <h3>Gatherings</h3>
+        <p class="cad">Every Tuesday, 7 pm · The House</p>
+        <p>Tuesday Table is supper and a short talk from a woman who's lived it, then conversation until the dishes are done. Childcare is in the next room.</p>
+        <a class="tlink see" href="#events" data-filter="gathering">See the dates</a>
+      </li>
+      <li class="prog p2">
+        <figure><img src="img/reading.webp" alt="Two women holding an open Bible together on a lap" width="700" height="525" loading="lazy"></figure>
+        <h3>Bible study</h3>
+        <p class="cad">Thursday mornings &amp; online · 4 to 8 weeks</p>
+        <p>One book of the Bible at a time, read slowly. Each circle reads the passage during the week and talks it through on Thursday.</p>
+        <a class="tlink see" href="#events" data-filter="study">See the dates</a>
+      </li>
+      <li class="prog p3">
+        <figure><img src="img/pair.webp" alt="A woman laughing across a café table from a friend" width="700" height="525" loading="lazy"></figure>
+        <h3>Mentorship</h3>
+        <p class="cad">Nine-month pairs · matched each January &amp; August</p>
+        <p>One woman, one mentor, coffee every other week. The heart of the House, explained in full below.</p>
+        <a class="tlink see" href="#events" data-filter="mentorship">See the dates</a>
+      </li>
+      <li class="prog p4">
+        <figure><img src="img/lookout.webp" alt="Three women with their arms around each other, looking out at an evening sky" width="700" height="525" loading="lazy"></figure>
+        <h3>Retreats</h3>
+        <p class="cad">A winter night away and a spring weekend · near Leiper's Fork</p>
+        <p>A weekend away with long walks and quiet mornings. Scholarships cover about half the places.</p>
+        <a class="tlink see" href="#events" data-filter="retreat">See the dates</a>
+      </li>
+    </ol>
+    <p class="fine prog-fine">Program photos are licensed stock, not Almond House events.</p>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="events" id="events" aria-labelledby="ev-h">
+  <div class="wrap">
+    <header class="ev-head">
+      <div>
+        <h2 id="ev-h">Winter and spring dates</h2>
+      </div>
+      <div class="filters" role="group" aria-label="Filter events by program">
+        <button type="button" data-f="all" aria-pressed="true">All<span class="sr-only">, 12 events</span> <span class="ct" aria-hidden="true">12</span></button>
+        <button type="button" data-f="gathering" aria-pressed="false">Gatherings<span class="sr-only">, 4 events</span> <span class="ct" aria-hidden="true">4</span></button>
+        <button type="button" data-f="study" aria-pressed="false">Bible study<span class="sr-only">, 3 events</span> <span class="ct" aria-hidden="true">3</span></button>
+        <button type="button" data-f="mentorship" aria-pressed="false">Mentorship<span class="sr-only">, 3 events</span> <span class="ct" aria-hidden="true">3</span></button>
+        <button type="button" data-f="retreat" aria-pressed="false">Retreats<span class="sr-only">, 2 events</span> <span class="ct" aria-hidden="true">2</span></button>
+      </div>
+      <p class="sr-only" id="evStatus" aria-live="polite"></p>
+    </header>
+    <ul class="ev-grid">
+      <li class="ev" data-type="gathering"><p class="d"><b>05</b><span>Jan<br>Tue</span></p><p class="t">Gathering</p><h3 id="ev1">Tuesday Table: soup and new-year honesty</h3><p class="m">7:00–8:30 pm · The House, East Nashville</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev1"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="study"><p class="d"><b>07</b><span>Jan<br>Thu</span></p><p class="t">Bible study</p><h3 id="ev2">Ruth: a study in staying</h3><p class="m">8 weeks · 9:30 am at the House, or 8 pm on The Porch</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev2"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="mentorship"><p class="d"><b>09</b><span>Jan<br>Sat</span></p><p class="t">Mentorship</p><h3 id="ev3">Spring matching morning</h3><p class="m">9:30–11:30 am · Fellowship hall, Germantown</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev3"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="gathering"><p class="d"><b>19</b><span>Jan<br>Tue</span></p><p class="t">Gathering</p><h3 id="ev4">Tuesday Table: your grandmother's recipe</h3><p class="m">7:00–8:30 pm · The House. Bring a dish and the story.</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev4"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="mentorship"><p class="d"><b>23</b><span>Jan<br>Sat</span></p><p class="t">Mentorship</p><h3 id="ev5">Mentor training, part one</h3><p class="m">9 am–noon · The House. Part two is February 6.</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev5"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="study"><p class="d"><b>04</b><span>Feb<br>Thu</span></p><p class="t">Bible study</p><h3 id="ev6">Psalms at six: a winter guide</h3><p class="m">4 weeks · a printed guide for the daily 6 am read-along on The Porch</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev6"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="gathering"><p class="d"><b>09</b><span>Feb<br>Tue</span></p><p class="t">Gathering</p><h3 id="ev7">Long-table supper in Sylvan Park</h3><p class="m">6:30 pm · A host home, address sent on RSVP</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev7"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="retreat"><p class="d"><b>19</b><span>Feb<br>Fri–Sat</span></p><p class="t">Retreat</p><h3 id="ev8">Winter quiet: one night away</h3><p class="m">Farm outside Leiper's Fork · 16 places</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev8"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="mentorship"><p class="d"><b>06</b><span>Mar<br>Sat</span></p><p class="t">Mentorship</p><h3 id="ev9">Pairs brunch</h3><p class="m">10 am · A café in 12 South, on the House</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev9"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="study"><p class="d"><b>11</b><span>Mar<br>Thu</span></p><p class="t">Bible study</p><h3 id="ev10">Women who met Jesus</h3><p class="m">6 weeks · 9:30 am at the House</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev10"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="retreat"><p class="d"><b>19</b><span>Mar<br>Fri–Sun</span></p><p class="t">Retreat</p><h3 id="ev11">The Almond Blossom Weekend</h3><p class="m">Farm outside Leiper's Fork · 40 places, 20 scholarships</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev11"><span class="sl">Save a seat</span></button></li>
+      <li class="ev" data-type="gathering"><p class="d"><b>30</b><span>Mar<br>Tue</span></p><p class="t">Gathering</p><h3 id="ev12">Tuesday Table: bring-a-friend night</h3><p class="m">7:00–8:30 pm · The House</p><button class="seat" type="button" aria-pressed="false" aria-describedby="ev12"><span class="sl">Save a seat</span></button></li>
+    </ul>
+    <button class="ev-more" type="button" id="evMore" hidden>More dates</button>
+    <p class="fine ev-fine">Tuesday Tables run every week; the four listed here are the themed nights. Sample events for winter and spring 2027. Saving a seat here only marks it on this page; nothing is booked.</p>
+    <aside class="note">The filter rearranges the cards rather than jumping, so the eye can follow which events stayed. A screen reader hears how many events are now showing.</aside>
+  </div>
+</section>
+
+<!-- MENTORSHIP -->
+<section class="mentor" id="mentorship" aria-labelledby="men-h">
+  <div class="wrap mentor-grid">
+    <figure class="mentor-fig"><img src="img/mentor.webp" alt="An older woman with grey hair laughing as she talks with another woman over coffee" width="1000" height="667" loading="lazy"><figcaption>A mentor and her pair over coffee. Stock photo.</figcaption></figure>
+    <div class="mentor-copy">
+      <h2 id="men-h">Each mentorship pairs one woman with an older mentor for nine months.</h2>
+      <p class="lede">Mentors are women at least ten years older, in faith or in life, and they are trained over two Saturday mornings. Nobody needs a perfect marriage or a theology degree, only patience and a free hour every other week.</p>
+      <ol class="months">
+        <li><span>Month 0</span><b>Apply</b>A short form and a coffee with Hanh.</li>
+        <li><span>Month 1</span><b>Matched</b>By season of life, not by age alone.</li>
+        <li><span>Months 1–9</span><b>Every other week</b>Coffee or a walk, with texts in between.</li>
+        <li><span>Month 9</span><b>Send-off supper</b>Many pairs keep going. Some swap roles.</li>
+      </ol>
+      <div class="mentor-act">
+        <a class="btn" href="#contact" data-topic="mentee">Find a mentor<svg class="arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+        <a class="tlink" href="#contact" data-topic="mentor">Become a mentor</a>
+      </div>
+    </div>
+    <blockquote class="pull">
+      <p class="ex-label">Example story, placeholder text</p>
+      <p>“I thought I'd get advice. What I got was Joan in the hospital waiting room the morning of my dad's surgery, with two coffees and her Bible.”</p>
+      <footer>Mentee, paired in 2025</footer>
+    </blockquote>
+    <aside class="note">The steps are measured in months because that's how a woman weighs the commitment. The quote is labelled as placeholder text, as every review on these samples is.</aside>
+  </div>
+</section>
+
+<!-- GIVE -->
+<section class="give" id="give" aria-labelledby="give-h">
+  <div class="wrap give-grid">
+    <header class="give-head">
+      <h2 id="give-h">What your gift becomes</h2>
+      <p>Almond House runs on gifts from people who were once on the other side of the coffee cup. Pick an amount and we'll tell you exactly where it goes.</p>
+      <div class="alloc">
+        <p class="alloc-h">Where each dollar went in 2026 <span>(sample figures)</span></p>
+        <ul>
+          <li style="--w:46%"><span>Mentorship pairs</span><b>46¢</b></li>
+          <li style="--w:24%"><span>Tuesday Tables &amp; childcare</span><b>24¢</b></li>
+          <li style="--w:18%"><span>Retreat scholarships</span><b>18¢</b></li>
+          <li style="--w:12%"><span>Keeping the House open</span><b>12¢</b></li>
+        </ul>
+      </div>
+      <aside class="note">Donors give more when they can picture the result. Each amount turns into a specific thing, drawn as it's described, and monthly gifts are shown as a year's total.</aside>
+    </header>
+
+    <div class="giver" id="giver">
+      <form class="g-pick" id="givePick" method="post" novalidate>
+        <fieldset class="freq">
+          <legend class="sr-only">How often</legend>
+          <label><input type="radio" name="freq" value="once" checked><span>One time</span></label>
+          <label><input type="radio" name="freq" value="monthly"><span>Monthly</span></label>
+        </fieldset>
+        <fieldset class="amts">
+          <legend class="g-legend">Amount</legend>
+          <div class="amt-row" id="amtRow">
+            <label><input type="radio" name="amt" value="25"><span>$25</span></label>
+            <label><input type="radio" name="amt" value="40" checked><span>$40</span></label>
+            <label><input type="radio" name="amt" value="100"><span>$100</span></label>
+            <label><input type="radio" name="amt" value="250"><span>$250</span></label>
+          </div>
+          <label class="other"><span class="other-l">Other amount</span><span class="other-in"><span aria-hidden="true">$</span><input id="otherAmt" name="other" inputmode="decimal" autocomplete="off" ></span></label>
+        </fieldset>
+        <div class="g-out">
+          <svg class="g-ill" viewBox="0 0 160 120" aria-hidden="true">
+            <g data-ill="mugs"><path d="M22 104h116"/><path d="M34 58h32v30a11 11 0 0 1-11 11H45a11 11 0 0 1-11-11Z"/><path d="M66 66a8 8 0 0 1 0 16"/><path d="M86 64h30v24a11 11 0 0 1-11 11h-8a11 11 0 0 1-11-11Z"/><path d="M116 70a7 7 0 0 1 0 14"/><path class="steam" d="M44 48c-5-6 5-9 0-16"/><path class="steam" d="M56 50c-5-6 5-9 0-16"/><path class="steam" d="M101 54c-5-6 5-9 0-16"/><path class="acc" d="M86 72h30v16a11 11 0 0 1-11 11h-8a11 11 0 0 1-11-11Z"/></g>
+            <g data-ill="journal" class="on"><path d="M80 34C66 27 44 27 26 33v62c18-6 40-6 54 2 14-8 36-8 54-2V33c-18-6-40-6-54 1Z"/><path d="M80 34v63"/><path d="M38 48c10-3 22-3 32 0M38 60c10-3 22-3 32 0M38 72c10-3 22-3 32 0M90 48c10-3 22-3 32 0M90 60c10-3 18-3 26-1"/><path class="acc" d="M108 30v34l-5-5-5 5V29Z"/></g>
+            <g data-ill="blocks"><path d="M22 104h116"/><path d="M38 72h30v32H38Z"/><path d="M72 72h30v32H72Z"/><path d="M56 40l29 3-3 29-29-3Z"/><path d="M106 84h22v20h-22Z"/><path class="acc" d="M106 84h22v20h-22Z"/><path d="M48 96l5-16 5 16M50 91h6M82 80v16h5a4 4 0 0 0 0-8h-5 4a4 4 0 0 0 0-8h-4M76 60c0-6 9-8 11-3"/></g>
+            <g data-ill="cabin"><path d="M14 104h132"/><path d="M30 104V66l38-30 38 30v38"/><path d="M22 72l46-38 46 38"/><path d="M58 104V82h20v22"/><path class="acc" d="M84 70h14v12H84Z"/><path d="M84 70h14v12H84ZM91 70v12"/><path d="M128 104V74c0-8-4-14-8-18M128 82c4-6 10-8 14-8"/><circle cx="118" cy="52" r="5"/><circle cx="130" cy="60" r="4"/><circle cx="142" cy="70" r="4.5"/></g>
+            <g data-ill="books"><path d="M22 104h116"/><path d="M40 104V92h74v12M46 92V80h62v12M38 80V68h70v12"/><path class="acc" d="M46 92h62v12H46Z" transform="translate(-6 0)"/><path d="M114 60v-8c6 0 10 2 10 8v20c0 4-3 6-6 6h-8c-3 0-6-2-6-6V60c0-6 4-8 10-8"/></g>
+            <g data-ill="chairs"><path d="M14 104h132"/><path d="M28 56v48M28 80h26v24M28 80V56c0-6 4-8 8-8"/><path d="M132 56v48M132 80h-26v24M132 80V56c0-6-4-8-8-8"/><path d="M70 82h20M80 82v22M72 104h16"/><path class="acc" d="M74 70h12v12H74Z"/><path d="M74 70h12v12H74Z"/></g>
+            <g data-ill="circle"><circle cx="80" cy="62" r="24"/><circle class="acc" cx="80" cy="62" r="6"/><circle cx="80" cy="24" r="6"/><circle cx="107" cy="35" r="6"/><circle cx="118" cy="62" r="6"/><circle cx="107" cy="89" r="6"/><circle cx="80" cy="100" r="6"/><circle cx="53" cy="89" r="6"/><circle cx="42" cy="62" r="6"/><circle cx="53" cy="35" r="6"/></g>
+            <g data-ill="house"><path d="M10 104h140"/><path d="M28 104V58h104v46"/><path d="M20 62l60-34 60 34"/><path d="M28 76h104"/><path d="M38 76v28M122 76v28"/><path d="M72 104V86h16v18"/><path class="acc" d="M46 84h14v12H46ZM100 84h14v12h-14Z"/><path d="M46 84h14v12H46ZM100 84h14v12h-14Z"/><path d="M80 40v8"/><circle class="acc" cx="80" cy="52" r="3.5"/></g>
+          </svg>
+          <p class="g-sentence" id="gSentence"><b>$40</b> provides a mentorship journal and a year of small-group materials for one woman.</p>
+          <p class="g-year" id="gYear"></p>
+          <p class="sample-tag">Sample figures</p>
+        </div>
+        <p class="sr-only" id="gLive" aria-live="polite"></p>
+        <button class="btn btn-light btn-block" type="button" id="toCheckout">Give $40<svg class="arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></button>
+        <p class="nojs-only nojs-call">To give by phone, call (615) 555-0142.</p>
+        <p class="g-err" id="gErr" role="alert" hidden>Enter an amount of at least $5.</p>
+      </form>
+
+      <form class="g-check" id="giveCheck" method="post" novalidate hidden>
+        <h3 tabindex="-1">Your gift</h3>
+        <dl class="g-sum"><div><dt>Amount</dt><dd id="sumAmt">$40</dd></div><div><dt>Frequency</dt><dd id="sumFreq">One time</dd></div></dl>
+        <label class="field"><span class="fl">Where it's needed</span>
+          <select name="fund"><option>Wherever it's needed most</option><option>Mentorship</option><option>Retreat scholarships</option><option>Childcare team</option></select><span class="line"></span></label>
+        <label class="field"><span class="fl">Email for your receipt</span><input type="email" name="email" autocomplete="email" placeholder="you@example.com" required><span class="line"></span></label>
+        <label class="cover"><input type="checkbox" name="cover" checked><span>Add <b id="feeAmt">$1.46</b> so the card fee doesn't come out of the gift</span></label>
+        <div class="card-ph"><p>The payment provider's secure card form appears here on a live site.</p></div>
+        <p class="g-err" id="ckErr" role="alert" hidden>Add an email address so we can send a receipt.</p>
+        <button class="btn btn-light btn-block" type="submit" id="ckGo">Complete demo gift</button>
+        <button class="back" type="button" id="ckBack">Change amount</button>
+      </form>
+
+      <div class="g-done" id="giveDone" role="status" tabindex="-1" hidden>
+        <svg class="done-mark" viewBox="-30 -30 60 60" aria-hidden="true"><circle class="ring" r="26" pathLength="1"/><g transform="scale(1.3)"><use href="#blossom" x="-12" y="-12" width="24" height="24"/></g></svg>
+        <h3>Thank you for your gift.</h3>
+        <p id="doneTxt">This is a sample site, so nothing was charged. On a live site you'd get a receipt by email.</p>
+        <button class="back" type="button" id="doneAgain">Start over</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVE: VOLUNTEER + PARTNERS -->
+<section class="serve" id="serve" aria-labelledby="serve-h">
+  <div class="wrap serve-grid">
+    <header class="serve-head">
+      <h2 id="serve-h">Volunteers and partners</h2>
+    </header>
+    <figure class="serve-fig"><img src="img/crew.webp" alt="Two women cooking together at a kitchen counter" width="720" height="960" loading="lazy"><figcaption>Two of the Tuesday Table crew getting supper ready. Stock photo.</figcaption></figure>
+    <div class="roles">
+      <h3>Volunteer</h3>
+      <ul class="role-list">
+        <li><b>Tuesday Table crew</b><span>Set up, cook, wash up.</span><i>2nd or 4th Tuesday, 5:30–9 pm</i></li>
+        <li><b>Childcare team</b><span>Background-checked and trained, so mothers can sit through a whole evening.</span><i>One evening a month</i></li>
+        <li><b>Drivers</b><span>Rides to retreats and appointments.</span><i>When you can</i></li>
+        <li><b>Prayer team</b><span>Reply to requests on The Porch, from home.</span><i>About 20 minutes a day</i></li>
+      </ul>
+      <a class="tlink" href="#contact" data-topic="volunteer">Offer an evening</a>
+      <aside class="note">Every role says how much time it takes. "Volunteer with us" without a number is the one people put off.</aside>
+    </div>
+    <div class="partners">
+      <h3>Partner with us</h3>
+      <dl>
+        <div><dt>Churches</dt><dd>Host a circle in your building, or borrow our mentor training for your own people.</dd></div>
+        <div><dt>Local businesses</dt><dd>Cover the supper for one Tuesday Table, about $180.</dd></div>
+        <div><dt>Foundations &amp; families</dt><dd>Underwrite retreat scholarships. You'll get the report and, with permission, the photos.</dd></div>
+      </dl>
+      <a class="tlink" href="#contact" data-topic="partner">Start a conversation</a>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="letter-sec" id="letter" aria-labelledby="letter-h">
+  <div class="wrap letter-grid">
+    <div class="letter-copy">
+      <h2 id="letter-h">The Almond Letter, on the first Monday of each month</h2>
+      <p>Each one has a short reflection and one woman's story, with the month's dates at the bottom.</p>
+      <blockquote class="excerpt"><p>“Advent is for women who are tired of pretending they aren't waiting for something.”</p><footer>From the December letter (example, placeholder text)</footer></blockquote>
+    </div>
+    <p class="nojs-only nojs-call">To get the letter, write to hello@almondhouse.example or call (615) 555-0142.</p>
+    <form class="nl" id="nl" method="post" novalidate>
+      <div class="nl-row">
+        <label class="field nl-field"><span class="fl">Your email</span><input type="email" name="email" autocomplete="email" placeholder="you@example.com" required><span class="line"></span></label>
+        <button class="btn" type="submit">Send me the letter</button>
+      </div>
+      <p class="nl-err" id="nlErr" role="alert" hidden>That email address doesn't look complete.</p>
+      <p class="fine">Demo form: nothing is sent or stored.</p>
+      <div class="nl-done" role="status" tabindex="-1" hidden>
+        <div class="env">
+          <svg class="pressed" viewBox="0 0 120 120" aria-hidden="true">
+            <path class="stem" pathLength="1" d="M18 110C40 92 54 70 62 46S80 14 98 8"/>
+            <g transform="translate(42 88) rotate(-70) scale(.8)"><use class="pb l1" href="#leaf" x="0" y="-8" width="40" height="16"/></g>
+            <g transform="translate(58 58) rotate(8) scale(.75)"><use class="pb l2" href="#leaf" x="0" y="-8" width="40" height="16"/></g>
+            <g transform="translate(98 9) scale(1.15)"><use class="pb b1" href="#blossom" x="-12" y="-12" width="24" height="24"/></g>
+            <g transform="translate(72 30) scale(.8)"><use class="pb b2" href="#blossom" x="-12" y="-12" width="24" height="24"/></g>
+          </svg>
+          <div>
+            <h3>You're on the list.</h3>
+            <p>Your first Almond Letter arrives Monday, January 4. It comes from hello@almondhouse.example, so you'll know it's us.</p>
+            <p class="fine">Sample site: no email was collected.</p>
+          </div>
+        </div>
+      </div>
+    </form>
+    <aside class="note">The success state is a small pressed flower, a thank-you note rather than a toast. It also tells her when to expect the first letter, which cuts "did that work?" emails.</aside>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap contact-grid">
+    <div class="ct-info">
+      <h2 id="ct-h">Write to us, and Hanh or Callie will reply within two working days.</h2>
+      <dl class="ct-dl">
+        <div><dt>The House</dt><dd>1400 Example Ave<br>Nashville, TN 37206</dd></div>
+        <div><dt>Phone</dt><dd><a href="tel:+16155550142">(615) 555-0142</a></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:hello@almondhouse.example">hello@almondhouse.example</a></dd></div>
+        <div><dt>Office hours</dt><dd>Tuesday &amp; Thursday, <span class="nw">10 am–4 pm</span></dd></div>
+      </dl>
+      <p class="crisis">If you're in crisis, call or text <a href="tel:988">988</a> any time, day or night.</p>
+    </div>
+    <p class="nojs-only nojs-call">Write to hello@almondhouse.example or call (615) 555-0142, Tuesday and Thursday, 10 am to 4 pm.</p>
+    <form class="ct-form" id="ctForm" method="post" novalidate>
+      <div class="two">
+        <label class="field"><span class="fl">Your name</span><input name="name" autocomplete="name" required><span class="line"></span></label>
+        <label class="field"><span class="fl">Email</span><input name="email" type="email" autocomplete="email" required><span class="line"></span></label>
+      </div>
+      <label class="field"><span class="fl">I'd like to</span>
+        <select name="topic" id="ctTopic">
+          <option value="table">Come to a Tuesday Table</option>
+          <option value="circle">Join a circle</option>
+          <option value="mentee">Find a mentor</option>
+          <option value="mentor">Become a mentor</option>
+          <option value="volunteer">Volunteer</option>
+          <option value="partner">Partner with Almond House</option>
+          <option value="other">Something else</option>
+        </select><span class="line"></span></label>
+      <label class="field"><span class="fl">Anything we should know? <i>Optional</i></span><textarea name="msg" rows="4"></textarea><span class="line"></span></label>
+      <p class="form-err" id="ctErr" role="alert" hidden>Please add your name and a complete email address.</p>
+      <button class="btn" type="submit">Send message<svg class="arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></button>
+      <div class="ct-done" role="status" tabindex="-1" hidden>
+        <h3>Thank you. We'll be in touch.</h3>
+        <p>This is a sample site, so your message wasn't sent. On a live site it would reach the House inbox straight away.</p>
+      </div>
+      <aside class="note">"I'd like to" routes the message before anyone reads it. Buttons around the page ("Find a mentor", "Offer an evening") pre-select it.</aside>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <p class="foot-word">Almond <i>House</i></p>
+      <p>A mentorship and community house for women. East Nashville, since 2017.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="#about">About</a><a href="#story">Our story</a><a href="#programs">Programs</a><a href="#events">Events</a><a href="#mentorship">Mentorship</a><a href="#give">Give</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="foot-ct"><p>1400 Example Ave, Nashville, TN 37206</p><p><a href="tel:+16155550142">(615) 555-0142</a></p><p>501(c)(3) nonprofit (placeholder)</p></div>
+  </div>
+  <div class="wrap foot-base"><p>Almond House is a fictional organization. This is a sample website built by EvWorks. Licensed stock photography (Unsplash). Scripture quotation from the King James Version (public domain).</p></div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>

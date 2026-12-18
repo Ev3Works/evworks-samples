@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Datum Detail Co. | Mobile Paint Correction &amp; Ceramic Coating in Scottsdale (Sample Site)</title>
+<meta name="description" content="Sample website for a fictional mobile detailing and ceramic coating studio in Scottsdale, Arizona, built by EvWorks.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0b0c0d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sample detailing website by EvWorks">
+<meta property="og:description" content="A sample site for a fictional mobile detailing studio: a paint-correction demo, a water-beading test and a package builder with sample pricing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400..700&family=Saira:wdth,wght@100..125,300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0c0d'/%3E%3Crect x='7' y='5' width='18' height='15' fill='none' stroke='%23eceee8' stroke-width='2.4'/%3E%3Cpath d='M16 20v3M11 28h10l-5-5z' fill='%23eceee8' stroke='%23eceee8' stroke-width='1.6'/%3E%3C/svg%3E">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample-bar" role="note">
+  <div class="wrap sb-in">
+    <p><span class="sb-long">Sample site — fictional business — built by EvWorks. Names, numbers, prices and reviews are placeholders.</span><span class="sb-short">Sample site by EvWorks. Fictional business.</span></p>
+    <button class="notes-toggle" type="button">Show design notes</button>
+  </div>
+</div>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Datum Detail Co. home">
+      <svg class="logo-mark" viewBox="0 0 24 30" aria-hidden="true"><rect x="2" y="1.5" width="20" height="17"/><path d="M6.5 10h11"/><path d="M12 18.5v4"/><path class="tri" d="M6.5 28.5h11L12 22.5z"/></svg>
+      <span class="logo-word">Datum</span>
+      <span class="logo-sub">Detail Co.<i>Scottsdale, AZ</i></span>
+    </a>
+    <nav class="links" id="menu" aria-label="Main">
+      <a href="#packages">Packages</a>
+      <a href="#process">Process</a>
+      <a href="#coating">Coating</a>
+      <a href="#work">Work</a>
+      <a href="#area">Area</a>
+      <a href="#faq">FAQ</a>
+      <a class="menu-call" href="tel:+14805550162">Call (480) 555-0162</a>
+      <a class="menu-book" href="#book">Book a detail</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="nav-phone" href="tel:+14805550162">(480) 555-0162</a>
+      <a class="btn btn-acc btn-sm" href="#book">Book</a>
+    </div>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 id="h1"><span class="ln"><span>Swirls out,</span></span> <span class="ln"><span>coating on,</span></span> <span class="ln"><span>in your</span></span> <span class="ln"><span>driveway.</span></span></h1>
+      <p class="lead">Mobile paint correction and ceramic coating, from Carefree down to Chandler. The van carries its own water, power and shade, so all we need is somewhere to park.</p>
+
+      <p class="nojs-call">To check whether we cover your area, call <a href="tel:+14805550162">(480) 555-0162</a>. We work the Valley in three zones, two days a week each.</p>
+      <form class="finder" id="finder" novalidate>
+        <p class="finder-h" id="finderH">Find our next stop near you</p>
+        <div class="finder-row">
+          <label class="fld"><span class="fl">ZIP code</span><input id="fzip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="5 digits"></label>
+          <label class="fld"><span class="fl">Vehicle</span>
+            <select id="fsize" name="size"><option value="sedan">Coupe or sedan</option><option value="suv">SUV or crossover</option><option value="truck">Truck or 3-row</option></select>
+          </label>
+          <button class="btn btn-acc" type="submit">Find a slot</button>
+        </div>
+        <div class="finder-out" aria-live="polite"><p class="fo-idle">We work the Valley in three zones, two days a week each. Enter a ZIP to see yours.</p></div>
+      </form>
+      <aside class="note">The headline says what the service does and where, in seven words. The ZIP finder answers the first question people have about a mobile detailer: do you come to me, and when?</aside>
+    </div>
+
+    <figure class="lab" id="lab" aria-labelledby="labCap">
+      <div class="lab-head" aria-hidden="true"><span>Black front door, as found</span></div>
+      <div class="lab-stage">
+        <canvas class="lab-cv" aria-hidden="true"></canvas>
+        <div class="lab-tag lab-tag-l" aria-hidden="true">Corrected</div>
+        <div class="lab-tag lab-tag-r" aria-hidden="true">As found</div>
+        <div class="lab-handle" role="slider" tabindex="0" aria-label="Polisher position" aria-valuemin="0" aria-valuemax="100" aria-valuenow="46" aria-valuetext="46 percent of the panel corrected" aria-describedby="labHelp"><span class="lh-grip" aria-hidden="true"></span></div>
+      </div>
+      <div class="lab-foot">
+        <dl class="lab-read">
+          <div><dt>Corrected</dt><dd><span id="labPct">46%</span></dd></div>
+        </dl>
+        <button class="play-btn" type="button" id="labPlay" hidden><span class="pb-ico" aria-hidden="true"></span><span class="pb-txt">Pause lamp</span></button>
+      </div>
+      <aside class="note">The signature piece is drawn in code, not a photo. Swirls only light up where a scratch sits at right angles to the lamp, which is how they look on a real car. The polisher handle is a proper slider, so keyboards and screen readers can use it.</aside>
+      <figcaption id="labCap"><span id="labHelp">Paint-correction demo. Drag the polisher line, or focus it and use the arrow keys. The right side shows swirl marks lighting up around a moving inspection lamp; the left side shows the same paint after polishing.</span></figcaption>
+    </figure>
+    <noscript><figure class="lab-static"><img src="img/silhouette.webp" alt="Side profile of a black car at dusk, trees reflected in the window" width="1600" height="1067"><figcaption>Stock photo. The paint-correction demo that normally sits here needs JavaScript.</figcaption></figure></noscript>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="sec pk paper" id="packages" aria-labelledby="pkH">
+  <div class="wrap">
+    <header class="pk-head">
+      <h2 id="pkH">Packages and sample prices</h2>
+      <aside class="note">Most detailing sites hide prices behind "call for a quote". A spec sheet with a sample price filters out bargain hunters and gives serious buyers the detail they want before they call.</aside>
+    </header>
+
+    <div class="pk-grid">
+      <div class="pk-ctrl">
+        <noscript><table class="pk-static"><caption>Sample prices for a coupe or sedan. SUVs run about 20% more, trucks about 40% more.</caption><tbody><tr><th scope="row">P0 Maintenance wash</th><td>$95</td></tr><tr><th scope="row">P1 Enhancement polish</th><td>$425</td></tr><tr><th scope="row">P2 Paint correction</th><td>$790</td></tr><tr><th scope="row">C1 Coating, single layer</th><td>$890</td></tr><tr><th scope="row">C2 Coating, two layers</th><td>$1,490</td></tr><tr><th scope="row">C3 Coating, full vehicle</th><td>$1,990</td></tr></tbody></table></noscript>
+        <p class="pk-intro">Choose the vehicle, then the level of work. The sheet shows what happens to the paint, how long we&rsquo;re in your driveway and a sample price.</p>
+        <fieldset class="pk-size">
+          <legend>Vehicle</legend>
+          <div class="seg3">
+            <label><input type="radio" name="vsize" value="sedan" checked><span><svg viewBox="0 10 400 112" aria-hidden="true"><path d="M24 96H58A26 26 0 0 1 110 96H284A26 26 0 0 1 336 96H372C380 96 383 92 382 84L380 70C379 64 374 61 366 60L322 56C300 44 272 33 240 31H196C172 31 154 40 130 55L62 63C40 66 26 70 22 78L20 88C20 93 21 96 24 96Z"/><circle cx="84" cy="96" r="19"/><circle cx="310" cy="96" r="19"/></svg>Coupe / sedan</span></label>
+            <label><input type="radio" name="vsize" value="suv"><span><svg viewBox="0 10 400 112" aria-hidden="true"><path d="M22 97H56A27 27 0 0 1 110 97H282A27 27 0 0 1 336 97H374C380 97 384 93 384 86V52C384 44 380 38 372 34L356 26C350 22 342 20 334 20H170C154 20 142 25 128 34L100 52L52 58C34 61 24 66 21 76L19 90C19 94 20 97 22 97Z"/><circle cx="83" cy="97" r="20"/><circle cx="309" cy="97" r="20"/></svg>SUV / crossover</span></label>
+            <label><input type="radio" name="vsize" value="truck"><span><svg viewBox="0 10 400 112" aria-hidden="true"><path d="M16 97H54A27 27 0 0 1 108 97H284A27 27 0 0 1 338 97H386C389 97 390 95 390 92V58H226V26C226 20 222 17 216 17H150C140 17 132 21 124 28L98 54L44 60C28 62 18 68 16 78L14 91C14 94 15 97 16 97Z"/><circle cx="81" cy="97" r="20"/><circle cx="311" cy="97" r="20"/></svg>Truck / 3-row</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="pk-list">
+          <legend>Level of work</legend>
+          <label class="pk-opt"><input type="radio" name="pkg" value="wash"><span class="po-n">P0</span><span class="po-t"><b>Maintenance wash</b><small>Two-bucket hand wash, wheels, glass, spray sealant.</small></span></label>
+          <label class="pk-opt"><input type="radio" name="pkg" value="enh"><span class="po-n">P1</span><span class="po-t"><b>Enhancement polish</b><small>One polishing step. Takes out the light haze.</small></span></label>
+          <label class="pk-opt"><input type="radio" name="pkg" value="corr"><span class="po-n">P2</span><span class="po-t"><b>Paint correction</b><small>Compound, then polish. Most swirls gone.</small></span></label>
+          <p class="pk-div">Ceramic coating</p>
+          <label class="pk-opt"><input type="radio" name="pkg" value="c1"><span class="po-n">C1</span><span class="po-t"><b>Coating, single layer</b><small>One-step polish, one coat on paint.</small></span></label>
+          <label class="pk-opt"><input type="radio" name="pkg" value="c2" checked><span class="po-n">C2</span><span class="po-t"><b>Coating, two layers</b><small>Two-step correction, base and top coat.</small></span></label>
+          <label class="pk-opt"><input type="radio" name="pkg" value="c3"><span class="po-n">C3</span><span class="po-t"><b>Coating, full vehicle</b><small>C2 plus wheel faces, glass and trim.</small></span></label>
+        </fieldset>
+      </div>
+
+      <div class="sheet" role="region" aria-labelledby="sheetH">
+        <div class="sheet-top">
+          <h3 id="sheetH"><span class="sh-code" data-k="code">C2</span> <span data-k="name">Coating, two layers</span></h3>
+          <svg class="sheet-car" viewBox="0 0 400 124" aria-hidden="true">
+            <g class="car car-sedan"><path d="M24 96H58A26 26 0 0 1 110 96H284A26 26 0 0 1 336 96H372C380 96 383 92 382 84L380 70C379 64 374 61 366 60L322 56C300 44 272 33 240 31H196C172 31 154 40 130 55L62 63C40 66 26 70 22 78L20 88C20 93 21 96 24 96Z"/><path class="win" d="M140 56C158 45 176 38 198 37H236C262 38 284 46 302 56Z M214 37V56"/><circle cx="84" cy="96" r="19"/><circle cx="310" cy="96" r="19"/><path class="dim" d="M20 114H383M20 108v12M383 108v12"/></g>
+            <g class="car car-suv"><path d="M22 97H56A27 27 0 0 1 110 97H282A27 27 0 0 1 336 97H374C380 97 384 93 384 86V52C384 44 380 38 372 34L356 26C350 22 342 20 334 20H170C154 20 142 25 128 34L100 52L52 58C34 61 24 66 21 76L19 90C19 94 20 97 22 97Z"/><path class="win" d="M112 52L136 36C146 30 156 27 170 27H330C342 27 350 32 356 40L362 52Z M226 27V52M300 27V52"/><circle cx="83" cy="97" r="20"/><circle cx="309" cy="97" r="20"/><path class="dim" d="M19 115H384M19 109v12M384 109v12"/></g>
+            <g class="car car-truck"><path d="M16 97H54A27 27 0 0 1 108 97H284A27 27 0 0 1 338 97H386C389 97 390 95 390 92V58H226V26C226 20 222 17 216 17H150C140 17 132 21 124 28L98 54L44 60C28 62 18 68 16 78L14 91C14 94 15 97 16 97Z"/><path class="win" d="M108 54L130 32C136 26 142 24 150 24H218V54Z M176 24V54"/><circle cx="81" cy="97" r="20"/><circle cx="311" cy="97" r="20"/><path class="dim" d="M14 115H390M14 109v12M390 109v12"/></g>
+          </svg>
+          <p class="sheet-len"><span data-k="len">Length up to 4.9 m / 193 in</span></p>
+        </div>
+
+        <table class="spec">
+          <caption class="sr-only">Specification for the selected package and vehicle</caption>
+          <tbody>
+            <tr><th scope="row">Time in your driveway</th><td><span class="v" data-k="time">2 days, about 10.5 h</span></td></tr>
+            <tr><th scope="row">Wash and decontamination</th><td><span class="v" data-k="decon">Hand wash, iron remover, clay</span></td></tr>
+            <tr><th scope="row">Polishing steps</th><td><span class="v" data-k="steps">2: compound, then polish</span></td></tr>
+            <tr><th scope="row">Swirls removed, approx.</th><td><span class="v" data-k="defect">80–90%</span></td></tr>
+            <tr><th scope="row">Clear coat removed</th><td><span class="v" data-k="clear">≈3–5 µm, measured first</span></td></tr>
+            <tr><th scope="row">Protection</th><td><span class="v" data-k="prot">Ceramic coating, 2&nbsp;layers</span></td></tr>
+            <tr><th scope="row">Typical life in Arizona sun</th><td><span class="v" data-k="life">3–4 years with upkeep</span></td></tr>
+          </tbody>
+        </table>
+
+        <div class="sheet-price">
+          <div>
+            <p class="sp-k">Sample price, for illustration</p>
+            <p class="sp-v"><span class="sp-num" data-k="price">$1,490</span></p>
+            <p class="sr-only" id="pkLive" aria-live="polite"></p>
+          </div>
+          <a class="btn btn-acc" id="pkBook" href="#book">Book this package</a>
+        </div>
+        <p class="sheet-note">Sample pricing for this demo site. A real quote follows a paint-depth reading, because no two cars arrive in the same state. Times are for the cool season: from June to September we only coat in the early morning, so every coating job runs over two mornings.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="sec proc" id="process" aria-labelledby="procH">
+  <div class="wrap">
+    <div class="proc-top">
+      <header class="sec-head">
+        <h2 id="procH">A June coating job, hour by hour</h2>
+        <p class="sec-sub">A C2 on a mid-size SUV takes about 12 hours over two mornings. We correct the paint on day one and coat it at dawn on day two, before the air passes 90&nbsp;°F.</p>
+      </header>
+      <figure class="proc-photo" aria-labelledby="procCap"><img src="img/polish-led.webp" alt="Detailer machine-polishing beside the side mirror of a black car" loading="lazy" width="1000" height="1333"><figcaption id="procCap">Stock photo: machine polishing under a work light, in a shop.</figcaption></figure>
+    </div>
+
+    <div class="gantt" id="gantt">
+      <p class="g-read" aria-hidden="true"><span class="g-clock">5:30 am</span><span class="g-temp">84 °F air</span><span class="g-step">Set up</span></p>
+      <div class="g-chart">
+        <div class="g-axis" aria-hidden="true">
+          <b class="g-day" style="--x:0">Day 1</b><b class="g-day" style="--x:.62">Day 2</b>
+          <span style="--x:0">5 am</span><span style="--x:.1">7</span><span style="--x:.2">9</span><span style="--x:.3">11</span><span style="--x:.4">1 pm</span><span style="--x:.5">3 pm</span><span class="g-d2" style="--x:.62">5 am</span><span style="--x:.81">7</span><span style="--x:1">9 am</span>
+        </div>
+        <div class="g-body">
+          <svg class="g-temp-svg" viewBox="0 0 1000 200" preserveAspectRatio="none" aria-hidden="true">
+            <rect class="g-night" x="500" y="0" width="120" height="200"/>
+            <path class="g-limit" d="M0 120H1000"/>
+            <path class="g-curve" d="M0 156L50 144L100 126L150 108L200 84L250 66L300 54L350 42L400 30L450 24L500 18M620 156L715 144L810 126L905 108L1000 84"/>
+          </svg>
+          <span class="g-limit-l" aria-hidden="true">90 °F air, our coating limit</span>
+          <span class="g-tl" style="--x:.5;--y:.09" aria-hidden="true">107&#8201;°F</span><span class="g-tl" style="--x:.005;--y:.71" aria-hidden="true">84&#8201;°F</span><span class="g-tl" style="--x:1;--y:.36" aria-hidden="true">96&#8201;°F</span>
+          <div class="g-cur" aria-hidden="true"><i></i></div>
+          <ol class="g-rows">
+            <li style="--s:.025;--e:.05"><span class="g-lab"><span class="g-t">5:30</span><b>Set up</b><span class="g-d">Canopy, 100 gal of deionized water, generator, lights.</span></span><span class="g-trk"><i></i></span></li>
+            <li style="--s:.05;--e:.175"><span class="g-lab"><span class="g-t">6:00</span><b>Wash and decon</b><span class="g-d">Foam, two-bucket wash, iron remover, clay bar.</span></span><span class="g-trk"><i></i></span></li>
+            <li style="--s:.175;--e:.2"><span class="g-lab"><span class="g-t">8:30</span><b>Paint-depth readings</b><span class="g-d">40+ points with a gauge, noted on a panel map.</span></span><span class="g-trk"><i></i></span></li>
+            <li style="--s:.2;--e:.35"><span class="g-lab"><span class="g-t">9:00</span><b>Compound</b><span class="g-d">The cutting step. Levels the swirls and haze.</span></span><span class="g-trk"><i></i></span></li>
+            <li style="--s:.35;--e:.45"><span class="g-lab"><span class="g-t">12:00</span><b>Polish</b><span class="g-d">Refines the finish back to clear and sharp.</span></span><span class="g-trk"><i></i></span></li>
+            <li style="--s:.45;--e:.475"><span class="g-lab"><span class="g-t">2:00</span><b>Panel wipe, inspect</b><span class="g-d">Strips polishing oils so we see the true finish.</span></span><span class="g-trk"><i></i></span></li>
+            <li style="--s:.6675;--e:.81"><span class="g-lab"><span class="g-t">D2 5:30</span><b>Coat, panel by panel</b><span class="g-d">Base layer, flash, level, then the top layer.</span></span><span class="g-trk"><i></i></span></li>
+            <li style="--s:.81;--e:.9525"><span class="g-lab"><span class="g-t">D2 7:00</span><b>Cure and walkthrough</b><span class="g-d">Under the canopy. Care sheet and a first-wash date.</span></span><span class="g-trk"><i></i></span></li>
+          </ol>
+        </div>
+      </div>
+      <p class="g-foot"><span class="g-key"><span class="key key-t"></span>Air temperature, typical for a June day in Scottsdale.</span> <span class="g-key"><span class="key key-l"></span>90&nbsp;°F air, the hottest we&rsquo;ll coat in.</span></p>
+      <p class="g-season">From October to May there&rsquo;s no heat cut-off, but any job over about 9&frac12; hours still runs into a second day.</p>
+      <aside class="note">As you scroll, a time cursor moves across the day and reads out the clock and the air temperature. It shows the reason behind the two-day schedule instead of asking people to take it on trust.</aside>
+    </div>
+  </div>
+</section>
+
+<!-- COATING -->
+<section class="sec coat" id="coating" aria-labelledby="coatH">
+  <div class="wrap">
+    <header class="sec-head coat-head">
+      <h2 id="coatH">What a ceramic coating does</h2>
+      <aside class="note">The coating market is full of 10-year and "9H" claims. Being plainly honest about the limits is the trust move, and it suits a technical, spec-sheet brand.</aside>
+    </header>
+
+    <div class="coat-grid">
+      <figure class="xsec" id="xsec" aria-labelledby="xsecCap">
+        <svg viewBox="0 112 560 244" role="img" aria-labelledby="xsecT">
+          <title id="xsecT">Cross-section of car paint. The paint layers are drawn to scale; the steel is not. From the bottom: steel panel, e-coat about 20 microns, primer about 30, colour basecoat about 15, clear coat about 45, and on top a ceramic coating of about 1 to 2 microns.</title>
+          <text class="xs-cap" x="20" y="342">Paint layers to scale; steel isn&#8217;t.</text>
+          <g class="xl xl-0"><rect x="20" y="262" width="300" height="50"/><text x="340" y="291">Steel or aluminium</text></g>
+          <g class="xl xl-1"><rect x="20" y="242" width="300" height="20"/><text x="340" y="256">E-coat</text><text class="um" x="548" y="256">≈20 µm</text></g>
+          <g class="xl xl-2"><rect x="20" y="212" width="300" height="30"/><text x="340" y="231">Primer</text><text class="um" x="548" y="231">≈30 µm</text></g>
+          <g class="xl xl-3"><rect x="20" y="197" width="300" height="15"/><text x="340" y="208">Basecoat</text><text class="um" x="548" y="208">≈15 µm</text></g>
+          <g class="xl xl-4"><rect x="20" y="152" width="300" height="45"/><path class="swirl-cut" d="M52 152l5 4 5-4M118 152l4 3 4-3M190 152l6 5 6-5M262 152l4 3 4-3"/><text x="340" y="179">Clear coat</text><text class="um" x="548" y="179">≈45 µm</text></g>
+          <g class="xl xl-5"><rect class="cc" x="20" y="150" width="300" height="2"/><path class="cc-lead" d="M320 151H332"/><text class="cc-t" x="340" y="155">Ceramic coating</text><text class="um cc-t" x="548" y="155">1–2 µm</text></g>
+        </svg>
+        <ul class="xs-legend" aria-hidden="true">
+          <li><i class="sw sw-5"></i>Ceramic coating <span>1–2 µm</span></li>
+          <li><i class="sw sw-4"></i>Clear coat <span>≈45 µm</span></li>
+          <li><i class="sw sw-3"></i>Basecoat <span>≈15 µm</span></li>
+          <li><i class="sw sw-2"></i>Primer <span>≈30 µm</span></li>
+          <li><i class="sw sw-1"></i>E-coat <span>≈20 µm</span></li>
+          <li><i class="sw sw-0"></i>Steel or aluminium <span>not to scale</span></li>
+        </ul>
+        <figcaption id="xsecCap">The coating is about 1/30 the thickness of your clear coat. Correction happens in the clear coat; the notches are swirl marks we level out.</figcaption>
+      </figure>
+
+      <div class="coat-copy">
+        <p class="coat-lead">A ceramic coating is a liquid that bonds to the clear coat and cures into a thin, slick resin layer. In Arizona its main jobs are making the car quicker to wash and slowing down sun damage to the clear coat.</p>
+        <ul class="facts">
+          <li>Water and dust slide off, so a wash needs less rubbing, and less rubbing means fewer new swirls.</li>
+          <li>UV fading and oxidation of the clear coat slow down.</li>
+          <li>Bird droppings and bug splatter take longer to etch the paint, which gives you a day or so to wash them off.</li>
+          <li>Rock chips still happen. Stopping them takes paint protection film, which we don&rsquo;t install.</li>
+          <li>Careless washing can still scratch it, and drops left to dry in full sun can still leave spots.</li>
+        </ul>
+      </div>
+      <p class="coat-honest"><b>On &ldquo;10-year&rdquo; claims.</b> We quote the typical life we see in this climate, not a number printed on a bottle. We check the coating at each maintenance wash, and if it stops beading early, we&rsquo;ll find out why.</p>
+    </div>
+
+    <div class="bead-row">
+    <figure class="bead" id="bead" aria-labelledby="beadCap">
+      <div class="bead-head">
+        <p class="bh-t">Water test, panel tilted 12°</p>
+        <div class="bead-ctl">
+          <button class="play-btn" type="button" id="beadPlay" hidden><span class="pb-ico" aria-hidden="true"></span><span class="pb-txt">Pause water test</span></button>
+          <button class="ghost-btn" type="button" id="beadRinse" hidden>Rinse again</button>
+        </div>
+      </div>
+      <noscript><p class="lab-nojs">This demo needs JavaScript. The caption below describes what it shows.</p></noscript>
+      <div class="bead-stage">
+        <div class="bead-pane">
+          <canvas class="bead-cv" data-mode="bare" aria-hidden="true"></canvas>
+          <p class="bp-l"><b>Uncoated</b><span>Contact angle ≈50–70°</span></p>
+        </div>
+        <div class="bead-pane">
+          <canvas class="bead-cv" data-mode="coat" aria-hidden="true"></canvas>
+          <p class="bp-l"><b>Coated</b><span>Contact angle ≈100–110°</span></p>
+        </div>
+      </div>
+      <aside class="note">The second signature piece makes the main selling point visible: you can see why a coated car dries faster and spots less. It has a pause button, stops when off-screen and shows a still frame when motion is reduced.</aside>
+      <figcaption id="beadCap"><span class="sr-desc">Animation of water on two black panels.</span> On the uncoated panel, water spreads into flat smears that join into sheets and creep down slowly, leaving mineral spots as they dry. On the coated panel, water pulls into tight round beads that roll off once they grow heavy. <span class="ill">Typical ranges, shown for illustration.</span></figcaption>
+    </figure>
+
+    <figure class="coat-photo" aria-labelledby="coatPhotoCap"><img src="img/beading.webp" alt="Water beading into tight round drops on a grey painted surface" loading="lazy" width="1100" height="733"><figcaption id="coatPhotoCap">Stock photo: water beading on a painted panel.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section class="sec work" id="work" aria-labelledby="workH">
+  <div class="wrap">
+    <header class="sec-head work-head">
+      <h2 id="workH">Close up</h2>
+      <p class="gal-note">Stock photography under one colour grade, standing in for the detailer&rsquo;s own photos. Select a photo to see it larger.</p>
+      <aside class="note">On a real site these are the detailer's own photos, shot under the same light so the set reads as one body of work. Here one shared colour grade does that job.</aside>
+    </header>
+    <div class="gal">
+      <figure class="g1"><img src="img/silhouette.webp" alt="Side profile of a black car at dusk, trees reflected in the window" loading="lazy" width="1600" height="1067"><figcaption><b>Side profile at dusk</b><span>Stock photo</span></figcaption></figure>
+      <figure class="g2"><img src="img/foam-wash.webp" alt="Car covered in thick wash foam, dripping off the rear bumper" loading="lazy" width="900" height="1350"><figcaption><b>Pre-wash foam</b><span>Stock photo</span></figcaption></figure>
+      <figure class="g4"><img src="img/headlight.webp" alt="Black car headlight with bare trees reflected in the paint" loading="lazy" width="900" height="600"><figcaption><b>Headlight and hood</b><span>Stock photo</span></figcaption></figure>
+      <figure class="g6"><img src="img/cloth.webp" alt="Grey microfiber towel folded on a glossy black hood above the headlight" loading="lazy" width="1000" height="667"><figcaption><b>Final wipe</b><span>Stock photo</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="sec rev" aria-labelledby="revH">
+  <div class="wrap">
+    <div class="rev-head">
+      <h2 id="revH" class="sr-only">Example reviews</h2>
+      <p class="ex-label">Example reviews, placeholder text</p>
+      <aside class="note">On a real site these are the detailer's own Google reviews. Each one names the package and the vehicle, which tells a buyer more than a star rating.</aside>
+    </div>
+    <ol class="rev-log">
+      <li>
+        <p class="rl-meta">C2 coating on an SUV</p>
+        <blockquote><p>&ldquo;He measured the paint before he touched it and showed me the readings. Two mornings in my driveway, and the hood swirls I&rsquo;d stared at for three years are gone.&rdquo;</p><footer>Example customer, Paradise Valley</footer></blockquote>
+      </li>
+      <li>
+        <p class="rl-meta">P1 polish on a sedan</p>
+        <blockquote><p>&ldquo;Booked at 5:30 in July so the panels were cool. Honest that the deep scratch on the door wouldn&rsquo;t fully come out.&rdquo;</p><footer>Example customer, Tempe</footer></blockquote>
+      </li>
+      <li>
+        <p class="rl-meta">P0 wash on a truck</p>
+        <blockquote><p>&ldquo;Monthly wash on a coated truck. It&rsquo;s done before I&rsquo;m back from my run.&rdquo;</p><footer>Example customer, North Scottsdale</footer></blockquote>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- AREA -->
+<section class="sec area" id="area" aria-labelledby="areaH">
+  <div class="wrap area-grid">
+    <div class="area-copy">
+      <header class="sec-head">
+        <h2 id="areaH">Where the van goes</h2>
+        <p class="sec-sub">We split the Valley into three zones and visit each one on two set days a week, which keeps drive time down. If you&rsquo;re outside the map, call us. For a coating job we can often make the trip.</p>
+      </header>
+      <table class="zones">
+        <caption class="sr-only">Service zones, days and areas covered</caption>
+        <thead><tr><th scope="col">Zone</th><th scope="col">Days</th><th scope="col">Areas</th></tr></thead>
+        <tbody>
+          <tr data-zone="n"><th scope="row">N</th><td>Mon, Thu</td><td>North Scottsdale, DC Ranch, Cave Creek, Carefree, Fountain Hills</td></tr>
+          <tr data-zone="c"><th scope="row">C</th><td>Tue, Fri</td><td>Old Town, McCormick Ranch, Paradise Valley, Arcadia, Biltmore</td></tr>
+          <tr data-zone="s"><th scope="row">S</th><td>Wed, Sat</td><td>Tempe, Mesa, Chandler, Gilbert</td></tr>
+        </tbody>
+      </table>
+      <p class="summer"><b>Summer hours, June to September.</b> The first car starts at 5:30&nbsp;am. Coating stops when the air passes 90&nbsp;°F, usually by 7:30&nbsp;am, and polishing stops at about 2:30&nbsp;pm. A two-day coating job finishes the next morning, before the van moves on to that day&rsquo;s zone.</p>
+      <aside class="note">Phoenix is built on a one-mile road grid, so the map is drawn as one. A visitor recognises the roads they drive every day, and the zone days answer "when can you come?" before they ask.</aside>
+    </div>
+    <figure class="map" aria-labelledby="mapCap">
+      <svg viewBox="0 0 420 620" role="img" aria-labelledby="mapT">
+        <title id="mapT">Schematic map of the service area on the Phoenix road grid. Zone N covers north Scottsdale up to Carefree. Zone C covers central Scottsdale, Paradise Valley and Arcadia. Zone S covers Tempe, Mesa, Chandler and Gilbert.</title>
+        <g class="m-grid"><path d="M24.0 590V35M39.5 590V35M55.0 590V35M70.5 590V35M86.0 590V35M101.5 590V35M117.0 590V35M132.5 590V35M148.0 590V35M163.5 590V35M179.0 590V35M194.5 590V35M210.0 590V35M225.5 590V35M241.0 590V35M256.5 590V35M272.0 590V35M287.5 590V35M303.0 590V35M318.5 590V35M334.0 590V35M349.5 590V35M365.0 590V35M380.5 590V35M396.0 590V35M24.0 590H396.0M24.0 575H396.0M24.0 560H396.0M24.0 545H396.0M24.0 530H396.0M24.0 515H396.0M24.0 500H396.0M24.0 485H396.0M24.0 470H396.0M24.0 455H396.0M24.0 440H396.0M24.0 425H396.0M24.0 410H396.0M24.0 395H396.0M24.0 380H396.0M24.0 365H396.0M24.0 350H396.0M24.0 335H396.0M24.0 320H396.0M24.0 305H396.0M24.0 290H396.0M24.0 275H396.0M24.0 260H396.0M24.0 245H396.0M24.0 230H396.0M24.0 215H396.0M24.0 200H396.0M24.0 185H396.0M24.0 170H396.0M24.0 155H396.0M24.0 140H396.0M24.0 125H396.0M24.0 110H396.0M24.0 95H396.0M24.0 80H396.0M24.0 65H396.0M24.0 50H396.0M24.0 35H396.0"/></g>
+<g class="m-zones"><path class="z z-n" data-zone="n" d="M70.5 27.5L225.5 27.5L225.5 170L349.5 170L349.5 282.5L70.5 282.5Z"/><path class="z z-c" data-zone="c" d="M47.2 290L241.0 290L241.0 402.5L47.2 402.5Z"/><path class="z z-s" data-zone="s" d="M70.5 410L365.0 410L365.0 590L70.5 590Z"/></g>
+<path class="m-river" d="M24.0 440.0 L86.0 431.0 L132.5 435.5 L179.0 431.0 L225.5 437.0 L287.5 428.0 L396.0 434.0"/>
+<g class="m-roads"><path d="M55.0 57.5H241.0M55.0 147.5H241.0M24.0 207.5H241.0M24.0 267.5H326.2M24.0 350H241.0M24.0 395H365.0M24.0 455H365.0M24.0 500H365.0M24.0 575H365.0M55.0 455V252.5M109.2 500V252.5M163.5 590V87.5M202.2 395V35M233.2 590V417.5M279.8 590V410M349.5 590V410"/></g>
+<path class="m-fwy" d="M24.0 207.5 L163.5 207.5 L202.2 222.5 L206.9 320 L199.2 395 L182.1 431.0 L179.0 590"/><text class="fw" x="211.9" y="245">101</text>
+<g class="m-rl"><text class="rl" x="245.0" y="60.5">Carefree Hwy</text><text class="rl" x="245.0" y="150.5">Pinnacle Peak Rd</text><text class="rl" x="245.0" y="210.5">Bell Rd</text><text class="rl" x="330.2" y="270.5">Shea Blvd</text><text class="rl" x="245.0" y="353">Camelback Rd</text><text class="rl" x="28.0" y="391">McDowell Rd</text><text class="rl" x="28.0" y="451">University Dr</text><text class="rl" x="28.0" y="496">Baseline Rd</text><text class="rl" x="28.0" y="587">Chandler Blvd</text><text class="rl rv" transform="translate(51.0 256.5) rotate(-90)" text-anchor="end">16th St</text><text class="rl rv" transform="translate(105.2 256.5) rotate(-90)" text-anchor="end">44th St</text><text class="rl rv" transform="translate(159.5 91.5) rotate(-90)" text-anchor="end">Scottsdale Rd</text><text class="rl rv" transform="translate(198.2 39) rotate(-90)" text-anchor="end">Pima Rd</text><text class="rl rv" transform="translate(229.2 421.5) rotate(-90)" text-anchor="end">Country Club Dr</text><text class="rl rv" transform="translate(275.8 414) rotate(-90)" text-anchor="end">Gilbert Rd</text><text class="rl rv" transform="translate(345.5 414) rotate(-90)" text-anchor="end">Power Rd</text></g>
+<g class="m-towns"><rect x="91.3" y="62.5" width="5" height="5"/><text x="87.8" y="68.5" text-anchor="end">Cave Creek</text><rect x="139.3" y="38.5" width="5" height="5"/><text x="135.8" y="44.5" text-anchor="end">Carefree</text><rect x="184.3" y="175.0" width="5" height="5"/><text x="180.8" y="181.0" text-anchor="end">North Scottsdale</text><rect x="215.3" y="182.0" width="5" height="5"/><text x="223.8" y="188.0" text-anchor="start">DC Ranch</text><rect x="308.3" y="235.0" width="5" height="5"/><text x="310.8" y="230.5" text-anchor="middle">Fountain Hills</text><rect x="211.5" y="302.5" width="5" height="5"/><text x="220" y="308.5" text-anchor="start">McCormick Ranch</text><rect x="101.3" y="314.5" width="5" height="5"/><text x="113" y="320.5" text-anchor="start">Paradise Valley</text><rect x="61.8" y="332.5" width="5" height="5"/><text x="70.3" y="338.5" text-anchor="start">Biltmore</text><rect x="96.5" y="357" width="5" height="5"/><text x="93" y="363" text-anchor="end">Arcadia</text><rect x="161.0" y="359.5" width="5" height="5"/><text x="158" y="365.5" text-anchor="end">Old Town</text><rect x="130.0" y="464.5" width="5" height="5"/><text x="126.5" y="470.5" text-anchor="end">Tempe</text><rect x="298" y="476" width="5" height="5"/><text x="306.5" y="482" text-anchor="start">Mesa</text><rect x="137.7" y="557.5" width="5" height="5"/><text x="134.2" y="563.5" text-anchor="end">Chandler</text><rect x="292.7" y="545.5" width="5" height="5"/><text x="301.2" y="551.5" text-anchor="start">Gilbert</text></g>
+<g class="m-zl"><g transform="translate(70.5 27.5)"><rect x="-10" y="-10" width="20" height="20"/><text y="5">N</text></g><g transform="translate(241.0 402.5)"><rect x="-10" y="-10" width="20" height="20"/><text y="5">C</text></g><g transform="translate(365.0 590)"><rect x="-10" y="-10" width="20" height="20"/><text y="5">S</text></g></g>
+        <g class="m-north" aria-hidden="true"><path d="M396 30v24M390 40l6-10 6 10"/><text x="396" y="68">N</text></g>
+      </svg>
+      <figcaption id="mapCap">Schematic, not to scale. Roads are the mile-grid arterials you&rsquo;d use to get to us.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq paper" id="faq" aria-labelledby="faqH">
+  <div class="wrap">
+    <h2 id="faqH">Before you book</h2>
+    <dl class="qa">
+      <div><dt>Do you need water or power from my house?</dt><dd>No. The van carries 100 gallons of deionized water, which dries without spots, and a quiet generator. We need a flat spot about 12 by 24 feet for the car and canopy.</dd></div>
+      <div><dt>Can you work in an apartment or HOA parking lot?</dt><dd>Usually, with written permission from the property manager. We use a water-capture mat for washes so nothing runs into the storm drain.</dd></div>
+      <div><dt>Will correction remove every scratch?</dt><dd>No. If your fingernail catches in a scratch, it has probably gone through the clear coat. We measure paint depth first and stop before we take off more than we should.</dd></div>
+      <div><dt>How long before I can drive or wash the car?</dt><dd>You can drive it right away. Keep it dry for 24 hours and skip soap for a week while the coating cures. We book your first maintenance wash before we leave.</dd></div>
+      <div><dt>Is a coating worth it on a daily driver?</dt><dd>If the car lives outside in Arizona, often yes, because it makes washing quicker and keeps UV off the clear coat. If the car goes back at lease end in a year, an enhancement polish and a sealant may be the better spend.</dd></div>
+      <div><dt>What happens if it rains or a dust storm rolls in?</dt><dd>We watch the forecast and move coating days when we need to. Monsoon season runs July to September, so we keep a few slots open each week for rebooking.</dd></div>
+    </dl>
+    <p class="faq-call">Anything else, call <a href="tel:+14805550162">(480) 555-0162</a>.</p>
+  </div>
+</section>
+
+<!-- BOOK -->
+<section class="sec book" id="book" aria-labelledby="bookH">
+  <div class="wrap book-grid">
+    <div class="book-copy">
+      <h2 id="bookH">Book a detail</h2>
+      <p>Tell us about the car and where it&rsquo;ll be parked. We confirm a time by text within a working day, and for coating jobs we start with a free paint-depth reading.</p>
+      <dl class="book-facts">
+        <div><dt>Phone</dt><dd><a href="tel:+14805550162">(480) 555-0162</a></dd></div>
+        <div><dt>Hours</dt><dd>Mon–Sat, 5:30 am to 6 pm</dd></div>
+        <div><dt>Deposit</dt><dd>None for washes. 20% to hold a coating date.</dd></div>
+      </dl>
+      <aside class="note">One short form. The "where will the car be" question is the one a mobile detailer needs answered before driving out.</aside>
+    </div>
+
+    <p class="nojs-call nojs-book">Booking requests need JavaScript in this sample. Call <a href="tel:+14805550162">(480) 555-0162</a> to book instead.</p>
+    <form class="bform" id="bform" novalidate>
+      <p class="demo-line">Demo form. Nothing you type here is sent anywhere.</p>
+      <div class="bf-grid">
+        <label class="fld"><span class="fl">Name</span><input name="name" autocomplete="name" required placeholder="First and last name" data-err="eName"><span class="f-err" id="eName" aria-hidden="true" hidden>Enter your name.</span></label>
+        <label class="fld"><span class="fl">Mobile</span><input name="phone" type="tel" autocomplete="tel" required placeholder="10 digits" data-err="ePhone"><span class="f-err" id="ePhone" aria-hidden="true" hidden>Enter a 10-digit mobile number.</span></label>
+        <label class="fld"><span class="fl">ZIP</span><input name="zip" id="bzip" inputmode="numeric" maxlength="5" autocomplete="postal-code" required placeholder="5 digits" data-err="eZip"><span class="f-err" id="eZip" aria-hidden="true" hidden>Enter a 5-digit ZIP.</span></label>
+        <label class="fld"><span class="fl">Car</span><input name="car" required placeholder="Year, make, model" data-err="eCar"><span class="f-err" id="eCar" aria-hidden="true" hidden>Enter the year, make and model.</span></label>
+        <label class="fld"><span class="fl">Size</span><select name="size" id="bsize"><option value="sedan">Coupe or sedan</option><option value="suv">SUV or crossover</option><option value="truck">Truck or 3-row</option></select></label>
+        <label class="fld"><span class="fl">Package</span><select name="pkg" id="bpkg"><option value="wash">P0 Maintenance wash</option><option value="enh">P1 Enhancement polish</option><option value="corr">P2 Paint correction</option><option value="c1">C1 Coating, single layer</option><option value="c2" selected>C2 Coating, two layers</option><option value="c3">C3 Coating, full vehicle</option><option value="unsure">Not sure yet</option></select></label>
+      </div>
+      <fieldset class="where">
+        <legend>Where will the car be?</legend>
+        <label><input type="radio" name="where" value="drive" checked><span>Driveway</span></label>
+        <label><input type="radio" name="where" value="garage"><span>Garage</span></label>
+        <label><input type="radio" name="where" value="lot"><span>Apartment or office lot</span></label>
+      </fieldset>
+      <label class="fld fld-wide"><span class="fl">Anything we should know? <small>(optional)</small></span><textarea name="notes" rows="3" placeholder="Gate code, tight driveway, a scratch you're worried about"></textarea></label>
+      <p class="form-err" id="bErr" role="alert" hidden>Check the marked fields: a name, a 10-digit mobile number, a 5-digit ZIP and the car.</p>
+      <div class="bf-foot">
+        <button class="btn btn-acc" type="submit">Request a time</button>
+        <p>We reply by text within a working day.</p>
+      </div>
+      <div class="bf-done" role="status" tabindex="-1" hidden>
+        <h3>Request received</h3>
+        <p>This is a sample site, so nothing was sent. On a real site this request would reach the detailer&rsquo;s phone with the zone and package filled in.</p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <p class="logo foot-logo"><svg class="logo-mark" viewBox="0 0 24 30" aria-hidden="true"><rect x="2" y="1.5" width="20" height="17"/><path d="M6.5 10h11"/><path d="M12 18.5v4"/><path class="tri" d="M6.5 28.5h11L12 22.5z"/></svg><span class="logo-word">Datum</span><span class="logo-sub">Detail Co.<i>Scottsdale, AZ</i></span></p>
+      <p>Mobile paint correction and ceramic coating across Scottsdale and the East Valley.</p>
+    </div>
+    <div><p class="foot-k">Contact</p><p><a href="tel:+14805550162">(480) 555-0162</a><br><a href="#book">Book a detail</a></p></div>
+    <div><p class="foot-k">Hours</p><p>Mon–Sat, 5:30 am to 6 pm<br>June to September, coating in the mornings only</p></div>
+    <div><p class="foot-k">On this page</p><p><a href="#packages">Packages</a><br><a href="#coating">Coating</a><br><a href="#faq">FAQ</a></p></div>
+  </div>
+  <div class="wrap foot-base"><p>Datum Detail Co. is a fictional business. This is a sample website built by EvWorks. Licensed stock photography (Unsplash). The paint and water demos are drawn in code.</p></div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a href="tel:+14805550162" class="mb-call">Call</a>
+  <a href="#book" class="mb-book">Book a detail</a>
+</nav>
+
+<dialog class="lightbox" aria-label="Project photo"><button class="lb-close" type="button">Close</button><p></p></dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ikazkin | Basque Fire Kitchen on Grove Street, Boise (Sample Site)</title>
+<meta name="description" content="Sample website for a fictional Basque wood-fired restaurant in Boise, built by EvWorks to show what a restaurant website can look like.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#14100d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314100d'/%3E%3Cpath d='M6 12h20M6 17h20M6 22h20' stroke='%23ec6a4c' stroke-width='2.4'/%3E%3C/svg%3E">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="sample-bar" role="note">
+  <div class="wrap sb-in">
+    <p>Sample site — fictional business — built by EvWorks. Names, numbers, prices and reviews are placeholders.</p>
+    <button class="notes-toggle" type="button">Show design notes</button>
+  </div>
+</div>
+
+<header class="nav" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Ikazkin, home">
+      <span class="logo-word">Ikazkin</span>
+      <span class="logo-sub">Basque fire kitchen<i> · Boise</i></span>
+    </a>
+    <nav class="links" id="menu-nav" aria-label="Main">
+      <a href="#menu"><span>Menu</span></a>
+      <a href="#fire"><span>The fire</span></a>
+      <a href="#tonight"><span>Tonight</span></a>
+      <a href="#txoko"><span>Private dining</span></a>
+      <a href="#gift"><span>Gift cards</span></a>
+      <a href="#visit"><span>Visit</span></a>
+      <a class="menu-book" href="#book">Book a table</a>
+      <a class="menu-call" href="tel:+12085550137">Call (208) 555-0137</a>
+    </nav>
+    <a class="btn btn-sm nav-book" href="#book"><span>Book a table</span></a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu-nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker hero-k">Grove Street, Boise<span class="k-more"> · Apple wood and oak</span></p>
+      <h1>Everything here<br> goes over<br> the fire.</h1>
+      <p class="lede">Ikazkin is Basque for the charcoal burner. By five the oak has burned down to coals, and every plate on the menu cooks over them. When fat drips, the flames come back for a few seconds.</p>
+      <div class="hero-act">
+        <a class="btn" href="#book"><span>Book a table</span><svg class="arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></a>
+        <a class="tlink" href="#menu">Read tonight's menu</a>
+      </div>
+      <dl class="hero-meta">
+        <div><dt>Open</dt><dd>Tue–Sun from 5 pm</dd></div>
+        <div><dt>Walk-ins</dt><dd>Twelve bar seats, never booked</dd></div>
+        <div><dt>Call</dt><dd><a href="tel:+12085550137">(208) 555-0137</a></dd></div>
+      </dl>
+      <aside class="note">The headline is the restaurant's whole idea in six words. Booking is the first button and the menu the second, since those are the two things nearly every visitor came for.</aside>
+    </div>
+    <figure class="hero-fig">
+      <div class="hero-img"><img src="img/hero.webp" srcset="img/hero-900.webp 900w, img/hero.webp 1600w" sizes="(max-width:860px) 100vw, 50vw" alt="Tongs lifting a seared steak off a grill over open flame" width="1600" height="1067" fetchpriority="high"></div>
+      <figcaption><span class="fc-k">7:40 pm, Friday</span>Fat hits the coals and the oak flares up under the steaks. Stock photo.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="sec menu" id="menu" aria-labelledby="menu-h">
+  <div class="wrap">
+    <header class="menu-head">
+      <h2 id="menu-h">Small plates at the bar, big ones off the grill.</h2>
+      <p class="menu-intro"><span class="m-season">Winter menu</span><span class="js-only">Pick a course, then a dish to see what goes into it. </span>Prices are per plate; the txuleta is for two.</p>
+      <button class="menu-all" type="button" hidden>Show the whole menu as text</button>
+      <aside class="note">Tabs keep the menu short on a phone, and the "whole menu as text" switch is there for anyone who'd rather read it top to bottom or use a screen reader. Without JavaScript the whole menu simply shows.</aside>
+    </header>
+
+    <div class="courses" role="tablist" aria-label="Courses" hidden>
+      <button class="course" role="tab" id="tab-pintxos" aria-controls="c-pintxos" aria-selected="true"><span class="cn" aria-hidden="true">01</span>Pintxos</button>
+      <button class="course" role="tab" id="tab-sea" aria-controls="c-sea" aria-selected="false" tabindex="-1"><span class="cn" aria-hidden="true">02</span>Sea &amp; garden</button>
+      <button class="course" role="tab" id="tab-fire" aria-controls="c-fire" aria-selected="false" tabindex="-1"><span class="cn" aria-hidden="true">03</span>The fire</button>
+      <button class="course" role="tab" id="tab-sweet" aria-controls="c-sweet" aria-selected="false" tabindex="-1"><span class="cn" aria-hidden="true">04</span>Sweet</button>
+    </div>
+
+    <div class="menu-body">
+      <div class="menu-lists">
+        <div class="cpanel" id="c-pintxos" role="tabpanel" aria-labelledby="tab-pintxos">
+          <h3 class="cp-h"><span class="cn">01</span>Pintxos</h3>
+          <p class="cp-sub">At the bar from five, or at the table as starters.</p>
+          <ul class="dishes">
+            <li><div class="dish" data-img="img/guindillas.webp" data-alt="Blistered red guindilla peppers on a white platter" data-call='[[55,23,"Guindillas, grown for us in Kuna"],[23,13,"Stems left on"]]'><span class="d-name">Guindillas a la brasa</span><span class="d-price">9</span><span class="d-desc">Sweet guindilla peppers blistered over the coals, with Arbequina oil and flaky salt.</span></div></li>
+            <li><div class="dish" data-img="img/txistorra.webp" data-alt="Pintxos of sausage and pepper sauce on toasted bread with red-tipped picks" data-call='[[35,57,"Txistorra, off the grill"],[55,62,"Piperrada"],[76,71,"Owyhee sheep’s cheese"],[53,23,"Served on a pick"]]'><span class="d-name">Txistorra</span><span class="d-price">7</span><span class="d-desc">Thin Basque sausage off the grill, piperrada and sheep's cheese on toast.</span></div></li>
+            <li><div class="dish" data-img="img/chipirones.webp" data-alt="Close-up of small grilled squid pintxos on bread with wooden picks" data-call='[[50,50,"Baby squid, a la plancha"],[82,64,"On toast, with a pick"]]'><span class="d-name">Chipirones</span><span class="d-price">8</span><span class="d-desc">Baby squid on the plancha with slow-cooked onion, on toast.</span></div></li>
+            <li class="plain"><span class="d-name">Gilda</span><span class="d-price">4</span><span class="d-desc">Anchovy, olive and pickled guindilla on a pick.</span></li>
+            <li class="plain"><span class="d-name">Croquetas de jamón</span><span class="d-price">8</span><span class="d-desc">Four, made with the ends of the ham.</span></li>
+          </ul>
+        </div>
+        <div class="cpanel" id="c-sea" role="tabpanel" aria-labelledby="tab-sea">
+          <h3 class="cp-h"><span class="cn">02</span>Sea &amp; garden</h3>
+          <p class="cp-sub">Fish flown in from the coast twice a week. Trout from two hours down the road.</p>
+          <ul class="dishes">
+            <li><div class="dish" data-img="img/sardines.webp" data-alt="Four whole sardines charring on a grill over red coals" data-call='[[40,45,"Whole sardines, skin blistered"],[71,21,"Oak coals, about 650°F"]]'><span class="d-name">Sardinas</span><span class="d-price">16</span><span class="d-desc">Whole sardines over oak coals, finished with lemon and parsley oil.</span></div></li>
+            <li><div class="dish" data-img="img/octopus.webp" data-alt="Charred octopus tentacles under a heap of watercress" data-call='[[35,16,"Watercress"],[60,62,"Octopus, braised then charred"],[87,44,"Crisp, charred tips"]]'><span class="d-name">Pulpo</span><span class="d-price">22</span><span class="d-desc">Octopus braised in its own juice, then charred. Served with watercress and pimentón.</span></div></li>
+            <li><div class="dish" data-img="img/trout.webp" data-alt="A whole salted trout on a wooden stick, held beside an open wood fire" data-call='[[70,22,"Hagerman trout, salted and cooked whole"],[80,78,"On a stick, beside the coals"],[18,88,"Oak and apple-wood fire"]]'><span class="d-name">Trucha</span><span class="d-price">29</span><span class="d-desc">Hagerman Valley trout, salted and cooked whole on a stick beside the fire, then finished at the table with a garlic and guindilla refrito.</span></div></li>
+            <li class="plain"><span class="d-name">Puerros</span><span class="d-price">12</span><span class="d-desc">Winter leeks charred in the embers, peeled and dressed with txakoli vinegar.</span></li>
+          </ul>
+        </div>
+        <div class="cpanel" id="c-fire" role="tabpanel" aria-labelledby="tab-fire">
+          <h3 class="cp-h"><span class="cn">03</span>The fire</h3>
+          <p class="cp-sub">Cooked on the parrilla, over apple wood and oak.</p>
+          <ul class="dishes">
+            <li><div class="dish" data-img="img/txuleta.webp" data-alt="A bone-in rib steak sliced rare beside its long bone, with tomatoes and fried potatoes" data-call='[[85,40,"Rib bone, served alongside"],[22,52,"Sliced rare, off the bone"],[70,63,"Patatas, fried in the beef fat"]]'><span class="d-name">Txuleta, for two</span><span class="d-price">118</span><span class="d-desc">Bone-in rib from an older grass-fed cow, aged 45 days in house and seasoned with salt only. Served sliced and rare, with the bone alongside.</span></div></li>
+            <li><div class="dish" data-img="img/lamb.webp" data-alt="Close-up of charred lamb ribs" data-call='[[36,52,"Idaho lamb, six hours low"],[62,26,"Rib bone, left long"],[76,64,"Crisped over the coals"]]'><span class="d-name">Costillas de cordero</span><span class="d-price">34</span><span class="d-desc">Idaho lamb ribs, six hours low, then crisped over the coals. Garlic and parsley.</span></div></li>
+            <li><div class="dish" data-img="img/peppers.webp" data-alt="Red and yellow peppers blackened on a grill over glowing coals" data-call='[[58,16,"Yellow peppers, charred skin on"],[30,58,"Red peppers, blackened over the fire"]]'><span class="d-name">Pimientos asados</span><span class="d-price">14</span><span class="d-desc">Red and yellow peppers blackened on the grill over the coals, then peeled at the table.</span></div></li>
+            <li class="plain"><span class="d-name">Patatas</span><span class="d-price">9</span><span class="d-desc">Burbank potatoes fried in the fat from the txuleta.</span></li>
+          </ul>
+        </div>
+        <div class="cpanel" id="c-sweet" role="tabpanel" aria-labelledby="tab-sweet">
+          <h3 class="cp-h"><span class="cn">04</span>Sweet</h3>
+          <p class="cp-sub">Made in the afternoon, before the grill is lit.</p>
+          <ul class="dishes">
+            <li><div class="dish" data-img="img/cheesecake.webp" data-alt="A slice of burnt Basque cheesecake with a dark caramelised top and a soft centre" data-call='[[70,24,"Dark, caramelised top"],[55,70,"Soft in the middle, served warm"]]'><span class="d-name">Burnt cheesecake</span><span class="d-price">12</span><span class="d-desc">Baked hot until the top goes black. Soft in the middle, served warm.</span></div></li>
+            <li class="plain"><span class="d-name">Pantxineta</span><span class="d-price">11</span><span class="d-desc">Puff pastry filled with almond cream.</span></li>
+            <li class="plain"><span class="d-name">Cuajada</span><span class="d-price">10</span><span class="d-desc">Set sheep's milk with wildflower honey.</span></li>
+          </ul>
+        </div>
+        <p class="menu-foot">Sample menu and prices; dish photos are stock photos. Tell us about allergies when you book; most dishes can be cooked without the sauce.</p>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="plate">
+          <img class="plate-img" src="img/guindillas.webp" alt="Blistered red guindilla peppers on a white platter" width="900" height="600" loading="lazy">
+        </div>
+        <svg class="leaders" aria-hidden="true" focusable="false"></svg>
+        <ol class="calls" aria-label="In the photo"></ol>
+        <p class="plate-cap"><span class="pc-n" aria-hidden="true">01</span><span class="pc-t">Guindillas a la brasa</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE FIRE: story and sourcing -->
+<section class="sec fire" id="fire" aria-labelledby="fire-h">
+  <div class="wrap fire-grid">
+    <figure class="fire-fig">
+      <img src="img/fire.webp" alt="Thick bone-in chops on a steel grate over glowing coals" width="1200" height="675" loading="lazy">
+      <figcaption>Bone-in chops on the grates, coals underneath. Stock photo.</figcaption>
+    </figure>
+    <div class="fire-copy">
+      <h2 id="fire-h">No gas line runs to the grill.</h2>
+      <p>Jon's grandfather came to Idaho in 1951 to herd sheep in the Owyhees and cooked over a fire every night he was out there. Our grill is a Basque parrilla, built in Boise: steel grates on a crank so the cook can raise and lower the food over the coals.</p>
+      <p>We burn split oak for heat and prunings from an Emmett apple orchard for the smell. Nothing on the menu is cooked on gas, except the coffee.</p>
+      <aside class="note">The story leads with one hard fact (no gas line) rather than adjectives about "passion". The family detail ties a Basque grill to Idaho, which is the restaurant's reason to exist.</aside>
+    </div>
+
+    <figure class="log">
+      <figcaption class="log-cap"><span class="kicker">Fire log</span><span>Heat at the grate on a typical Thursday, °F, 1 pm to 11 pm</span></figcaption>
+      <div class="log-plot">
+        <svg viewBox="0 0 1200 330" role="img" aria-labelledby="log-t">
+          <title id="log-t">Heat at the grate on a Thursday: lit at 2 pm, flames peak near 900°F at 3:30, coals held between about 600 and 700°F through service from 5 to 10 pm, then after close the embers are banked and settle around 300°F.</title>
+          <g class="log-grid">
+            <line x1="40" x2="1180" y1="60" y2="60"/><line x1="40" x2="1180" y1="140" y2="140"/><line x1="40" x2="1180" y1="220" y2="220"/><line x1="40" x2="1180" y1="300" y2="300"/>
+            <text x="0" y="64">900</text><text x="0" y="144">600</text><text x="0" y="224">300</text>
+          </g>
+          <g class="log-x">
+            <text x="40" y="326">1</text><text x="268" y="326">3</text><text x="496" y="326">5</text><text x="724" y="326">7</text><text x="952" y="326">9</text><text x="1180" y="326" text-anchor="end">11</text>
+          </g>
+          <rect class="svc" x="496" y="40" width="570" height="260"/>
+          <text class="svc-t" x="506" y="34">Service</text>
+          <path class="log-line" pathLength="1" d="M40 300 L154 300 C180 300 196 250 214 180 C232 110 250 64 300 62 C340 60 360 100 400 124 C440 146 470 150 496 146 L560 140 C600 136 620 128 650 132 C690 140 700 150 730 140 C760 126 770 104 800 112 C840 124 870 142 900 140 C940 136 960 130 990 140 C1020 152 1040 176 1066 196 C1090 214 1110 222 1130 224 L1180 226"/>
+          <g class="log-marks">
+            <g class="lm" style="--at:.14"><circle cx="154" cy="300" r="6"/><text x="142" y="284" text-anchor="end">2:00 Light the oak</text></g>
+            <g class="lm" style="--at:.3"><circle cx="300" cy="62" r="6"/><text x="314" y="56">3:30 Flames die back</text></g>
+            <g class="lm" style="--at:.46"><circle cx="496" cy="146" r="6"/><text x="506" y="176">5:00 Coals raked under the grates</text></g>
+            <g class="lm" style="--at:.66"><circle cx="800" cy="112" r="6"/><text x="740" y="96">7:45 Split apple on</text></g>
+            <g class="lm" style="--at:.92"><circle cx="1130" cy="224" r="6"/><text x="1176" y="262" text-anchor="end">10:30 Closed. Embers banked</text></g>
+          </g>
+        </svg>
+      </div>
+      <ol class="log-list" aria-hidden="true">
+        <li><b>2:00</b>Light the oak</li><li><b>3:30</b>Flames die back</li><li><b>5:00</b>Coals raked under the grates</li><li><b>7:45</b>Split apple on</li><li><b>10:30</b>Closed. Embers banked for the night</li>
+      </ol>
+      <aside class="note">The line draws itself as the chart scrolls into view. It's the one place on the page where motion explains something: how a wood fire is managed across a night.</aside>
+    </figure>
+
+    <div class="source">
+      <h3>Where it comes from</h3>
+      <table class="ledger">
+        <caption class="sr-only">Where our main ingredients come from and how far they travel</caption>
+        <thead><tr><th scope="col">What</th><th scope="col">From</th><th scope="col" class="num">Miles</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Apple wood</th><td>Prunings from an orchard in Emmett</td><td class="num">32</td></tr>
+          <tr><th scope="row">Guindillas &amp; leeks</th><td>Grown for us on two acres in Kuna</td><td class="num">20</td></tr>
+          <tr><th scope="row">Lamb</th><td>A family flock that summers near Carey</td><td class="num">165</td></tr>
+          <tr><th scope="row">Trout</th><td>Spring-fed raceways in the Hagerman Valley</td><td class="num">105</td></tr>
+          <tr><th scope="row">Beef</th><td>Grass-fed, older cows from the Magic Valley, aged here</td><td class="num">130</td></tr>
+          <tr><th scope="row">Sardines, octopus</th><td>Bay of Biscay, flown in Tuesdays and Fridays</td><td class="num">~5,300</td></tr>
+          <tr><th scope="row">Txakoli &amp; cider</th><td>Imported from Getaria and Astigarraga</td><td class="num">~5,300</td></tr>
+        </tbody>
+      </table>
+      <p class="src-foot">Placeholder suppliers for this sample.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TONIGHT AT THE PASS -->
+<section class="sec pass" id="tonight" aria-labelledby="pass-h">
+  <div class="wrap">
+    <div class="pass-head">
+      <div>
+        <h2 id="pass-h">Tonight at the pass</h2>
+        <p class="pass-sub">Every plate goes past Maite first.</p>
+      </div>
+      <div class="pass-side">
+        <p>Tickets print at the pass and go up on the rail. Each dish gets a line through it as it leaves, and the ticket comes down once every line is crossed. A Friday runs to about 140 tickets.</p>
+        <aside class="note">A kitchen ticket rail shows what a busy, well-run service looks like without a single photo of a crowded room. It runs on its own and has a pause button, and it stops when it's off screen.</aside>
+      </div>
+    </div>
+    <div class="rail-wrap" id="rail" data-state="static">
+      <div class="rail-top">
+        <p class="rail-clock"><span class="rc-k">Service</span><span class="rc-t">7:42 pm</span></p>
+        <p class="rail-count"><span class="rc-n">5</span> tickets on the rail</p>
+        <button class="rail-toggle" type="button" hidden><span class="rt-ico" aria-hidden="true"></span><span class="rt-txt">Pause</span></button>
+      </div>
+      <div class="rail" aria-hidden="true">
+        <div class="rail-bar"></div>
+        <div class="tickets">
+          <div class="ticket" style="--x:0"><p class="tk-h"><b>T7</b><span>4 cvr</span></p><p class="tk-m">AN · 7:18</p><ol><li class="out">2 GILDA</li><li class="out">1 CHIPIRONES</li><li class="out">1 PULPO</li><li>1 TXULETA <i>MR</i></li><li>1 PATATAS</li></ol></div>
+          <div class="ticket" style="--x:1"><p class="tk-h"><b>B3</b><span>2 cvr</span></p><p class="tk-m">LS · 7:24</p><ol><li class="out">1 GUINDILLAS</li><li class="out">2 TXISTORRA</li><li>1 SARDINAS</li></ol></div>
+          <div class="ticket" style="--x:2"><p class="tk-h"><b>T12</b><span>6 cvr</span></p><p class="tk-m">AN · 7:31</p><ol><li class="out">3 GILDA</li><li class="out">2 CROQUETAS</li><li>2 TRUCHA</li><li>1 CORDERO</li><li class="red">NO NUTS SEAT 3</li><li>2 PIMIENTOS</li></ol></div>
+          <div class="ticket" style="--x:3"><p class="tk-h"><b>T4</b><span>2 cvr</span></p><p class="tk-m">JR · 7:37</p><ol><li>1 PUERROS</li><li>1 TXULETA <i>R</i></li><li class="red">FIRE AFTER T7</li></ol></div>
+          <div class="ticket" style="--x:4"><p class="tk-h"><b>T9</b><span>3 cvr</span></p><p class="tk-m">LS · 7:41</p><ol><li>2 CHEESECAKE</li><li>1 CUAJADA</li></ol></div>
+        </div>
+      </div>
+      <p class="rail-sr">An illustration of a typical Friday service, not live orders.</p>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATIONS -->
+<section class="sec book" id="book" aria-labelledby="book-h">
+  <div class="wrap book-grid">
+    <div class="book-copy">
+      <h2 id="book-h">Book a table</h2>
+      <p>We take bookings up to two weeks out. The twelve bar seats stay open for walk-ins every night. The six counter seats facing the grill can be booked by one or two people.</p>
+      <ul class="book-facts">
+        <li><b>Parties of 9 or more</b><a class="tlink" href="#txoko">Book the Txoko room</a></li>
+        <li><b>Running late?</b>We hold tables for 15 minutes. Call <a href="tel:+12085550137">(208) 555-0137</a>.</li>
+        <li><b>Closed Mondays</b>The grill gets cleaned out and relined.</li>
+      </ul>
+      <aside class="note">On a real site this would be a booking service's widget. The demo shows the layout we'd wrap around one: availability you can read at a glance, no account, and a clear confirmation.</aside>
+    </div>
+
+    <div class="booker" id="booker">
+      <p class="nojs-call">Online booking needs JavaScript. Call <a href="tel:+12085550137">(208) 555-0137</a> and we'll book you in.</p>
+      <form class="bk-form" novalidate>
+        <fieldset class="bk-step">
+          <legend><span class="st">1</span>How many?</legend>
+          <div class="party">
+            <label><input type="radio" name="party" value="1"><span>1</span></label>
+            <label><input type="radio" name="party" value="2" checked><span>2</span></label>
+            <label><input type="radio" name="party" value="3"><span>3</span></label>
+            <label><input type="radio" name="party" value="4"><span>4</span></label>
+            <label><input type="radio" name="party" value="5"><span>5</span></label>
+            <label><input type="radio" name="party" value="6"><span>6</span></label>
+            <label><input type="radio" name="party" value="7"><span>7</span></label>
+            <label><input type="radio" name="party" value="8"><span>8</span></label>
+          </div>
+        </fieldset>
+        <fieldset class="bk-step">
+          <legend><span class="st">2</span>Which night?</legend>
+          <div class="dates" id="dates"></div>
+        </fieldset>
+        <fieldset class="bk-step bk-slots-set">
+          <legend><span class="st">3</span>What time?</legend>
+          <div class="slots" id="slots"></div>
+          <p class="slot-key" aria-hidden="true"><span class="k-bar"><i></i><i></i><i></i><i></i></span>Tables left at that time</p>
+        </fieldset>
+        <div class="bk-hold" hidden>
+          <p class="bk-sum"></p>
+          <div class="bk-fields">
+            <label class="fld"><span>Name</span><input name="name" autocomplete="name" required></label>
+            <label class="fld"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" placeholder="(208) 555-0182" required></label>
+            <label class="fld fld-wide"><span>Occasion or allergies <i>(optional)</i></span><input name="note" maxlength="120"></label>
+          </div>
+          <p class="form-err" id="bk-err" hidden>Add a name and a 10-digit phone number so we can reach you.</p>
+          <button class="btn btn-dark" type="submit"><span>Hold this table</span><svg class="arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></button>
+        </div>
+      </form>
+      <div class="bk-done" tabindex="-1" hidden>
+        <div class="tent">
+          <div class="tent-card">
+            <p class="tent-k">Reservado</p>
+            <p class="tent-name"></p>
+            <p class="tent-when"></p>
+            <p class="tent-table"></p>
+          </div>
+          <div class="tent-base"></div>
+        </div>
+        <div class="done-copy">
+          <h3>See you then.</h3>
+          <p>This is a sample site, so nothing was booked or sent. On a real site you'd get a text with this card, and a reminder the morning of.</p>
+          <button class="tlink bk-again" type="button">Make another booking</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRIVATE DINING -->
+<section class="sec txoko" id="txoko" aria-labelledby="txoko-h">
+  <div class="wrap txoko-grid">
+    <figure class="txoko-fig">
+      <img src="img/table.webp" alt="A long oak table laid with grey plates, linen napkins and lit candles in brass holders" width="1000" height="1500" loading="lazy">
+      <figcaption>A table laid for a group dinner. Stock photo.</figcaption>
+    </figure>
+    <div class="txoko-copy">
+      <h2 id="txoko-h">The Txoko room</h2>
+      <p>In the Basque Country a txoko is a members' kitchen where friends cook for each other. Ours is a room behind the grill with one long oak table and a window onto the fire.</p>
+      <dl class="tx-facts">
+        <div><dt>Seats</dt><dd>9 to 18 at one table</dd></div>
+        <div><dt>Menus</dt><dd>$85 or $110 a person, served family-style</dd></div>
+        <div><dt>The show</dt><dd>Whole txuleta and fish carved at the table</dd></div>
+      </dl>
+      <div class="tx-events">
+        <h3>On the calendar</h3>
+        <ul>
+          <li><span class="ev-d">Jan 17</span><p><b>Txotx night.</b> Cider from the barrel with salt cod omelette and txuleta. Sidrería rules: you stand.</p></li>
+          <li><span class="ev-d">Feb 7</span><p><b>Whole lamb.</b> One Carey lamb, cooked over the coals from noon.</p></li>
+          <li><span class="ev-d">Mar 14</span><p><b>Pintxo walk.</b> Five stops, ending here.</p></li>
+        </ul>
+        <p class="src-foot">Example events for this sample.</p>
+      </div>
+      <p class="nojs-call">To ask about a date, call Ane on <a href="tel:+12085550137">(208) 555-0137</a>.</p>
+      <form class="tx-form" novalidate>
+        <h3>Ask about a date</h3>
+        <div class="tx-row">
+          <label class="fld"><span>Name</span><input name="name" autocomplete="name" required></label>
+          <label class="fld"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" placeholder="(208) 555-0182" required></label>
+          <label class="fld"><span>Guests</span><select name="guests"><option>9–12</option><option>13–18</option><option>Whole restaurant</option></select></label>
+        </div>
+        <p class="form-err" id="tx-err" hidden>Add a name and a 10-digit phone number.</p>
+        <button class="btn" type="submit"><span>Send enquiry</span><svg class="arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></button>
+        <div class="form-done" tabindex="-1" hidden><p><b>Thanks. Ane will call you back today.</b> This is a sample site, so nothing was sent.</p></div>
+      </form>
+      <aside class="note">Group dinners are where a restaurant makes its best margin. Prices and a capacity up front filter out the wrong enquiries, and the events list gives people a reason to come back to the site.</aside>
+    </div>
+  </div>
+</section>
+
+<!-- PRESS / REVIEWS -->
+<section class="sec words" aria-labelledby="words-h">
+  <div class="wrap">
+    <h2 class="ex-label" id="words-h">Example press quotes and reviews: placeholder text, not from real publications or guests</h2>
+    <div class="words-grid">
+      <blockquote class="w-main">
+        <p>“The txuleta arrives sliced and still sizzling on a hot iron plate.”</p>
+        <footer>A regional food writer <span>(example)</span></footer>
+      </blockquote>
+      <blockquote class="w-side">
+        <p>“We came for the steak and ordered the peppers three times.”</p>
+        <footer>Guest, North End <span>(example review)</span></footer>
+      </blockquote>
+      <blockquote class="w-side">
+        <p>“Sit at the counter. You can feel the grill from there.”</p>
+        <footer>Guest, Garden City <span>(example review)</span></footer>
+      </blockquote>
+    </div>
+    <aside class="note">Quotes are kept short and specific to a dish or a seat, which is how real people talk about a restaurant. They're clearly marked as examples.</aside>
+  </div>
+</section>
+
+<!-- GIFT CARDS -->
+<section class="sec gift" id="gift" aria-labelledby="gift-h">
+  <div class="wrap gift-grid">
+    <div class="gift-copy">
+      <h2 id="gift-h">Dinner, as a present</h2>
+      <p>Pick an amount and write a note. We print it on a card at the host stand, or send it as a picture to forward.</p>
+      <p class="nojs-call">Call <a href="tel:+12085550137">(208) 555-0137</a> and we'll have a card ready at the host stand.</p>
+      <form class="gift-form" novalidate>
+        <fieldset class="amts">
+          <legend>Amount</legend>
+          <label><input type="radio" name="amt" value="50"><span>$50</span></label>
+          <label><input type="radio" name="amt" value="100" checked><span>$100</span></label>
+          <label><input type="radio" name="amt" value="150"><span>$150</span></label>
+          <label><input type="radio" name="amt" value="240"><span>$240 <small>txuleta for two, with wine</small></span></label>
+        </fieldset>
+        <div class="gift-row">
+          <label class="fld"><span>To</span><input name="to" maxlength="28" required></label>
+          <label class="fld"><span>From</span><input name="from" maxlength="28" required></label>
+        </div>
+        <label class="fld"><span>Note <i>(optional)</i></span><input name="msg" maxlength="80" placeholder="Happy birthday. Order the peppers."></label>
+        <p class="form-err" id="gift-err" hidden>Fill in who it's to and who it's from.</p>
+        <button class="btn" type="submit"><span>Prepare gift card</span><svg class="arr" viewBox="0 0 18 10" aria-hidden="true"><path d="M0 5h16M12 1l4 4-4 4"/></svg></button>
+        <div class="form-done" tabindex="-1" hidden><p><b>Card prepared.</b> This is a demo, so nothing was charged and nothing was sent. A real site would take payment through the restaurant's card processor here.</p></div>
+      </form>
+    </div>
+    <div class="gcard-wrap" aria-hidden="true">
+      <div class="gcard">
+        <p class="gc-top"><span>Ikazkin</span><span>Gift card</span></p>
+        <p class="gc-amt"><span class="gc-d">$</span><span class="gc-n">100</span></p>
+        <p class="gc-to">For <span class="gc-name">someone hungry</span></p>
+        <p class="gc-msg">Happy birthday. Order the peppers.</p>
+        <p class="gc-from">From <span class="gc-fname">a friend</span></p>
+        <p class="gc-foot"><span>Grove Street, Boise</span><span>No. 0000-SAMPLE</span></p>
+      </div>
+    </div>
+    <aside class="note gift-note">The card updates as you type, so the gift feels real before anyone pays. No payment fields appear in the demo.</aside>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap visit-grid">
+    <div class="visit-copy">
+      <h2 id="visit-h">On the Basque Block</h2>
+      <p class="addr">Grove Street between 6th and Capitol<br>Boise, Idaho <span>(placeholder address)</span></p>
+      <table class="hours">
+        <caption class="sr-only">Opening hours</caption>
+        <tbody>
+          <tr data-d="1"><th scope="row">Monday</th><td>Closed</td></tr>
+          <tr data-d="2"><th scope="row">Tuesday</th><td>5 – 10 pm</td></tr>
+          <tr data-d="3"><th scope="row">Wednesday</th><td>5 – 10 pm</td></tr>
+          <tr data-d="4"><th scope="row">Thursday</th><td>5 – 10 pm</td></tr>
+          <tr data-d="5"><th scope="row">Friday</th><td>5 – 11 pm</td></tr>
+          <tr data-d="6"><th scope="row">Saturday</th><td>5 – 11 pm</td></tr>
+          <tr data-d="0"><th scope="row">Sunday</th><td>5 – 9 pm</td></tr>
+        </tbody>
+      </table>
+      <ul class="visit-notes">
+        <li><b>Parking</b>The city garage on Capitol, one block. Free after 6 pm.</li>
+        <li><b>Access</b>Step-free entrance and restroom. The bar has two low seats.</li>
+        <li><b>Kids</b>Welcome until 8. There's a plain grilled steak on request.</li>
+      </ul>
+      <aside class="note">Hours, parking and access are the three things people check on a phone in the car. Today's row is marked automatically.</aside>
+    </div>
+    <div class="visit-side">
+      <figure class="visit-room"><img src="img/room.webp" alt="A dim dining room with a long bar, low lamps and tall windows" width="1200" height="800" loading="lazy"><figcaption>The dining room before service. Stock photo.</figcaption></figure>
+      <figure class="visit-map">
+        <svg viewBox="0 0 560 300" role="img" aria-label="Sketch map: Ikazkin is on the north side of Grove Street between 6th Street and Capitol Boulevard. The parking garage is one block east on Capitol.">
+          <g class="blocks"><rect x="16" y="16" width="160" height="104"/><rect x="204" y="16" width="152" height="104"/><rect x="384" y="16" width="160" height="104"/><rect x="16" y="172" width="160" height="112"/><rect x="204" y="172" width="152" height="112"/><rect x="384" y="172" width="160" height="112"/></g>
+          <g class="streets"><text x="96" y="152" text-anchor="middle">Grove St</text><text x="464" y="152" text-anchor="middle">Grove St</text><text x="196" y="228" text-anchor="middle" transform="rotate(-90 196 228)">6th St</text><text x="376" y="228" text-anchor="middle" transform="rotate(-90 376 228)">Capitol</text></g>
+          <rect class="garage" x="430" y="196" width="68" height="64"/><text class="g-t" x="464" y="236" text-anchor="middle">P</text>
+          <text class="m-note" x="280" y="62" text-anchor="middle">The Basque Block</text>
+          <g class="pin"><rect x="214" y="90" width="132" height="30"/><text x="280" y="111" text-anchor="middle">Ikazkin</text></g>
+        </svg>
+        <figcaption>Sketch map, not to scale.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div class="faq-head">
+      <h2 id="faq-h">Questions</h2>
+      <p>Anything else, call <a class="faq-tel" href="tel:+12085550137">(208) 555-0137</a> after 2 pm.</p>
+    </div>
+    <div class="qa">
+      <div class="qa-i"><h3>Do you take walk-ins?</h3><p>Yes. The twelve bar seats are never booked. On Fridays and Saturdays, come before 6 or after 8:30.</p></div>
+      <div class="qa-i"><h3>Is the txuleta really for two?</h3><p>It's about a kilo on the bone, so yes. Two people with a few pintxos and a side are well fed. We'll cook it rare unless you ask; it's sliced and served on a hot plate so you can give your slices a little longer.</p></div>
+      <div class="qa-i"><h3>Can vegetarians eat well here?</h3><p>Yes. The peppers, guindillas, leeks and all three desserts are vegetarian; the patatas are fried in beef fat. Tell us when you book and we'll put together an ember-roasted vegetable plate that isn't on the menu.</p></div>
+      <div class="qa-i"><h3>Gluten-free?</h3><p>Everything from the grill is gluten-free. The pintxos sit on bread, but most can be served without it.</p></div>
+      <div class="qa-i"><h3>What if I need to cancel?</h3><p>Please give us a day's notice. For the Txoko room we ask for a week, because we buy the meat for it.</p></div>
+      <div class="qa-i"><h3>Can I bring my own wine?</h3><p>Yes, two bottles a table, $25 corkage. It's waived if you also buy a bottle from our list.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<!-- the page's one live region: menu changes and table availability are summarised here -->
+<p class="sr-only" id="live" aria-live="polite"></p>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand"><span class="logo-word">Ikazkin</span><p>Basque fire kitchen. Grove Street, Boise.</p></div>
+    <div><p class="fh">Hours</p><p>Tue–Thu 5–10 pm<br>Fri–Sat 5–11 pm<br>Sun 5–9 pm</p></div>
+    <div><p class="fh">Contact</p><p><a href="tel:+12085550137">(208) 555-0137</a><br><a href="#book">Book a table</a><br><a href="#txoko">Private dining</a></p></div>
+  </div>
+  <div class="wrap foot-base"><p>Ikazkin is a fictional restaurant. This is a sample website built by EvWorks. Licensed stock photography (Unsplash).</p></div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a href="tel:+12085550137" class="mb-call">Call</a>
+  <a href="#book" class="mb-book">Book a table</a>
+</nav>
+
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mordant | Hair Colour &amp; Cutting in Pilsen, Chicago (Sample Site)</title>
+<meta name="description" content="Sample website for a fictional hair colour and cutting studio in Pilsen, Chicago, built by EvWorks to show what a salon website can look like.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1c1430">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,400..700;1,400..500&family=Syne:wght@700..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c1430'/%3E%3Cpath d='M5 24c6-14 10-14 11-4s5 10 11-4' fill='none' stroke='%23ff6a3a' stroke-width='3.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>document.documentElement.className="js"</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <!-- one grade for every photo: lifted violet blacks, warm mids, a touch less saturation -->
+  <filter id="grade" color-interpolation-filters="sRGB">
+    <feColorMatrix type="saturate" values=".86"/>
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues=".09 .52 1"/>
+      <feFuncG type="table" tableValues=".05 .44 .95"/>
+      <feFuncB type="table" tableValues=".15 .45 .9"/>
+    </feComponentTransfer>
+  </filter>
+</svg>
+
+<div class="sample-bar" role="note">
+  <div class="wrap sb-in">
+    <p><span class="sb-long">Sample site · fictional business · built by EvWorks. Names, numbers, prices and reviews are placeholders.</span><span class="sb-short">Fictional sample site</span></p>
+    <button class="notes-toggle" type="button">Show design notes</button>
+  </div>
+</div>
+
+<header class="nav on-cover" id="top">
+  <div class="wrap nav-in">
+    <a class="logo" href="#top" aria-label="Mordant, home"><span class="logo-word">Mordant</span><span class="logo-sub">Colour &amp; cutting</span></a>
+    <nav class="links" id="menu" aria-label="Main">
+      <a href="#shades">Shades</a>
+      <a href="#menu-card">Menu</a>
+      <a href="#chairs">Stylists</a>
+      <a href="#consult">Consultation</a>
+      <a href="#work">Gallery</a>
+      <a href="#visit">Visit</a>
+      <a class="menu-call" href="tel:+13125550163">Call (312) 555-0163</a>
+      <a class="menu-book" href="#book">Book a chair</a>
+    </nav>
+    <a class="btn btn-flame btn-sm nav-book" href="#book"><span>Book a chair</span></a>
+    <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- COVER -->
+<section class="cover" aria-labelledby="cover-h">
+  <div class="wrap cover-meta"><span>No. 14</span><span>Winter 2026</span><span class="cm-place">18th Street, Pilsen, Chicago</span></div>
+  <p class="masthead wrap" aria-hidden="true"><span class="mh">Mordant</span></p>
+  <div class="wrap grid cover-grid">
+    <div class="cover-copy">
+      <h1 id="cover-h"><span class="ln"><span>Colour that</span></span> <span class="ln"><span>grows out well.</span></span></h1>
+      <p class="lead">A colour and cutting studio on 18th Street. Every colour starts with a consultation and is planned for how it looks at week eight.</p>
+      <ol class="coverlines" aria-label="In this issue">
+        <li><a href="#shades"><b>04</b><span>Pick a shade, see what it takes and what it costs</span></a></li>
+        <li><a href="#menu-card"><b>08</b><span>The full menu, printed</span></a></li>
+        <li><a href="#chairs"><b>12</b><span>Four stylists and their next open chair</span></a></li>
+        <li><a href="#consult"><b>16</b><span>What happens before anyone mixes colour</span></a></li>
+      </ol>
+      <p class="note">The salon is set up as a magazine issue. The cover lines work as the navigation: each one jumps to its "page", and the page numbers come back as folios at the foot of each section.</p>
+    </div>
+    <figure class="cover-photo">
+      <img src="img/hero.webp" srcset="img/hero-760.webp 760w, img/hero.webp 1300w" sizes="(max-width: 860px) 100vw, 62vw" alt="Copper-orange hair swinging mid-turn, blurred with movement" width="1300" height="867" fetchpriority="high">
+      <figcaption><span>On the cover</span> Stock photo of copper hair in motion.</figcaption>
+    </figure>
+    <form class="quick" id="quick" method="post" aria-labelledby="quick-h" novalidate>
+      <p class="quick-h" id="quick-h">Book a chair</p>
+      <label class="qf"><span>Service</span>
+        <select name="service">
+          <option value="cut">Cut &amp; finish</option>
+          <option value="colour" selected>Colour</option>
+          <option value="foils">Balayage &amp; foils</option>
+          <option value="vivid">Vivids</option>
+          <option value="consult">Consultation only (free)</option>
+        </select>
+      </label>
+      <label class="qf"><span>Day</span>
+        <select name="day">
+          <option value="tue">Tuesday</option>
+          <option value="wed">Wednesday</option>
+          <option value="thu" selected>Thursday</option>
+          <option value="fri">Friday</option>
+          <option value="sat">Saturday</option>
+        </select>
+      </label>
+      <button class="btn btn-flame" type="submit"><span>See open times</span></button>
+      <p class="quick-foot">Tue–Sat. Closed Sunday and Monday.</p>
+      <p class="note">Booking starts on the cover. Two choices, then the full form opens further down with them already filled in, so nobody types anything twice.</p>
+    </form>
+    <p class="nojs-only nojs-quick">To book a chair, call <a href="tel:+13125550163">(312) 555-0163</a>. Tue–Sat, closed Sunday and Monday.</p>
+  </div>
+</section>
+
+<!-- SHADE EXPLORER -->
+<section class="sec shades" id="shades" aria-labelledby="shades-h">
+  <div class="wrap">
+    <div class="grid shades-head">
+      <h2 id="shades-h">Shade finder</h2>
+      <p class="shades-intro">Choose a family and a tone, and we'll tell you what it takes. The lock re-tints from the root down, the way colour goes on at the basin, and the card shows the service we'd book, how long it usually takes and a sample price.</p>
+    </div>
+  </div>
+  <div class="lock-wrap">
+    <canvas class="lock" id="lock" role="img" aria-label="Illustration of a long lock of hair in Copper penny, moving gently."></canvas>
+    <div class="lock-fallback" aria-hidden="true"></div>
+    <button class="pause" type="button" hidden><span class="pz-i" aria-hidden="true"></span><span class="pz-t">Pause motion</span></button>
+  </div>
+  <div class="wrap grid shade-ui">
+    <div class="shade-pick">
+      <fieldset class="fam">
+        <legend>Shade family</legend>
+        <label><input type="radio" name="fam" value="blonde"><span>Blonde</span></label>
+        <label><input type="radio" name="fam" value="copper" checked><span>Copper</span></label>
+        <label><input type="radio" name="fam" value="brunette"><span>Brunette</span></label>
+        <label><input type="radio" name="fam" value="vivid"><span>Vivid</span></label>
+      </fieldset>
+      <fieldset class="tones">
+        <legend>Tone</legend>
+        <div class="tone-set" data-fam="blonde">
+          <label><input type="radio" name="tone-blonde" value="champagne"><i style="--c:#e3cda6"></i><span>Champagne</span></label>
+          <label><input type="radio" name="tone-blonde" value="honey" checked><i style="--c:#d29d55"></i><span>Honey</span></label>
+          <label><input type="radio" name="tone-blonde" value="ash"><i style="--c:#b8b1a5"></i><span>Ash</span></label>
+        </div>
+        <div class="tone-set" data-fam="copper">
+          <label><input type="radio" name="tone-copper" value="strawberry"><i style="--c:#de8d6b"></i><span>Strawberry</span></label>
+          <label><input type="radio" name="tone-copper" value="penny" checked><i style="--c:#cf6427"></i><span>Copper penny</span></label>
+          <label><input type="radio" name="tone-copper" value="auburn"><i style="--c:#93391f"></i><span>Auburn</span></label>
+        </div>
+        <div class="tone-set" data-fam="brunette">
+          <label><input type="radio" name="tone-brunette" value="mocha"><i style="--c:#7a5640"></i><span>Mocha</span></label>
+          <label><input type="radio" name="tone-brunette" value="chestnut" checked><i style="--c:#7d4020"></i><span>Chestnut</span></label>
+          <label><input type="radio" name="tone-brunette" value="espresso"><i style="--c:#3b2820"></i><span>Espresso</span></label>
+        </div>
+        <div class="tone-set" data-fam="vivid">
+          <label><input type="radio" name="tone-vivid" value="violet" checked><i style="--c:#7b48c4"></i><span>Violet</span></label>
+          <label><input type="radio" name="tone-vivid" value="rose"><i style="--c:#d0577f"></i><span>Rose</span></label>
+          <label><input type="radio" name="tone-vivid" value="teal"><i style="--c:#23857f"></i><span>Teal</span></label>
+        </div>
+      </fieldset>
+      <p class="note">The signature piece. A canvas lock of about 170 strands, re-tinted from root to tip when the shade changes. It works with arrow keys like any radio group, pauses offscreen, has a pause button, and stands still for people who turn motion off.</p>
+    </div>
+    <div class="shade-card">
+      <p class="sc-k">You picked</p>
+      <p class="sc-name" id="scName">Copper penny</p>
+      <dl class="sc-facts">
+        <div><dt>The service</dt><dd id="scSvc">All-over copper, then a gloss</dd></div>
+        <div><dt>Typical time</dt><dd id="scTime">2&nbsp;hr&nbsp;30</dd></div>
+        <div><dt>Sample price</dt><dd id="scPrice">from $185</dd></div>
+      </dl>
+      <p class="sc-note" id="scNote">Copper fades faster than any other shade, so we book a gloss at six weeks to keep it bright.</p>
+      <a class="btn btn-flame btn-block sc-book" href="#book"><span>Book this shade</span></a>
+      <p class="sc-small">Sample pricing for this demo site. Your stylist confirms the price at the consultation.</p>
+    </div>
+  </div>
+  <div class="wrap"><p class="folio"><span class="fo-n">04</span><span class="fo-r">Mordant, Winter 2026</span></p></div>
+</section>
+
+<!-- MENU -->
+<section class="sec menu" id="menu-card" aria-labelledby="menu-h">
+  <div class="wrap">
+    <div class="card-stock">
+      <header class="cs-head">
+        <h2 id="menu-h">The menu</h2>
+        <p class="cs-sub">Prices start from. Your stylist confirms the final price at the consultation, before any colour is mixed.</p>
+        <p class="stamp">Sample pricing</p>
+      </header>
+      <div class="cs-cols">
+        <div class="cs-group" data-ink>
+          <h3>Cutting</h3>
+          <ul class="price-list">
+            <li style="--i:0"><span class="pl-n">Cut &amp; blow‑dry</span><small class="pl-d">1&nbsp;hr</small><i class="pl-l"></i><span class="pl-p">from $85</span></li>
+            <li style="--i:1"><span class="pl-n">Restyle, a big change</span><small class="pl-d">1&nbsp;hr&nbsp;15</small><i class="pl-l"></i><span class="pl-p">from $110</span></li>
+            <li style="--i:2"><span class="pl-n">Curl cut, dry</span><small class="pl-d">1&nbsp;hr&nbsp;30</small><i class="pl-l"></i><span class="pl-p">from $120</span></li>
+            <li style="--i:3"><span class="pl-n">Short cut &amp; clipper work</span><small class="pl-d">45&nbsp;min</small><i class="pl-l"></i><span class="pl-p">from $55</span></li>
+            <li style="--i:4"><span class="pl-n">Fringe tidy, between cuts</span><small class="pl-d">15&nbsp;min</small><i class="pl-l"></i><span class="pl-p">$20</span></li>
+            <li style="--i:5"><span class="pl-n">Kids' cut, under 12</span><small class="pl-d">Tue to Thu</small><i class="pl-l"></i><span class="pl-p">from $35</span></li>
+          </ul>
+          <h3>Finish &amp; care</h3>
+          <ul class="price-list">
+            <li style="--i:6"><span class="pl-n">Blow‑dry</span><small class="pl-d">45&nbsp;min</small><i class="pl-l"></i><span class="pl-p">$55</span></li>
+            <li style="--i:7"><span class="pl-n">Treatment mask, with any service</span><small class="pl-d">+15&nbsp;min</small><i class="pl-l"></i><span class="pl-p">$25</span></li>
+            <li style="--i:8"><span class="pl-n">Event styling &amp; up‑dos</span><small class="pl-d">1&nbsp;hr</small><i class="pl-l"></i><span class="pl-p">from $95</span></li>
+          </ul>
+        </div>
+        <div class="cs-group" data-ink>
+          <h3>Colour</h3>
+          <ul class="price-list">
+            <li style="--i:0"><span class="pl-n">Colour consultation</span><small class="pl-d">20&nbsp;min</small><i class="pl-l"></i><span class="pl-p">free</span></li>
+            <li style="--i:1"><span class="pl-n">Root touch‑up</span><small class="pl-d">1&nbsp;hr&nbsp;15</small><i class="pl-l"></i><span class="pl-p">from $95</span></li>
+            <li style="--i:2"><span class="pl-n">Gloss or toner</span><small class="pl-d">45&nbsp;min</small><i class="pl-l"></i><span class="pl-p">from $60</span></li>
+            <li style="--i:3"><span class="pl-n">Single process, all over</span><small class="pl-d">1&nbsp;hr&nbsp;45</small><i class="pl-l"></i><span class="pl-p">from $125</span></li>
+            <li style="--i:4"><span class="pl-n">Face‑frame foils</span><small class="pl-d">1&nbsp;hr&nbsp;30</small><i class="pl-l"></i><span class="pl-p">from $120</span></li>
+            <li style="--i:5"><span class="pl-n">Half‑head foils</span><small class="pl-d">2&nbsp;hr&nbsp;30</small><i class="pl-l"></i><span class="pl-p">from $175</span></li>
+            <li style="--i:6"><span class="pl-n">Full‑head foils</span><small class="pl-d">3&nbsp;hr&nbsp;30</small><i class="pl-l"></i><span class="pl-p">from $230</span></li>
+            <li style="--i:7"><span class="pl-n">Hand‑painted balayage</span><small class="pl-d">3&nbsp;hr</small><i class="pl-l"></i><span class="pl-p">from $240</span></li>
+            <li style="--i:8"><span class="pl-n">Vivids, pre‑lightened</span><small class="pl-d">4&nbsp;hr</small><i class="pl-l"></i><span class="pl-p">from $310</span></li>
+            <li style="--i:9"><span class="pl-n">Colour correction</span><small class="pl-d">over two visits</small><i class="pl-l"></i><span class="pl-p">quoted</span></li>
+          </ul>
+        </div>
+      </div>
+      <footer class="cs-foot"><span>All prices in US dollars, before tip.</span><span>Sample pricing for this demo site.</span></footer>
+      <p class="note">Salon menus are usually printed, so this one looks like card stock. When it scrolls into view the leader dots draw across and the prices print in, row by row. It's an ordinary list underneath, so screen readers get name, time and price in order.</p>
+    </div>
+    <p class="folio"><span class="fo-n">08</span><span class="fo-r">Mordant, Winter 2026</span></p>
+  </div>
+</section>
+
+<!-- STYLISTS -->
+<section class="sec chairs" id="chairs" aria-labelledby="chairs-h">
+  <div class="wrap">
+    <div class="grid chairs-head">
+      <h2 id="chairs-h">The chairs</h2>
+      <p>Four stylists. Everyone cuts and colours, and each of them is known for something. <span class="hv-copy">Hover or tab through a card to see their speciality and next free chair.</span><span class="tc-copy">Each card shows their speciality and next free chair.</span></p>
+    </div>
+    <ul class="chair-list">
+      <li class="chair" data-stylist="ines" data-service="colour" data-day="thu" data-time="11:30">
+        <div class="ch-img"><img class="cut-foot one-pair" src="img/st-colour.webp" alt="A stylist's gloved hands painting colour through a client's hair" loading="lazy" width="1300" height="867"></div>
+        <p class="ch-mono" aria-hidden="true">IR</p>
+        <h3 class="ch-name">Ines R.<small>Colour director</small></h3>
+        <div class="ch-more">
+          <ul class="ch-spec"><li>Vivids &amp; creative colour</li><li>Colour correction</li><li>Coppers and reds</li></ul>
+          <p class="ch-slot">Next open <b>Thu 11:30</b></p>
+          <button class="ch-book" type="button"><span>Book with Ines</span></button>
+        </div>
+      </li>
+      <li class="chair" data-stylist="dario" data-service="cut" data-day="wed" data-time="4:15">
+        <div class="ch-img"><img src="img/st-cut.webp" alt="Scissors cutting a section of dark, damp hair" loading="lazy" width="700" height="875"></div>
+        <p class="ch-mono" aria-hidden="true">DM</p>
+        <h3 class="ch-name">Dario M.<small>Senior cutter</small></h3>
+        <div class="ch-more">
+          <ul class="ch-spec"><li>Precision bobs</li><li>Short &amp; clipper cuts</li><li>Restyles</li></ul>
+          <p class="ch-slot">Next open <b>Wed 4:15</b></p>
+          <button class="ch-book" type="button"><span>Book with Dario</span></button>
+        </div>
+      </li>
+      <li class="chair" data-stylist="tavi" data-service="cut" data-day="fri" data-time="10:30">
+        <div class="ch-img"><img src="img/st-curl.webp" alt="Ringed hands braiding dark, textured hair" loading="lazy" width="700" height="875"></div>
+        <p class="ch-mono" aria-hidden="true">TA</p>
+        <h3 class="ch-name">Tavi A.<small>Curls &amp; texture</small></h3>
+        <div class="ch-more">
+          <ul class="ch-spec"><li>Dry curl cuts</li><li>Colour for textured hair</li><li>Grey blending</li></ul>
+          <p class="ch-slot">Next open <b>Fri 10:30</b></p>
+          <button class="ch-book" type="button"><span>Book with Tavi</span></button>
+        </div>
+      </li>
+      <li class="chair" data-stylist="bea" data-service="foils" data-day="sat" data-time="9:00">
+        <div class="ch-img"><img src="img/st-foil.webp" alt="A head of hair sectioned into rows of foils" loading="lazy" width="700" height="1050"></div>
+        <p class="ch-mono" aria-hidden="true">BK</p>
+        <h3 class="ch-name">Bea K.<small>Blonding</small></h3>
+        <div class="ch-more">
+          <ul class="ch-spec"><li>Foils &amp; balayage</li><li>Toners and glosses</li><li>Lived-in blonde</li></ul>
+          <p class="ch-slot">Next open <b>Sat 9:00</b></p>
+          <button class="ch-book" type="button"><span>Book with Bea</span></button>
+        </div>
+      </li>
+    </ul>
+    <p class="fine">Fictional stylists. The hands-at-work photos are stock images, not their work.</p>
+    <p class="note">People book a person, not a service. Initials instead of portraits keep the stylists clearly fictional. Each card opens on hover or keyboard focus, and its button carries the stylist and slot into the booking form.</p>
+    <p class="folio"><span class="fo-n">12</span><span class="fo-r">Mordant, Winter 2026</span></p>
+  </div>
+</section>
+
+<!-- CONSULTATION -->
+<section class="sec consult" id="consult" aria-labelledby="consult-h">
+  <div class="wrap">
+    <div class="grid consult-head">
+      <h2 id="consult-h">What happens before anyone mixes colour</h2>
+      <p>Every new colour client starts here. It's free, it takes about twenty minutes, and you can walk away afterwards with a plan and no booking.</p>
+    </div>
+    <div class="strand-wrap">
+      <svg class="strand" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true">
+        <g class="st-base"><path class="st-body" d="M0 75.7 L5 75.9 L10 76.2 L15 76.4 L20 76.7 L25 77.0 L30 77.2 L35 77.4 L40 77.6 L45 77.8 L50 78.0 L55 78.1 L60 78.1 L65 78.2 L70 78.2 L75 78.1 L80 78.1 L85 77.9 L90 77.8 L95 77.6 L100 77.3 L105 77.0 L110 76.7 L115 76.4 L120 76.0 L125 75.6 L130 75.1 L135 74.7 L140 74.2 L145 73.7 L150 73.2 L155 72.7 L160 72.2 L165 71.6 L170 71.1 L175 70.6 L180 70.1 L185 69.6 L190 69.1 L195 68.7 L200 68.2 L205 67.8 L210 67.4 L215 67.1 L220 66.8 L225 66.5 L230 66.3 L235 66.0 L240 65.9 L245 65.7 L250 65.6 L255 65.6 L260 65.6 L265 65.6 L270 65.6 L275 65.7 L280 65.9 L285 66.0 L290 66.2 L295 66.4 L300 66.6 L305 66.9 L310 67.2 L315 67.5 L320 67.8 L325 68.1 L330 68.4 L335 68.7 L340 69.0 L345 69.4 L350 69.7 L355 70.0 L360 70.3 L365 70.6 L370 70.9 L375 71.1 L380 71.4 L385 71.6 L390 71.8 L395 71.9 L400 72.1 L405 72.2 L410 72.3 L415 72.4 L420 72.4 L425 72.4 L430 72.4 L435 72.4 L440 72.4 L445 72.3 L450 72.2 L455 72.1 L460 71.9 L465 71.8 L470 71.6 L475 71.5 L480 71.3 L485 71.1 L490 70.9 L495 70.7 L500 70.5 L505 70.4 L510 70.2 L515 70.0 L520 69.8 L525 69.7 L530 69.5 L535 69.4 L540 69.3 L545 69.2 L550 69.1 L555 69.0 L560 68.9 L565 68.9 L570 68.8 L575 68.8 L580 68.8 L585 68.8 L590 68.8 L595 68.8 L600 68.8 L605 68.8 L610 68.9 L615 68.9 L620 68.9 L625 68.9 L630 68.8 L635 68.8 L640 68.7 L645 68.6 L650 68.5 L655 68.3 L660 68.1 L665 67.8 L670 67.4 L675 67.0 L680 66.5 L685 65.9 L690 65.3 L695 64.5 L700 63.7 L705 62.9 L710 61.9 L715 60.9 L720 59.9 L725 58.8 L730 57.7 L735 56.7 L740 55.6 L745 54.5 L750 53.5 L755 52.6 L760 51.6 L765 50.8 L770 49.9 L775 49.1 L780 48.4 L785 47.7 L790 47.0 L795 46.3 L800 45.6 L805 44.9 L810 44.2 L815 43.5 L820 42.7 L825 42.0 L830 41.2 L835 40.4 L840 39.6 L845 38.8 L850 38.0 L855 37.2 L860 36.4 L865 35.6 L870 34.9 L875 34.2 L880 33.6 L885 32.9 L890 32.4 L895 31.9 L900 31.4 L905 31.0 L910 30.6 L915 30.3 L920 30.1 L925 29.9 L930 29.7 L935 29.7 L940 29.6 L945 29.6 L950 29.7 L955 29.8 L960 30.0 L965 30.1 L970 30.4 L975 30.6 L980 30.9 L985 31.2 L990 31.6 L995 32.0 L1000 32.4 L1005 32.8 L1010 33.2 L1015 33.6 L1020 34.1 L1025 34.5 L1030 35.0 L1035 35.4 L1040 35.9 L1045 36.3 L1050 36.8 L1055 37.2 L1060 37.7 L1065 38.1 L1070 38.6 L1075 39.0 L1080 39.4 L1085 39.8 L1090 40.3 L1095 40.7 L1100 41.1 L1105 41.5 L1110 42.0 L1115 42.4 L1120 42.8 L1125 43.2 L1130 43.7 L1135 44.1 L1140 44.6 L1145 45.1 L1150 45.6 L1155 46.1 L1160 46.6 L1165 47.2 L1170 47.8 L1175 48.4 L1180 49.0 L1185 49.7 L1190 50.3 L1195 51.1 L1200 51.8 L1200 52.2 L1195 51.5 L1190 50.9 L1185 50.3 L1180 49.7 L1175 49.2 L1170 48.7 L1165 48.2 L1160 47.7 L1155 47.3 L1150 46.8 L1145 46.4 L1140 46.0 L1135 45.6 L1130 45.2 L1125 44.9 L1120 44.5 L1115 44.2 L1110 43.8 L1105 43.5 L1100 43.2 L1095 42.8 L1090 42.5 L1085 42.1 L1080 41.8 L1075 41.4 L1070 41.1 L1065 40.7 L1060 40.4 L1055 40.0 L1050 39.6 L1045 39.3 L1040 38.9 L1035 38.5 L1030 38.1 L1025 37.8 L1020 37.4 L1015 37.0 L1010 36.7 L1005 36.3 L1000 36.0 L995 35.7 L990 35.4 L985 35.1 L980 34.9 L975 34.7 L970 34.5 L965 34.4 L960 34.3 L955 34.2 L950 34.2 L945 34.2 L940 34.2 L935 34.3 L930 34.5 L925 34.7 L920 35.0 L915 35.3 L910 35.7 L905 36.1 L900 36.6 L895 37.2 L890 37.8 L885 38.4 L880 39.1 L875 39.8 L870 40.6 L865 41.4 L860 42.2 L855 43.1 L850 44.0 L845 44.9 L840 45.8 L835 46.6 L830 47.5 L825 48.4 L820 49.2 L815 50.0 L810 50.8 L805 51.6 L800 52.4 L795 53.1 L790 53.9 L785 54.7 L780 55.5 L775 56.3 L770 57.1 L765 58.0 L760 59.0 L755 60.0 L750 61.0 L745 62.1 L740 63.2 L735 64.4 L730 65.5 L725 66.7 L720 67.8 L715 69.0 L710 70.0 L705 71.0 L700 72.0 L695 72.9 L690 73.7 L685 74.4 L680 75.0 L675 75.6 L670 76.1 L665 76.5 L660 76.9 L655 77.2 L650 77.4 L645 77.7 L640 77.8 L635 78.0 L630 78.1 L625 78.2 L620 78.3 L615 78.3 L610 78.4 L605 78.4 L600 78.5 L595 78.5 L590 78.6 L585 78.7 L580 78.7 L575 78.8 L570 78.9 L565 79.0 L560 79.1 L555 79.3 L550 79.4 L545 79.6 L540 79.8 L535 80.0 L530 80.2 L525 80.4 L520 80.6 L515 80.8 L510 81.1 L505 81.3 L500 81.6 L495 81.8 L490 82.1 L485 82.4 L480 82.6 L475 82.8 L470 83.1 L465 83.3 L460 83.5 L455 83.7 L450 83.9 L445 84.0 L440 84.2 L435 84.3 L430 84.4 L425 84.5 L420 84.5 L415 84.5 L410 84.5 L405 84.5 L400 84.4 L395 84.3 L390 84.2 L385 84.1 L380 84.0 L375 83.8 L370 83.6 L365 83.4 L360 83.1 L355 82.9 L350 82.6 L345 82.4 L340 82.1 L335 81.9 L330 81.6 L325 81.3 L320 81.1 L315 80.8 L310 80.6 L305 80.4 L300 80.2 L295 80.0 L290 79.8 L285 79.7 L280 79.6 L275 79.5 L270 79.5 L265 79.5 L260 79.5 L255 79.6 L250 79.7 L245 79.8 L240 80.0 L235 80.2 L230 80.5 L225 80.8 L220 81.1 L215 81.4 L210 81.8 L205 82.2 L200 82.7 L195 83.1 L190 83.6 L185 84.1 L180 84.6 L175 85.1 L170 85.6 L165 86.2 L160 86.7 L155 87.2 L150 87.7 L145 88.2 L140 88.6 L135 89.1 L130 89.5 L125 89.9 L120 90.2 L115 90.5 L110 90.8 L105 91.0 L100 91.2 L95 91.3 L90 91.3 L85 91.3 L80 91.3 L75 91.1 L70 90.9 L65 90.6 L60 90.3 L55 89.9 L50 89.4 L45 88.8 L40 88.2 L35 87.5 L30 86.7 L25 85.8 L20 84.9 L15 83.8 L10 82.7 L5 81.5 L0 80.3Z"/><path class="st-hair" d="M780 51.9 L789 50.6 L798 49.4 L808 48.2 L817 47.0 L826 45.7 L836 44.4 L845 43.0 L854 41.6 L863 40.2 L872 38.9 L882 37.7 L891 36.5 L900 35.6 L910 34.7 L919 34.1 L928 33.6 L937 33.4 L946 33.3 L956 33.5 L965 34.0 L974 34.6 L984 35.4 L993 36.5 L1002 37.7 L1011 39.0 L1020 40.5 L1030 42.1 L1039 43.6 L1048 45.2 L1058 46.8 L1067 48.3 L1076 49.7 L1085 51.0 L1094 52.1 L1104 53.2 L1113 54.0 L1122 54.8 L1132 55.5 L1141 56.0 L1150 56.6"/><path class="st-hair" d="M840 42.7 L849 41.2 L858 39.7 L867 38.3 L876 36.9 L884 35.6 L893 34.4 L902 33.3 L911 32.3 L920 31.4 L929 30.6 L938 29.9 L946 29.4 L955 29.0 L964 28.8 L973 28.7 L982 28.7 L991 28.9 L1000 29.2 L1009 29.7 L1018 30.2 L1026 30.9 L1035 31.6 L1044 32.3 L1053 33.1 L1062 33.9 L1071 34.6 L1080 35.3 L1088 35.9 L1097 36.4 L1106 36.8 L1115 37.1 L1124 37.2 L1133 37.2 L1142 37.1 L1151 37.0 L1160 36.8 L1168 36.6 L1177 36.4 L1186 36.3 L1195 36.3"/><path class="st-hair" d="M900 34.0 L906 33.6 L911 33.3 L916 33.1 L922 32.9 L928 32.8 L933 32.7 L938 32.7 L944 32.8 L950 32.9 L955 33.2 L960 33.5 L966 34.0 L972 34.5 L977 35.2 L982 36.0 L988 36.9 L994 38.0 L999 39.1 L1004 40.3 L1010 41.5 L1016 42.8 L1021 44.1 L1026 45.3 L1032 46.5 L1038 47.7 L1043 48.7 L1048 49.7 L1054 50.5 L1060 51.2 L1065 51.9 L1070 52.4 L1076 53.0 L1082 53.4 L1087 53.9 L1092 54.4 L1098 55.0 L1104 55.7 L1109 56.5 L1114 57.4 L1120 58.5"/><path class="st-hair" d="M960 32.1 L966 32.3 L971 32.6 L977 32.9 L982 33.2 L988 33.5 L994 33.8 L999 34.1 L1005 34.4 L1011 34.6 L1016 34.8 L1022 35.0 L1028 35.1 L1033 35.2 L1039 35.2 L1044 35.3 L1050 35.4 L1056 35.6 L1061 35.7 L1067 36.0 L1072 36.3 L1078 36.7 L1084 37.2 L1089 37.7 L1095 38.3 L1101 39.0 L1106 39.6 L1112 40.3 L1118 41.0 L1123 41.6 L1129 42.2 L1134 42.6 L1140 43.0 L1146 43.2 L1151 43.3 L1157 43.3 L1162 43.2 L1168 43.0 L1174 42.7 L1179 42.4 L1185 42.1"/><path class="st-hair" d="M1010 34.9 L1014 35.3 L1018 35.6 L1022 36.0 L1026 36.4 L1030 36.7 L1034 37.1 L1038 37.5 L1042 38.0 L1046 38.5 L1050 39.0 L1054 39.6 L1058 40.3 L1062 41.0 L1066 41.9 L1070 42.7 L1074 43.6 L1078 44.6 L1082 45.6 L1086 46.5 L1090 47.4 L1094 48.3 L1098 49.1 L1102 49.9 L1106 50.5 L1110 51.1 L1114 51.5 L1118 51.9 L1122 52.2 L1126 52.5 L1130 52.8 L1134 53.0 L1138 53.3 L1142 53.7 L1146 54.2 L1150 54.8 L1154 55.5 L1158 56.4 L1162 57.5 L1166 58.8 L1170 60.2"/><path class="st-hair" d="M700 67.9 L709 66.2 L718 64.4 L727 62.3 L736 60.2 L745 58.1 L754 56.0 L763 54.1 L772 52.2 L781 50.5 L790 48.8 L799 47.2 L808 45.6 L817 43.9 L826 42.2 L835 40.6 L844 38.9 L853 37.4 L862 35.9 L871 34.6 L880 33.4 L889 32.4 L898 31.5 L907 30.9 L916 30.3 L925 29.9 L934 29.5 L943 29.3 L952 29.0 L961 28.8 L970 28.6 L979 28.4 L988 28.1 L997 27.9 L1006 27.6 L1015 27.4 L1024 27.1 L1033 26.9 L1042 26.8 L1051 26.8 L1060 26.9"/><path class="st-hair" d="M420 78.5 L434 78.4 L448 78.2 L462 77.8 L476 77.3 L490 76.7 L504 76.0 L518 75.3 L532 74.7 L546 74.0 L560 73.5 L574 73.0 L588 72.6 L602 72.2 L616 71.8 L630 71.3 L644 70.8 L658 70.0 L672 68.8 L686 67.1 L700 65.0 L714 62.3 L728 59.4 L742 56.5 L756 53.9 L770 51.7 L784 49.7 L798 48.0 L812 46.2 L826 44.1 L840 41.9 L854 39.5 L868 37.0 L882 34.7 L896 32.6 L910 30.8 L924 29.3 L938 28.1 L952 27.3 L966 26.7 L980 26.5"/><path class="st-hair" d="M520 75.2 L534 74.8 L548 74.4 L563 74.1 L577 73.9 L591 73.8 L606 73.6 L620 73.5 L634 73.3 L648 72.9 L662 72.2 L677 71.0 L691 69.3 L705 67.0 L720 64.3 L734 61.5 L748 58.7 L762 56.3 L776 54.4 L791 52.7 L805 51.2 L819 49.5 L834 47.6 L848 45.6 L862 43.6 L876 41.6 L890 39.9 L905 38.5 L919 37.5 L933 36.7 L948 36.3 L962 36.3 L976 36.5 L990 36.9 L1004 37.5 L1019 38.4 L1033 39.3 L1047 40.4 L1062 41.6 L1076 43.0 L1090 44.4"/><path class="st-hair" d="M1060 39.0 L1063 39.3 L1067 39.6 L1070 39.8 L1074 40.0 L1077 40.1 L1081 40.1 L1084 40.0 L1088 39.9 L1091 39.8 L1094 39.6 L1098 39.4 L1101 39.1 L1105 38.9 L1108 38.7 L1112 38.5 L1115 38.4 L1119 38.3 L1122 38.3 L1126 38.4 L1129 38.5 L1132 38.7 L1136 38.9 L1139 39.2 L1143 39.4 L1146 39.7 L1150 39.9 L1153 40.0 L1157 40.0 L1160 39.9 L1164 39.7 L1167 39.4 L1170 39.0 L1174 38.4 L1177 37.7 L1181 37.0 L1184 36.2 L1188 35.3 L1191 34.5 L1195 33.7 L1198 33.1"/><path class="st-hair" d="M620 73.6 L630 73.5 L640 73.4 L649 73.2 L659 72.9 L669 72.4 L678 71.6 L688 70.5 L698 69.1 L708 67.4 L718 65.4 L727 63.2 L737 60.9 L747 58.6 L756 56.5 L766 54.5 L776 52.7 L786 51.0 L796 49.5 L805 48.0 L815 46.5 L825 45.0 L834 43.5 L844 42.2 L854 40.9 L864 39.7 L874 38.8 L883 38.0 L893 37.5 L903 37.1 L912 37.0 L922 37.0 L932 37.2 L942 37.4 L952 37.7 L961 38.1 L971 38.5 L981 38.8 L990 39.1 L1000 39.4 L1010 39.6"/></g>
+        <g class="st-fill"><path class="st-body" d="M0 75.7 L5 75.9 L10 76.2 L15 76.4 L20 76.7 L25 77.0 L30 77.2 L35 77.4 L40 77.6 L45 77.8 L50 78.0 L55 78.1 L60 78.1 L65 78.2 L70 78.2 L75 78.1 L80 78.1 L85 77.9 L90 77.8 L95 77.6 L100 77.3 L105 77.0 L110 76.7 L115 76.4 L120 76.0 L125 75.6 L130 75.1 L135 74.7 L140 74.2 L145 73.7 L150 73.2 L155 72.7 L160 72.2 L165 71.6 L170 71.1 L175 70.6 L180 70.1 L185 69.6 L190 69.1 L195 68.7 L200 68.2 L205 67.8 L210 67.4 L215 67.1 L220 66.8 L225 66.5 L230 66.3 L235 66.0 L240 65.9 L245 65.7 L250 65.6 L255 65.6 L260 65.6 L265 65.6 L270 65.6 L275 65.7 L280 65.9 L285 66.0 L290 66.2 L295 66.4 L300 66.6 L305 66.9 L310 67.2 L315 67.5 L320 67.8 L325 68.1 L330 68.4 L335 68.7 L340 69.0 L345 69.4 L350 69.7 L355 70.0 L360 70.3 L365 70.6 L370 70.9 L375 71.1 L380 71.4 L385 71.6 L390 71.8 L395 71.9 L400 72.1 L405 72.2 L410 72.3 L415 72.4 L420 72.4 L425 72.4 L430 72.4 L435 72.4 L440 72.4 L445 72.3 L450 72.2 L455 72.1 L460 71.9 L465 71.8 L470 71.6 L475 71.5 L480 71.3 L485 71.1 L490 70.9 L495 70.7 L500 70.5 L505 70.4 L510 70.2 L515 70.0 L520 69.8 L525 69.7 L530 69.5 L535 69.4 L540 69.3 L545 69.2 L550 69.1 L555 69.0 L560 68.9 L565 68.9 L570 68.8 L575 68.8 L580 68.8 L585 68.8 L590 68.8 L595 68.8 L600 68.8 L605 68.8 L610 68.9 L615 68.9 L620 68.9 L625 68.9 L630 68.8 L635 68.8 L640 68.7 L645 68.6 L650 68.5 L655 68.3 L660 68.1 L665 67.8 L670 67.4 L675 67.0 L680 66.5 L685 65.9 L690 65.3 L695 64.5 L700 63.7 L705 62.9 L710 61.9 L715 60.9 L720 59.9 L725 58.8 L730 57.7 L735 56.7 L740 55.6 L745 54.5 L750 53.5 L755 52.6 L760 51.6 L765 50.8 L770 49.9 L775 49.1 L780 48.4 L785 47.7 L790 47.0 L795 46.3 L800 45.6 L805 44.9 L810 44.2 L815 43.5 L820 42.7 L825 42.0 L830 41.2 L835 40.4 L840 39.6 L845 38.8 L850 38.0 L855 37.2 L860 36.4 L865 35.6 L870 34.9 L875 34.2 L880 33.6 L885 32.9 L890 32.4 L895 31.9 L900 31.4 L905 31.0 L910 30.6 L915 30.3 L920 30.1 L925 29.9 L930 29.7 L935 29.7 L940 29.6 L945 29.6 L950 29.7 L955 29.8 L960 30.0 L965 30.1 L970 30.4 L975 30.6 L980 30.9 L985 31.2 L990 31.6 L995 32.0 L1000 32.4 L1005 32.8 L1010 33.2 L1015 33.6 L1020 34.1 L1025 34.5 L1030 35.0 L1035 35.4 L1040 35.9 L1045 36.3 L1050 36.8 L1055 37.2 L1060 37.7 L1065 38.1 L1070 38.6 L1075 39.0 L1080 39.4 L1085 39.8 L1090 40.3 L1095 40.7 L1100 41.1 L1105 41.5 L1110 42.0 L1115 42.4 L1120 42.8 L1125 43.2 L1130 43.7 L1135 44.1 L1140 44.6 L1145 45.1 L1150 45.6 L1155 46.1 L1160 46.6 L1165 47.2 L1170 47.8 L1175 48.4 L1180 49.0 L1185 49.7 L1190 50.3 L1195 51.1 L1200 51.8 L1200 52.2 L1195 51.5 L1190 50.9 L1185 50.3 L1180 49.7 L1175 49.2 L1170 48.7 L1165 48.2 L1160 47.7 L1155 47.3 L1150 46.8 L1145 46.4 L1140 46.0 L1135 45.6 L1130 45.2 L1125 44.9 L1120 44.5 L1115 44.2 L1110 43.8 L1105 43.5 L1100 43.2 L1095 42.8 L1090 42.5 L1085 42.1 L1080 41.8 L1075 41.4 L1070 41.1 L1065 40.7 L1060 40.4 L1055 40.0 L1050 39.6 L1045 39.3 L1040 38.9 L1035 38.5 L1030 38.1 L1025 37.8 L1020 37.4 L1015 37.0 L1010 36.7 L1005 36.3 L1000 36.0 L995 35.7 L990 35.4 L985 35.1 L980 34.9 L975 34.7 L970 34.5 L965 34.4 L960 34.3 L955 34.2 L950 34.2 L945 34.2 L940 34.2 L935 34.3 L930 34.5 L925 34.7 L920 35.0 L915 35.3 L910 35.7 L905 36.1 L900 36.6 L895 37.2 L890 37.8 L885 38.4 L880 39.1 L875 39.8 L870 40.6 L865 41.4 L860 42.2 L855 43.1 L850 44.0 L845 44.9 L840 45.8 L835 46.6 L830 47.5 L825 48.4 L820 49.2 L815 50.0 L810 50.8 L805 51.6 L800 52.4 L795 53.1 L790 53.9 L785 54.7 L780 55.5 L775 56.3 L770 57.1 L765 58.0 L760 59.0 L755 60.0 L750 61.0 L745 62.1 L740 63.2 L735 64.4 L730 65.5 L725 66.7 L720 67.8 L715 69.0 L710 70.0 L705 71.0 L700 72.0 L695 72.9 L690 73.7 L685 74.4 L680 75.0 L675 75.6 L670 76.1 L665 76.5 L660 76.9 L655 77.2 L650 77.4 L645 77.7 L640 77.8 L635 78.0 L630 78.1 L625 78.2 L620 78.3 L615 78.3 L610 78.4 L605 78.4 L600 78.5 L595 78.5 L590 78.6 L585 78.7 L580 78.7 L575 78.8 L570 78.9 L565 79.0 L560 79.1 L555 79.3 L550 79.4 L545 79.6 L540 79.8 L535 80.0 L530 80.2 L525 80.4 L520 80.6 L515 80.8 L510 81.1 L505 81.3 L500 81.6 L495 81.8 L490 82.1 L485 82.4 L480 82.6 L475 82.8 L470 83.1 L465 83.3 L460 83.5 L455 83.7 L450 83.9 L445 84.0 L440 84.2 L435 84.3 L430 84.4 L425 84.5 L420 84.5 L415 84.5 L410 84.5 L405 84.5 L400 84.4 L395 84.3 L390 84.2 L385 84.1 L380 84.0 L375 83.8 L370 83.6 L365 83.4 L360 83.1 L355 82.9 L350 82.6 L345 82.4 L340 82.1 L335 81.9 L330 81.6 L325 81.3 L320 81.1 L315 80.8 L310 80.6 L305 80.4 L300 80.2 L295 80.0 L290 79.8 L285 79.7 L280 79.6 L275 79.5 L270 79.5 L265 79.5 L260 79.5 L255 79.6 L250 79.7 L245 79.8 L240 80.0 L235 80.2 L230 80.5 L225 80.8 L220 81.1 L215 81.4 L210 81.8 L205 82.2 L200 82.7 L195 83.1 L190 83.6 L185 84.1 L180 84.6 L175 85.1 L170 85.6 L165 86.2 L160 86.7 L155 87.2 L150 87.7 L145 88.2 L140 88.6 L135 89.1 L130 89.5 L125 89.9 L120 90.2 L115 90.5 L110 90.8 L105 91.0 L100 91.2 L95 91.3 L90 91.3 L85 91.3 L80 91.3 L75 91.1 L70 90.9 L65 90.6 L60 90.3 L55 89.9 L50 89.4 L45 88.8 L40 88.2 L35 87.5 L30 86.7 L25 85.8 L20 84.9 L15 83.8 L10 82.7 L5 81.5 L0 80.3Z"/><path class="st-hair" d="M780 51.9 L789 50.6 L798 49.4 L808 48.2 L817 47.0 L826 45.7 L836 44.4 L845 43.0 L854 41.6 L863 40.2 L872 38.9 L882 37.7 L891 36.5 L900 35.6 L910 34.7 L919 34.1 L928 33.6 L937 33.4 L946 33.3 L956 33.5 L965 34.0 L974 34.6 L984 35.4 L993 36.5 L1002 37.7 L1011 39.0 L1020 40.5 L1030 42.1 L1039 43.6 L1048 45.2 L1058 46.8 L1067 48.3 L1076 49.7 L1085 51.0 L1094 52.1 L1104 53.2 L1113 54.0 L1122 54.8 L1132 55.5 L1141 56.0 L1150 56.6"/><path class="st-hair" d="M840 42.7 L849 41.2 L858 39.7 L867 38.3 L876 36.9 L884 35.6 L893 34.4 L902 33.3 L911 32.3 L920 31.4 L929 30.6 L938 29.9 L946 29.4 L955 29.0 L964 28.8 L973 28.7 L982 28.7 L991 28.9 L1000 29.2 L1009 29.7 L1018 30.2 L1026 30.9 L1035 31.6 L1044 32.3 L1053 33.1 L1062 33.9 L1071 34.6 L1080 35.3 L1088 35.9 L1097 36.4 L1106 36.8 L1115 37.1 L1124 37.2 L1133 37.2 L1142 37.1 L1151 37.0 L1160 36.8 L1168 36.6 L1177 36.4 L1186 36.3 L1195 36.3"/><path class="st-hair" d="M900 34.0 L906 33.6 L911 33.3 L916 33.1 L922 32.9 L928 32.8 L933 32.7 L938 32.7 L944 32.8 L950 32.9 L955 33.2 L960 33.5 L966 34.0 L972 34.5 L977 35.2 L982 36.0 L988 36.9 L994 38.0 L999 39.1 L1004 40.3 L1010 41.5 L1016 42.8 L1021 44.1 L1026 45.3 L1032 46.5 L1038 47.7 L1043 48.7 L1048 49.7 L1054 50.5 L1060 51.2 L1065 51.9 L1070 52.4 L1076 53.0 L1082 53.4 L1087 53.9 L1092 54.4 L1098 55.0 L1104 55.7 L1109 56.5 L1114 57.4 L1120 58.5"/><path class="st-hair" d="M960 32.1 L966 32.3 L971 32.6 L977 32.9 L982 33.2 L988 33.5 L994 33.8 L999 34.1 L1005 34.4 L1011 34.6 L1016 34.8 L1022 35.0 L1028 35.1 L1033 35.2 L1039 35.2 L1044 35.3 L1050 35.4 L1056 35.6 L1061 35.7 L1067 36.0 L1072 36.3 L1078 36.7 L1084 37.2 L1089 37.7 L1095 38.3 L1101 39.0 L1106 39.6 L1112 40.3 L1118 41.0 L1123 41.6 L1129 42.2 L1134 42.6 L1140 43.0 L1146 43.2 L1151 43.3 L1157 43.3 L1162 43.2 L1168 43.0 L1174 42.7 L1179 42.4 L1185 42.1"/><path class="st-hair" d="M1010 34.9 L1014 35.3 L1018 35.6 L1022 36.0 L1026 36.4 L1030 36.7 L1034 37.1 L1038 37.5 L1042 38.0 L1046 38.5 L1050 39.0 L1054 39.6 L1058 40.3 L1062 41.0 L1066 41.9 L1070 42.7 L1074 43.6 L1078 44.6 L1082 45.6 L1086 46.5 L1090 47.4 L1094 48.3 L1098 49.1 L1102 49.9 L1106 50.5 L1110 51.1 L1114 51.5 L1118 51.9 L1122 52.2 L1126 52.5 L1130 52.8 L1134 53.0 L1138 53.3 L1142 53.7 L1146 54.2 L1150 54.8 L1154 55.5 L1158 56.4 L1162 57.5 L1166 58.8 L1170 60.2"/><path class="st-hair" d="M700 67.9 L709 66.2 L718 64.4 L727 62.3 L736 60.2 L745 58.1 L754 56.0 L763 54.1 L772 52.2 L781 50.5 L790 48.8 L799 47.2 L808 45.6 L817 43.9 L826 42.2 L835 40.6 L844 38.9 L853 37.4 L862 35.9 L871 34.6 L880 33.4 L889 32.4 L898 31.5 L907 30.9 L916 30.3 L925 29.9 L934 29.5 L943 29.3 L952 29.0 L961 28.8 L970 28.6 L979 28.4 L988 28.1 L997 27.9 L1006 27.6 L1015 27.4 L1024 27.1 L1033 26.9 L1042 26.8 L1051 26.8 L1060 26.9"/><path class="st-hair" d="M420 78.5 L434 78.4 L448 78.2 L462 77.8 L476 77.3 L490 76.7 L504 76.0 L518 75.3 L532 74.7 L546 74.0 L560 73.5 L574 73.0 L588 72.6 L602 72.2 L616 71.8 L630 71.3 L644 70.8 L658 70.0 L672 68.8 L686 67.1 L700 65.0 L714 62.3 L728 59.4 L742 56.5 L756 53.9 L770 51.7 L784 49.7 L798 48.0 L812 46.2 L826 44.1 L840 41.9 L854 39.5 L868 37.0 L882 34.7 L896 32.6 L910 30.8 L924 29.3 L938 28.1 L952 27.3 L966 26.7 L980 26.5"/><path class="st-hair" d="M520 75.2 L534 74.8 L548 74.4 L563 74.1 L577 73.9 L591 73.8 L606 73.6 L620 73.5 L634 73.3 L648 72.9 L662 72.2 L677 71.0 L691 69.3 L705 67.0 L720 64.3 L734 61.5 L748 58.7 L762 56.3 L776 54.4 L791 52.7 L805 51.2 L819 49.5 L834 47.6 L848 45.6 L862 43.6 L876 41.6 L890 39.9 L905 38.5 L919 37.5 L933 36.7 L948 36.3 L962 36.3 L976 36.5 L990 36.9 L1004 37.5 L1019 38.4 L1033 39.3 L1047 40.4 L1062 41.6 L1076 43.0 L1090 44.4"/><path class="st-hair" d="M1060 39.0 L1063 39.3 L1067 39.6 L1070 39.8 L1074 40.0 L1077 40.1 L1081 40.1 L1084 40.0 L1088 39.9 L1091 39.8 L1094 39.6 L1098 39.4 L1101 39.1 L1105 38.9 L1108 38.7 L1112 38.5 L1115 38.4 L1119 38.3 L1122 38.3 L1126 38.4 L1129 38.5 L1132 38.7 L1136 38.9 L1139 39.2 L1143 39.4 L1146 39.7 L1150 39.9 L1153 40.0 L1157 40.0 L1160 39.9 L1164 39.7 L1167 39.4 L1170 39.0 L1174 38.4 L1177 37.7 L1181 37.0 L1184 36.2 L1188 35.3 L1191 34.5 L1195 33.7 L1198 33.1"/><path class="st-hair" d="M620 73.6 L630 73.5 L640 73.4 L649 73.2 L659 72.9 L669 72.4 L678 71.6 L688 70.5 L698 69.1 L708 67.4 L718 65.4 L727 63.2 L737 60.9 L747 58.6 L756 56.5 L766 54.5 L776 52.7 L786 51.0 L796 49.5 L805 48.0 L815 46.5 L825 45.0 L834 43.5 L844 42.2 L854 40.9 L864 39.7 L874 38.8 L883 38.0 L893 37.5 L903 37.1 L912 37.0 L922 37.0 L932 37.2 L942 37.4 L952 37.7 L961 38.1 L971 38.5 L981 38.8 L990 39.1 L1000 39.4 L1010 39.6"/></g>
+      </svg>
+      <ol class="steps">
+        <li><b>01</b><h3>Talk</h3><p>At the chair, on dry hair, under a daylight lamp. Bring photos you love and photos you don't. We ask about your hair's history, box dye&nbsp;included.</p></li>
+        <li><b>02</b><h3>Strand test</h3><p>For a big change we lighten a hidden section first, so we both see how your hair lifts before committing to the whole head.</p></li>
+        <li><b>03</b><h3>Map &amp; price</h3><p>We sketch the placement on a head chart and text you the price. It doesn't change on the day.</p></li>
+        <li><b>04</b><h3>Mix</h3><p>Colour is weighed out for your chart and written down, so the next visit starts from the same&nbsp;formula.</p></li>
+        <li><b>05</b><h3>Gloss &amp; cut</h3><p>Gloss at the basin, then the cut, dry or damp depending on your texture.</p></li>
+        <li><b>06</b><h3>Week two</h3><p>We text to ask how it's settling. If the tone isn't right, come back within two weeks and we adjust it at no charge.</p></li>
+      </ol>
+    </div>
+    <p class="note">The drawing across the steps is one lock of hair, thick at the root and fraying at the tip. As you scroll, colour moves along it from root to tip, and each step's number fills in as the colour reaches it. On phones and with motion off, the strand is left out and every step shows as done.</p>
+    <p class="folio"><span class="fo-n">16</span><span class="fo-r">Mordant, Winter 2026</span></p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="sec work" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="work-head">
+      <h2 id="work-h">Colour book</h2>
+      <div class="filters" role="group" aria-label="Filter the gallery by shade family">
+        <button type="button" aria-pressed="true" data-f="all">All</button>
+        <button type="button" aria-pressed="false" data-f="blonde">Blonde</button>
+        <button type="button" aria-pressed="false" data-f="copper">Copper</button>
+        <button type="button" aria-pressed="false" data-f="brunette">Brunette</button>
+        <button type="button" aria-pressed="false" data-f="vivid">Vivid</button>
+      </div>
+    </div>
+    <p class="work-sub">Stock photos, captioned with example services.</p>
+    <div class="gallery" data-f="all">
+      <figure class="g g-tall" data-fam="brunette"><img src="img/g-brun-1.webp" alt="A sleek chestnut-brown blunt cut seen from behind" loading="lazy" width="800" height="1423"><figcaption><b>Chestnut blunt cut</b><span>Single process + cut, 2&nbsp;hr&nbsp;45</span></figcaption></figure>
+      <figure class="g g-wide" data-fam="vivid"><img src="img/g-vivid-2.webp" alt="A turquoise bob fading to blue at the ends, seen from behind against a violet wall" loading="lazy" width="800" height="533"><figcaption><b>Turquoise to blue</b><span>Vivids, 4&nbsp;hr</span></figcaption></figure>
+      <figure class="g" data-fam="blonde"><img src="img/g-blonde-1.webp" alt="Long blonde balayage waves seen from behind" loading="lazy" width="800" height="1200"><figcaption><b>Lived‑in honey</b><span>Hand‑painted balayage, 3&nbsp;hr</span></figcaption></figure>
+      <figure class="g" data-fam="copper"><img src="img/g-copper-1.webp" alt="Auburn hair pulled back into a loose knot" loading="lazy" width="800" height="1422"><figcaption><b>Copper, glossed</b><span>Single process + gloss, 2&nbsp;hr&nbsp;30</span></figcaption></figure>
+      <figure class="g" data-fam="brunette"><img src="img/g-brun-2.webp" alt="A hand resting on long wavy hair that fades from brown to caramel" loading="lazy" width="800" height="823"><figcaption><b>Mocha melt</b><span>Balayage + gloss, 3&nbsp;hr&nbsp;45</span></figcaption></figure>
+      <figure class="g" data-fam="vivid"><img class="op-top" src="img/g-vivid-3.webp" alt="Short pink wavy hair with darker roots against a pink wall" loading="lazy" width="800" height="1200"><figcaption><b>Rose with a root</b><span>Vivids, 4&nbsp;hr</span></figcaption></figure>
+      <figure class="g" data-fam="copper"><img class="op-top" src="img/g-copper-2.webp" alt="Long copper-red curls seen from behind, against a dark backdrop" loading="lazy" width="760" height="1140"><figcaption><b>Copper curls</b><span>Copper gloss + dry curl cut, 2&nbsp;hr&nbsp;15</span></figcaption></figure>
+      <figure class="g" data-fam="blonde"><img src="img/g-blonde-2.webp" alt="Close-up of fine platinum hair" loading="lazy" width="700" height="933"><figcaption><b>Platinum</b><span>Full‑head foils + toner, 4&nbsp;hr&nbsp;15</span></figcaption></figure>
+      <figure class="g g-tall" data-fam="vivid"><img src="img/g-vivid-1.webp" alt="Long lilac hair falling straight over a shoulder" loading="lazy" width="800" height="1000"><figcaption><b>Lilac</b><span>Vivids, 4&nbsp;hr</span></figcaption></figure>
+      <figure class="g" data-fam="brunette"><img class="op-face" src="img/g-brun-3.webp" alt="Dark brown hair moving across a face, against a terracotta wall" loading="lazy" width="800" height="1067"><figcaption><b>Espresso, soft layers</b><span>Gloss + cut, 1&nbsp;hr&nbsp;45</span></figcaption></figure>
+      <figure class="g g-wide" data-fam="blonde"><img src="img/g-blonde-3.webp" alt="Wavy blonde hair lifted by the wind and a hand, by the sea" loading="lazy" width="1000" height="667"><figcaption><b>Sun‑bleached blonde</b><span>Face‑frame foils + gloss, 2&nbsp;hr&nbsp;15</span></figcaption></figure>
+      <figure class="g" data-fam="copper"><img class="op-low" src="img/g-copper-3.webp" alt="Long, straight copper hair over a black top, the face hidden under a wide black hat" loading="lazy" width="800" height="1200"><figcaption><b>Copper, one length</b><span>Copper + gloss, 2&nbsp;hr&nbsp;30</span></figcaption></figure>
+    </div>
+    <p class="note">On a real site these are the salon's own photos. The filters use the same four families as the shade finder, and the photos slide to their new places rather than jumping, so you can follow where things went.</p>
+    <p class="folio"><span class="fo-n">20</span><span class="fo-r">Mordant, Winter 2026</span></p>
+  </div>
+</section>
+
+<!-- LETTERS -->
+<section class="sec letters" aria-labelledby="letters-h">
+  <div class="wrap">
+    <div class="grid letters-grid">
+      <h2 id="letters-h" class="letters-h">Letters to the chair</h2>
+      <p class="ex-label">Example reviews · placeholder text</p>
+      <blockquote class="letter l-main">
+        <p>“I came in with three years of box dye and a photo of someone with completely different hair. Ines talked me down to a copper I could actually keep, did it over two visits, and it's still bright at week seven.”</p>
+        <footer>Example client, Pilsen <span>Colour correction</span></footer>
+      </blockquote>
+      <blockquote class="letter">
+        <p>“First person who has cut my curls dry and explained why. The shape still sits right a month later.”</p>
+        <footer>Example client, Little Village <span>Curl cut</span></footer>
+      </blockquote>
+      <blockquote class="letter">
+        <p>“They texted me the price the day before, and that's exactly what I paid.”</p>
+        <footer>Example client, Bridgeport <span>Full-head foils</span></footer>
+      </blockquote>
+      <p class="note">On a real site these are the salon's own reviews, with permission. The letters page is a magazine habit, and reading three real-sounding paragraphs works better than a wall of stars.</p>
+    </div>
+    <p class="folio"><span class="fo-n">24</span><span class="fo-r">Mordant, Winter 2026</span></p>
+  </div>
+</section>
+
+<!-- VISIT -->
+<section class="sec visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div class="grid visit-grid">
+      <figure class="visit-photo"><img src="img/visit.webp" alt="A row of black backwash chairs and white basins, in black and white" loading="lazy" width="900" height="1350"><figcaption>Stock photo standing in for the basins.</figcaption></figure>
+      <div class="visit-copy">
+        <h2 id="visit-h">2100 W. Example St.</h2>
+        <p class="addr">Pilsen, Chicago, IL <span>(placeholder address)</span></p>
+        <p class="transit">Ten minutes' walk from the 18th St stop on the Pink Line. Street parking on the side streets; the meters are free after 9pm.</p>
+        <p class="phone"><a href="tel:+13125550163">(312) 555-0163</a></p>
+        <table class="hours">
+          <caption>Opening hours <span class="today" id="today"></span></caption>
+          <tbody>
+            <tr data-d="2"><th scope="row">Tuesday</th><td>10am – 7pm</td></tr>
+            <tr data-d="3"><th scope="row">Wednesday</th><td>10am – 8pm</td></tr>
+            <tr data-d="4"><th scope="row">Thursday</th><td>10am – 8pm</td></tr>
+            <tr data-d="5"><th scope="row">Friday</th><td>9am – 6pm</td></tr>
+            <tr data-d="6"><th scope="row">Saturday</th><td>8am – 4pm</td></tr>
+            <tr data-d="0"><th scope="row">Sunday &amp; Monday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <p class="fine">Closed on Christmas Day and New Year's Day.</p>
+      </div>
+      <p class="note">The three things people look up before a visit: where, how to get there and when it's open. Today's row is marked when the page loads.</p>
+    </div>
+    <p class="folio"><span class="fo-n">26</span><span class="fo-r">Mordant, Winter 2026</span></p>
+  </div>
+</section>
+
+<!-- POLICIES -->
+<section class="sec policy" id="policies" aria-labelledby="policy-h">
+  <div class="wrap grid">
+    <div class="policy-head">
+      <h2 id="policy-h">Policies</h2>
+      <p>Booking and cancelling. Sample policy copy for this demo site.</p>
+    </div>
+    <ol class="clauses">
+      <li><h3>Deposits</h3><p>Colour bookings over $150 are held with a $40 deposit. It comes off your bill on the day.</p></li>
+      <li><h3>Cancelling</h3><p>Give us 48 hours for colour and 24 hours for cuts. Inside that window we keep the deposit, because the chair can't be filled.</p></li>
+      <li><h3>Running late</h3><p>Up to fifteen minutes, we'll make it work. Later than that, we may shorten the service or move you to another time.</p></li>
+      <li><h3>New colour clients</h3><p>Book the free consultation at least two days before your colour appointment, so there's time for a strand test.</p></li>
+      <li><h3>Not quite right?</h3><p>Tell us within fourteen days and we'll adjust the tone or the shape at no charge.</p></li>
+      <li><h3>Kids</h3><p>Cuts for under-12s from $35, Tuesday to Thursday.</p></li>
+    </ol>
+    <p class="folio"><span class="fo-n">28</span><span class="fo-r">Mordant, Winter 2026</span></p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap grid">
+    <div class="faq-head">
+      <h2 id="faq-h">Questions</h2>
+      <p>Something else? Call <a href="tel:+13125550163">(312) 555-0163</a> and the front desk will find a stylist.</p>
+    </div>
+    <div class="qa">
+      <details open><summary>How long does a balayage take?</summary><p>About three hours for the balayage and a blow-dry, plus 45 minutes if you add a gloss. Long or very thick hair can take longer. We'll tell you at the consultation.</p></details>
+      <details><summary>Do I need a consultation first?</summary><p>For any colour if you're new to us, yes. It's free and takes about twenty minutes. Cuts don't need one; book straight in.</p></details>
+      <details><summary>I've used box dye. Can you still lighten it?</summary><p>Often, but it depends on how many layers are on there. We look at it in the consultation and may plan the change over two visits rather than rush it.</p></details>
+      <details><summary>Do you cut curly hair dry?</summary><p>Tavi does, and so can the others if you ask. Come with your curls in their usual state, not freshly&nbsp;straightened.</p></details>
+      <details><summary>What's a gloss, and do I need one?</summary><p>A sheer layer of colour that adjusts the tone and adds shine. Most colour services end with one. On its own it's a good fix between bigger&nbsp;appointments.</p></details>
+      <details><summary>Can I bring someone with me?</summary><p>Yes, there's a bench by the window. Long colour appointments are easier with company.</p></details>
+    </div>
+  </div>
+  <div class="wrap"><p class="folio"><span class="fo-n">29</span><span class="fo-r">Mordant, Winter 2026</span></p></div>
+</section>
+
+<!-- BOOKING -->
+<section class="sec book" id="book" aria-labelledby="book-h">
+  <div class="wrap grid">
+    <div class="book-head">
+      <h2 id="book-h" tabindex="-1">Book a chair</h2>
+      <p>Pick the service and a time. The front desk texts you to confirm, usually within the hour.</p>
+      <p class="from-tag" id="fromTag" hidden></p>
+      <p class="nojs-only nojs-book">Online booking needs JavaScript turned on. Call <a href="tel:+13125550163">(312) 555-0163</a> and the front desk will book you in.</p>
+      <p class="note">The demo form checks the fields and shows a confirmation, but sends nothing. Anything chosen earlier on the page (a shade, a stylist, the cover's day) arrives here already filled in.</p>
+    </div>
+    <form class="book-form" id="bookForm" method="post" novalidate>
+      <div class="bf-row">
+        <label class="f"><span class="fl">Service</span>
+          <select name="service" id="bfService">
+            <option value="cut">Cut &amp; finish</option>
+            <option value="colour">Colour</option>
+            <option value="foils">Balayage &amp; foils</option>
+            <option value="vivid">Vivids</option>
+            <option value="consult">Consultation only (free)</option>
+          </select>
+        </label>
+        <label class="f"><span class="fl">Stylist</span>
+          <select name="stylist" id="bfStylist">
+            <option value="any">First available</option>
+            <option value="ines">Ines R. · colour</option>
+            <option value="dario">Dario M. · cutting</option>
+            <option value="tavi">Tavi A. · curls</option>
+            <option value="bea">Bea K. · blonding</option>
+          </select>
+        </label>
+      </div>
+      <fieldset class="chips days" id="bfDays">
+        <legend class="fl">Day</legend>
+        <label><input type="radio" name="day" value="tue"><span>Tue</span></label>
+        <label><input type="radio" name="day" value="wed"><span>Wed</span></label>
+        <label><input type="radio" name="day" value="thu"><span>Thu</span></label>
+        <label><input type="radio" name="day" value="fri"><span>Fri</span></label>
+        <label><input type="radio" name="day" value="sat"><span>Sat</span></label>
+        <p class="chip-err" id="dayErr" hidden>Pick a day.</p>
+      </fieldset>
+      <fieldset class="chips times" id="bfTimes">
+        <legend class="fl">Time</legend>
+        <label><input type="radio" name="time" value="9:00"><span>9:00</span></label>
+        <label><input type="radio" name="time" value="10:30"><span>10:30</span></label>
+        <label><input type="radio" name="time" value="11:30"><span>11:30</span></label>
+        <label><input type="radio" name="time" value="1:00"><span>1:00</span></label>
+        <label><input type="radio" name="time" value="2:30"><span>2:30</span></label>
+        <label><input type="radio" name="time" value="4:15"><span>4:15</span></label>
+        <label><input type="radio" name="time" value="5:30"><span>5:30</span></label>
+        <p class="chip-err" id="timeErr" hidden>Pick a time.</p>
+      </fieldset>
+      <div class="bf-row">
+        <label class="f"><span class="fl">Name</span><input name="name" autocomplete="name" required></label>
+        <label class="f"><span class="fl">Mobile</span><input name="phone" type="tel" autocomplete="tel" placeholder="(312) 555-0148" required></label>
+      </div>
+      <label class="f"><span class="fl">Email</span><input name="email" type="email" autocomplete="email" required></label>
+      <label class="f"><span class="fl">Anything we should know? <i>Optional</i></span><textarea name="notes" id="bfNotes" rows="3" placeholder="Hair history, box dye, a photo you'll bring…"></textarea></label>
+      <label class="check"><input type="checkbox" name="first"><span>This is my first colour appointment with Mordant</span></label>
+      <p class="form-err" id="bfErr" role="alert" hidden>Please check the marked fields: a day and a time, your name, a 10-digit mobile number and an email address.</p>
+      <button class="btn btn-ink btn-block" type="submit"><span>Request this time</span></button>
+      <p class="bf-foot">Demo form. Nothing is sent.</p>
+      <div class="bf-done" role="status" tabindex="-1" hidden>
+        <p class="bfd-k">Held for you</p>
+        <p class="bfd-what" id="bfdWhat"></p>
+        <p>This is a sample site, so nothing was sent. On a real site, the front desk would get this request and text you to confirm.</p>
+        <button type="button" class="bf-again">Book another</button>
+      </div>
+    </form>
+  </div>
+  <div class="wrap"><p class="folio"><span class="fo-n">30</span><span class="fo-r">Mordant, Winter 2026</span></p></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="colophon">Mordant No. 14, Winter 2026. Printed on 18th Street.</p>
+    <div class="grid foot-grid">
+      <div><p class="fh">Studio</p><p>2100 W. Example St<br>Pilsen, Chicago, IL</p></div>
+      <div><p class="fh">Hours</p><p>Tue 10–7<br>Wed–Thu 10–8<br>Fri 9–6, Sat 8–4</p></div>
+      <div><p class="fh">Contact</p><p><a href="tel:+13125550163">(312) 555-0163</a><br><a href="#book">Book a chair</a></p></div>
+      <div><p class="fh">This page</p><p><a href="#shades">Shade finder</a><br><a href="#policies">Policies</a> · <a href="#faq">FAQ</a></p></div>
+    </div>
+    <p class="foot-base">Mordant is a fictional business. This is a sample website built by EvWorks; the address, phone number, stylists, prices and reviews are placeholders. Licensed stock photography (Unsplash).</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a href="tel:+13125550163" class="mb-call">Call</a>
+  <a href="#book" class="mb-book">Book a chair</a>
+</nav>
+
+<p class="sr-only" id="announcer" aria-live="polite"></p>
+<script src="app.js" defer onerror="document.documentElement.className='no-js'"></script>
+</body>
+</html>
